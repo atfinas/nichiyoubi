@@ -1,0 +1,317 @@
+{
+  "statusLabels": {
+    "set": "Sudah ditetapkan",
+    "impl": "Tahap implementasi",
+    "pending": "BELUM TERVERIFIKASI"
+  },
+  "ikusei": {
+    "title": "育成就労 · Ikusei Shuro",
+    "reading": "いくせいしゅうろう · ikusei shūrō",
+    "meaning": "Pengembangan keterampilan melalui kerja",
+    "intro": "Sistem baru yang menggantikan Ginou Jisshu (技能実習, magang teknis). Tujuannya dua: mengembangkan SDM sekaligus mengamankan tenaga kerja di bidang yang kekurangan pekerja. Peserta ditargetkan mencapai level keterampilan Tokutei Ginou 1 dalam kurang lebih 3 tahun.",
+    "timeline": [
+      {
+        "step": "Belajar bahasa sampai A1",
+        "where": "Indonesia",
+        "note": "Lulus ujian setara A1 (mis. JFT-Basic A1/JLPT N5) atau ikut kursus setara A1 sebelum mulai bekerja."
+      },
+      {
+        "step": "Daftar lewat jalur resmi",
+        "where": "Indonesia",
+        "note": "Melalui lembaga pengirim (送出機関) yang sah. Status kerja sama Indonesia: cek halaman MOC di ISA."
+      },
+      {
+        "step": "Seleksi & kontrak",
+        "where": "Indonesia ↔ Jepang",
+        "note": "Perusahaan Jepang (育成就労実施者) dan lembaga pengawas-pendukung (監理支援機関)."
+      },
+      {
+        "step": "Berangkat & pelatihan awal",
+        "where": "Jepang",
+        "note": "Ada pelatihan setelah masuk Jepang (入国後講習), termasuk bahasa Jepang."
+      },
+      {
+        "step": "Bekerja ±3 tahun",
+        "where": "Jepang",
+        "note": "Perusahaan wajib memberi kesempatan kursus target A2. Pindah kerja atas kemauan sendiri dimungkinkan setelah 1–2 tahun dengan syarat."
+      },
+      {
+        "step": "Lulus ujian → SSW 1",
+        "where": "Jepang",
+        "note": "Ujian keterampilan (Ginou Kentei level 3 / ujian SSW 1) + bahasa A2 (JFT-Basic, JLPT N4, dll.)."
+      }
+    ],
+    "items": [
+      {
+        "title": "Kapan mulai berlaku?",
+        "status": "set",
+        "body": "Penerimaan peserta Ikusei Shuro dimulai 1 April 2027. Sistem Ginou Jisshu dihapus secara bertahap. ISA terus menerbitkan pedoman operasional per bidang sepanjang 2026.",
+        "sources": [
+          "kagawa",
+          "isa-ikusei"
+        ]
+      },
+      {
+        "title": "Masa transisi dari Ginou Jisshu",
+        "status": "set",
+        "body": "Peserta Ginou Jisshu yang rencananya disetujui sebelum 1 April 2027 dan sedang berjalan boleh melanjutkan dengan status Ginou Jisshu. Yang sudah mendapat persetujuan rencana dan COE sebelum tanggal itu harus masuk Jepang paling lambat 30 Juni 2027. Permohonan rencana Ikusei Shuro sebelum tanggal berlaku sudah diterima OTIT sejak 1 September 2026.",
+        "sources": [
+          "isa-transition",
+          "isa-preapp"
+        ]
+      },
+      {
+        "title": "Perbedaan dengan Ginou Jisshu",
+        "status": "set",
+        "table": [
+          [
+            "Aspek",
+            "Ginou Jisshu (技能実習)",
+            "Ikusei Shuro (育成就労)"
+          ],
+          [
+            "Tujuan",
+            "Kontribusi internasional lewat pengembangan SDM",
+            "Pengembangan SDM + mengamankan tenaga kerja"
+          ],
+          [
+            "Durasi",
+            "1 + 2 + 2 tahun (1号/2号/3号)",
+            "Prinsipnya 3 tahun"
+          ],
+          [
+            "Pindah tempat kerja",
+            "Pada prinsipnya tidak boleh, kecuali keadaan terpaksa",
+            "Keadaan terpaksa, atau atas kemauan sendiri setelah 1–2 tahun (dengan syarat)"
+          ],
+          [
+            "Syarat bahasa sebelum kerja",
+            "Tidak ada (kecuali bidang perawatan/介護)",
+            "Lulus ujian setara A1 atau kursus setara A1"
+          ],
+          [
+            "Ke SSW 1",
+            "Bebas ujian jika jenis pekerjaan sama",
+            "Harus lulus ujian"
+          ]
+        ],
+        "sources": [
+          "kagawa"
+        ]
+      },
+      {
+        "title": "Kemampuan bahasa sebelum masuk",
+        "status": "set",
+        "body": "Sebelum mulai bekerja: lulus ujian bahasa Jepang setara A1, atau mengikuti kursus bahasa Jepang setara A1 yang diakui. JLPT N5 tidak disebut sebagai satu-satunya syarat — JFT-Basic level A1 juga merupakan ujian setara A1.",
+        "sources": [
+          "kagawa",
+          "isa-ikusei-qa"
+        ]
+      },
+      {
+        "title": "Bahasa selama program",
+        "status": "set",
+        "body": "Perusahaan penerima wajib memberi kesempatan kepada peserta untuk mengikuti kursus target A2 (A2目標講習). Untuk pindah kerja atas kemauan sendiri, peserta harus lulus ujian keterampilan tingkat dasar dan ujian bahasa pada level yang ditentukan per bidang (dalam rentang A1–A2).",
+        "sources": [
+          "isa-ikusei-qa",
+          "mhlw-shimane"
+        ]
+      },
+      {
+        "title": "Bidang yang menerima peserta",
+        "status": "set",
+        "body": "17 dari 19 bidang Tokutei Ginou dibuka untuk Ikusei Shuro. Dua bidang yang TIDAK dibuka: transportasi otomotif (自動車運送業) dan penerbangan (航空). Lihat daftar lengkap di halaman Bidang.",
+        "sources": [
+          "isa-policy",
+          "mhlw-shimane"
+        ]
+      },
+      {
+        "title": "Target setelah 3 tahun & transisi ke SSW 1",
+        "status": "set",
+        "body": "Untuk pindah ke Tokutei Ginou 1: lulus ujian keterampilan (Ginou Kentei level 3 atau ujian evaluasi SSW 1, dll.) DAN ujian bahasa setara A2 (JFT-Basic, JLPT N4, dll.). Tidak ada lagi pembebasan ujian seperti di Ginou Jisshu.",
+        "sources": [
+          "kagawa",
+          "mhlw-shimane"
+        ]
+      },
+      {
+        "title": "Kuota penerimaan",
+        "status": "set",
+        "body": "Perkiraan kuota sampai akhir tahun fiskal 2028 (令和10年度末): sekitar 1,23 juta orang — 805.700 SSW 1 dan 426.200 Ikusei Shuro. Jika suatu bidang diperkirakan melampaui kuota, pemerintah dapat mengambil tindakan.",
+        "sources": [
+          "isa-ikusei-qa"
+        ]
+      },
+      {
+        "title": "Lembaga pengirim & kesepakatan bilateral",
+        "status": "impl",
+        "body": "Ikusei Shuro berjalan dengan kesepakatan kerja sama bilateral (二国間協力覚書, MOC) yang terus diperbarui ISA sepanjang 2026. Status MOC khusus Indonesia belum diverifikasi oleh platform ini — cek daftar MOC di halaman Ikusei ISA dan informasi KP2MI.",
+        "sources": [
+          "isa-ikusei",
+          "kp2mi"
+        ]
+      },
+      {
+        "title": "Lembaga pengawas & pendukung di Jepang",
+        "status": "impl",
+        "body": "Peran pendampingan dijalankan oleh 監理支援機関 (kanri shien kikan · lembaga pengawas-pendukung) yang memerlukan izin. Rincian tugas dan lembaga pengawas nasional akan dimuat setelah diverifikasi.",
+        "sources": [
+          "isa-ikusei-qa"
+        ]
+      },
+      {
+        "title": "Persyaratan peserta lainnya (usia, kesehatan, biaya)",
+        "status": "pending",
+        "body": "Belum diverifikasi oleh platform ini. Peraturan menteri 30 Sept 2025 mengatur antara lain biaya yang dibayar pekerja ke lembaga pengirim. Jangan percaya angka biaya dari pihak tidak resmi.",
+        "sources": [
+          "kagawa",
+          "isa-ikusei-qa"
+        ]
+      },
+      {
+        "title": "Hak & kewajiban pekerja",
+        "status": "pending",
+        "body": "Materi hak pekerja (upah, jam kerja, asuransi) dijadwalkan Phase 2 dari sumber MHLW.",
+        "sources": [
+          "mhlw"
+        ]
+      }
+    ]
+  },
+  "ssw": {
+    "title": "特定技能 · Tokutei Ginou (SSW)",
+    "reading": "とくていぎのう · tokutei ginō",
+    "meaning": "Keterampilan khusus (Specified Skilled Worker)",
+    "intro": "Status tinggal untuk tenaga kerja asing yang langsung siap bekerja di bidang yang kekurangan pekerja. Bisa ditempuh langsung dari Indonesia (lulus ujian di luar Jepang) atau setelah Ikusei Shuro.",
+    "timeline": [
+      {
+        "step": "Bahasa sampai A2",
+        "where": "Indonesia",
+        "note": "JFT-Basic (A2) atau JLPT N4, dll."
+      },
+      {
+        "step": "Ujian keterampilan bidang",
+        "where": "Indonesia / Jepang",
+        "note": "Ujian evaluasi SSW 1 sesuai bidang & kategori kerja."
+      },
+      {
+        "step": "Seleksi perusahaan & kontrak",
+        "where": "Indonesia ↔ Jepang",
+        "note": "Wawancara, kontrak kerja yang memenuhi standar."
+      },
+      {
+        "step": "COE & visa",
+        "where": "Jepang → Indonesia",
+        "note": "Certificate of Eligibility (在留資格認定証明書), lalu visa di Kedutaan/Konsulat Jepang."
+      },
+      {
+        "step": "Keberangkatan",
+        "where": "Indonesia",
+        "note": "Ikuti prosedur penempatan resmi Indonesia (KP2MI)."
+      },
+      {
+        "step": "Bekerja sebagai SSW 1",
+        "where": "Jepang",
+        "note": "Maksimal 5 tahun; bisa naik ke SSW 2 di bidang tertentu."
+      }
+    ],
+    "items": [
+      {
+        "title": "SSW 1 vs SSW 2",
+        "status": "set",
+        "table": [
+          [
+            "Aspek",
+            "SSW 1 (1号)",
+            "SSW 2 (2号)"
+          ],
+          [
+            "Masa tinggal",
+            "Maksimal 5 tahun",
+            "Tidak dibatasi (dengan pembaruan)"
+          ],
+          [
+            "Syarat bahasa",
+            "Setara A2 (JFT-Basic, JLPT N4, dll.)",
+            "Setara B1 (JLPT N3, dll.) — sesuai desain sistem baru"
+          ],
+          [
+            "Syarat keterampilan",
+            "Ujian evaluasi SSW 1 / Ginou Kentei 3",
+            "Ujian evaluasi SSW 2, dll."
+          ],
+          [
+            "Bidang",
+            "19 bidang",
+            "11 bidang"
+          ]
+        ],
+        "sources": [
+          "mhlw-shimane"
+        ]
+      },
+      {
+        "title": "Syarat bahasa: JLPT N4 atau JFT-Basic",
+        "status": "set",
+        "body": "Untuk SSW 1 dibutuhkan bahasa Jepang setara A2. Cukup salah satu: JFT-Basic (lulus level A2) atau JLPT N4. Pada 5 Okt 2026, ISA menerbitkan imbauan agar yang sedang mempertimbangkan JLPT N4/N5 juga memanfaatkan JFT-Basic (jadwal ujian lebih sering). Bidang perawatan (介護) punya ujian bahasa tambahan.",
+        "sources": [
+          "mhlw-shimane",
+          "isa-ikusei"
+        ]
+      },
+      {
+        "title": "Tentang JFT-Basic",
+        "status": "set",
+        "body": "JFT-Basic dari Japan Foundation mengukur bahasa Jepang untuk kehidupan sehari-hari, dipakai untuk SSW 1 dan Ikusei Shuro, dan pada prinsipnya diadakan setiap bulan. Format & kriteria kelulusan: cek halaman resmi.",
+        "sources": [
+          "jft"
+        ]
+      },
+      {
+        "title": "Masuk langsung tanpa Ikusei Shuro",
+        "status": "set",
+        "body": "Boleh. Kamu dapat mengikuti ujian keterampilan dan bahasa di luar Jepang, lalu masuk langsung sebagai SSW 1.",
+        "sources": [
+          "mhlw-shimane"
+        ]
+      },
+      {
+        "title": "19 bidang (keputusan kabinet 23 Jan 2026)",
+        "status": "set",
+        "body": "Kebijakan per bidang SSW dan Ikusei Shuro kini disatukan. Bidang baru (antara lain logistik gudang 物流倉庫, daur ulang sumber daya 資源循環, dan linen supply リネンサプライ) dibuka setelah peraturan pelaksanaannya siap.",
+        "sources": [
+          "isa-policy",
+          "isa-ssw-policy"
+        ]
+      },
+      {
+        "title": "Penangguhan COE bidang restoran (外食業)",
+        "status": "impl",
+        "body": "Pemerintah daerah Kagawa melaporkan bahwa sejak 13 April 2026 penerbitan COE SSW 1 bidang restoran dihentikan sementara karena kuota hampir terlampaui. Status terkini belum diverifikasi — cek ISA sebelum memilih bidang ini.",
+        "sources": [
+          "kagawa",
+          "isa-ssw-policy"
+        ]
+      },
+      {
+        "title": "Proses perekrutan, kontrak, COE, visa",
+        "status": "pending",
+        "body": "Alur umum: lulus ujian → diterima perusahaan → kontrak → perusahaan mengajukan COE → visa → berangkat. Detail dokumen dan standar kontrak per bidang akan dimuat setelah diverifikasi dari ISA & ssw.go.jp.",
+        "sources": [
+          "isa-ssw-policy",
+          "ssw"
+        ]
+      },
+      {
+        "title": "Prosedur penempatan dari Indonesia",
+        "status": "pending",
+        "body": "Prosedur penempatan PMI ke Jepang (termasuk lembaga penempatan resmi) mengikuti ketentuan KP2MI. Belum diverifikasi oleh platform ini — cek langsung di KP2MI/SISKOP2MI.",
+        "sources": [
+          "kp2mi",
+          "siskop2mi"
+        ]
+      }
+    ]
+  }
+}

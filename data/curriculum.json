@@ -1,0 +1,38 @@
+{
+  "levels": [
+    {
+      "id": "L0", "code": "Level 0", "title": "Persiapan Dasar", "jp": "基礎", "romaji": "kiso",
+      "fn": "Fondasi untuk semua jalur. Tidak ada ujian resmi, tapi tanpa ini kamu tidak bisa membaca materi N5.",
+      "requiredFor": { "ikusei": "Fondasi", "ssw": "Fondasi" },
+      "available": true, "file": "data/lessons/level0.json"
+    },
+    {
+      "id": "L1", "code": "Level 1", "title": "JLPT N5", "jp": "日本語能力試験 N5", "romaji": "nihongo nōryoku shiken enu go",
+      "fn": "Sertifikat bahasa paling dasar. Untuk Ikusei Shuro, N5 adalah salah satu cara membuktikan level A1 (bisa juga JFT-Basic A1 atau kursus A1).",
+      "requiredFor": { "ikusei": "Salah satu opsi bukti A1", "ssw": "Tidak wajib — batu loncatan ke N4" },
+      "available": false, "phase": 2,
+      "topics": ["Kosakata N5", "Tata bahasa N5", "Kanji dasar", "Membaca", "Mendengarkan", "Percakapan sederhana", "Latihan soal", "Evaluasi akhir"]
+    },
+    {
+      "id": "L2", "code": "Level 2", "title": "JLPT N4", "jp": "日本語能力試験 N4", "romaji": "nihongo nōryoku shiken enu yon",
+      "fn": "Bukti level A2. Memenuhi syarat bahasa SSW 1 dan transisi Ikusei Shuro → SSW 1.",
+      "requiredFor": { "ikusei": "Target untuk pindah ke SSW 1 (atau JFT-Basic A2)", "ssw": "Wajib salah satu: N4 atau JFT-Basic A2" },
+      "available": false, "phase": 2,
+      "topics": ["Kosakata N4", "Tata bahasa N4", "Kanji N4", "Membaca teks pendek", "Mendengarkan percakapan", "Komunikasi sehari-hari", "Instruksi kerja sederhana", "Latihan ujian"]
+    },
+    {
+      "id": "L3", "code": "Level 3", "title": "JFT-Basic", "jp": "国際交流基金日本語基礎テスト", "romaji": "kokusai kōryū kikin nihongo kiso tesuto",
+      "fn": "Ujian Japan Foundation berbasis komputer, fokus komunikasi sehari-hari. Hasil A2 memenuhi syarat bahasa SSW 1; ISA mengimbau pemanfaatannya (Okt 2026).",
+      "requiredFor": { "ikusei": "Opsi bukti A1 / target A2", "ssw": "Alternatif setara N4" },
+      "available": false, "phase": 2,
+      "topics": ["A1 dan A2", "Kehidupan sehari-hari", "Komunikasi praktis", "Pemahaman percakapan", "Simulasi ujian", "Latihan berdasarkan format resmi"]
+    },
+    {
+      "id": "L4", "code": "Level 4", "title": "JLPT N3", "jp": "日本語能力試験 N3", "romaji": "nihongo nōryoku shiken enu san",
+      "fn": "Bukti level B1. Dibutuhkan untuk SSW 2 menurut desain sistem baru; berguna untuk posisi koordinator/leader.",
+      "requiredFor": { "ikusei": "Tidak wajib", "ssw": "Untuk SSW 2" },
+      "available": false, "phase": 2,
+      "topics": ["Tata bahasa lanjutan", "Kanji dan kosakata", "Membaca teks panjang", "Mendengarkan percakapan kompleks", "Komunikasi tempat kerja"]
+    }
+  ]
+}

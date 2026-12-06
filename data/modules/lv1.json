@@ -1,0 +1,578 @@
+{
+  "modules": [
+    {
+      "id": "lv1-sistem",
+      "title": "Sistem Kerja di Jepang",
+      "jp": "日本の働き方",
+      "kana": "にほんの はたらきかた",
+      "romaji": "nihon no hatarakikata",
+      "estimate": "30 menit",
+      "kind": "text",
+      "goal": "Mengenal ritme kerja harian dan istilah yang akan langsung kamu dengar di hari pertama.",
+      "sections": [
+        {
+          "h": "Ritme kerja harian",
+          "p": "Banyak tempat kerja, terutama konstruksi dan pabrik, dimulai dengan 朝礼 (chōrei, apel pagi): pengumuman, senam ringan, dan briefing keselamatan. Datang sebelum jam mulai adalah kebiasaan umum.",
+          "tag": "tip"
+        },
+        {
+          "h": "報連相 (hō-ren-sō)",
+          "p": "Prinsip komunikasi kerja: 報告 (hōkoku, melapor hasil), 連絡 (renraku, memberi kabar), 相談 (sōdan, berkonsultasi sebelum memutuskan). Pekerja yang rajin hō-ren-sō dinilai bisa dipercaya.",
+          "tag": "tip"
+        },
+        {
+          "h": "Hierarki dan senpai",
+          "p": "Kamu akan dibimbing 先輩 (senpai, senior) dan bertanggung jawab kepada 上司 (jōshi, atasan). Bahasa sopan です/ます dipakai kepada keduanya.",
+          "tag": "tip"
+        },
+        {
+          "h": "Syarat kerja harus tertulis",
+          "p": "Pedoman MHLW meminta pemberi kerja menjelaskan isi pekerjaan, masa kontrak, tempat kerja, jam kerja, hari libur, upah, dan asuransi secara tertulis saat merekrut pekerja asing.",
+          "tag": "guide",
+          "src": [
+            "mhlw-guide"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "jp": "朝礼",
+          "furi": "朝礼[ちょうれい]",
+          "kana": "ちょうれい",
+          "romaji": "chōrei",
+          "baca": "choo-ree",
+          "arti": "apel / briefing pagi"
+        },
+        {
+          "jp": "報告",
+          "furi": "報告[ほうこく]",
+          "kana": "ほうこく",
+          "romaji": "hōkoku",
+          "baca": "hoo-ko-ku",
+          "arti": "laporan"
+        },
+        {
+          "jp": "連絡",
+          "furi": "連絡[れんらく]",
+          "kana": "れんらく",
+          "romaji": "renraku",
+          "baca": "ren-ra-ku",
+          "arti": "kabar / pemberitahuan"
+        },
+        {
+          "jp": "相談",
+          "furi": "相談[そうだん]",
+          "kana": "そうだん",
+          "romaji": "sōdan",
+          "baca": "soo-dan",
+          "arti": "konsultasi"
+        },
+        {
+          "jp": "先輩",
+          "furi": "先輩[せんぱい]",
+          "kana": "せんぱい",
+          "romaji": "senpai",
+          "baca": "sem-pai",
+          "arti": "senior"
+        },
+        {
+          "jp": "上司",
+          "furi": "上司[じょうし]",
+          "kana": "じょうし",
+          "romaji": "jōshi",
+          "baca": "joo-shi",
+          "arti": "atasan"
+        },
+        {
+          "jp": "残業",
+          "furi": "残業[ざんぎょう]",
+          "kana": "ざんぎょう",
+          "romaji": "zangyō",
+          "baca": "zan-gyoo",
+          "arti": "lembur"
+        }
+      ],
+      "ex": [
+        {
+          "t": "mc",
+          "q": "報連相 terdiri dari…",
+          "opts": [
+            "Laporan, kabar, konsultasi",
+            "Gaji, libur, lembur",
+            "Helm, sepatu, sarung tangan",
+            "Senpai, atasan, rekan"
+          ],
+          "a": 0,
+          "why": "報告・連絡・相談 = laporan, kabar, konsultasi."
+        },
+        {
+          "t": "mc",
+          "q": "朝礼 adalah…",
+          "opts": [
+            "Makan siang bersama",
+            "Apel/briefing pagi",
+            "Rapat akhir tahun",
+            "Lembur"
+          ],
+          "a": 1,
+          "why": "朝礼 (chōrei) = apel pagi, sering berisi briefing keselamatan."
+        },
+        {
+          "t": "mc",
+          "q": "Menurut pedoman MHLW, syarat kerja untuk pekerja asing dijelaskan…",
+          "opts": [
+            "Secara lisan saja",
+            "Secara tertulis",
+            "Setelah tiba di Jepang saja",
+            "Tidak perlu dijelaskan"
+          ],
+          "a": 1,
+          "why": "Pedoman MHLW meminta syarat kerja dijelaskan lewat dokumen tertulis."
+        }
+      ]
+    },
+    {
+      "id": "lv1-budaya",
+      "title": "Budaya Kerja dan Disiplin",
+      "jp": "職場のマナー",
+      "kana": "しょくばの マナー",
+      "romaji": "shokuba no manā",
+      "estimate": "30 menit",
+      "kind": "text",
+      "goal": "Memahami kebiasaan yang membuat atasan dan rekan Jepang percaya kepadamu.",
+      "sections": [
+        {
+          "h": "Tepat waktu",
+          "p": "Terlambat beberapa menit pun dianggap serius. Jika akan terlambat, hubungi atasan sebelum jam mulai — bukan sesudahnya.",
+          "tag": "tip"
+        },
+        {
+          "h": "Salam dan membungkuk",
+          "p": "おはようございます saat datang, お疲れ様です kepada rekan, お先に失礼します saat pulang lebih dulu. Salam yang jelas adalah tanda sikap kerja.",
+          "tag": "tip"
+        },
+        {
+          "h": "Bertanya itu baik",
+          "p": "Mengerjakan sesuatu tanpa paham bisa berbahaya. Lebih baik berkata すみません、もう一度お願いします daripada menebak.",
+          "tag": "tip"
+        },
+        {
+          "h": "Kebersihan dan kerapian",
+          "p": "Merapikan alat dan area kerja setelah selesai adalah bagian dari pekerjaan, bukan tugas tambahan. Ini dasar dari 5S yang kamu pelajari di Level 6.",
+          "tag": "tip"
+        }
+      ],
+      "items": [
+        {
+          "jp": "遅刻",
+          "furi": "遅刻[ちこく]",
+          "kana": "ちこく",
+          "romaji": "chikoku",
+          "baca": "chi-ko-ku",
+          "arti": "terlambat"
+        },
+        {
+          "jp": "もう一度お願いします。",
+          "furi": "もう一度[いちど]お願[ねが]いします。",
+          "kana": "もういちど おねがいします。",
+          "romaji": "mō ichido onegai shimasu.",
+          "baca": "moo i-chi-do o-ne-ga-i shi-mas",
+          "arti": "Tolong sekali lagi."
+        },
+        {
+          "jp": "片付け",
+          "furi": "片付[かたづ]け",
+          "kana": "かたづけ",
+          "romaji": "katazuke",
+          "baca": "ka-ta-zu-ke",
+          "arti": "beres-beres / merapikan"
+        },
+        {
+          "jp": "遅れます。",
+          "furi": "遅[おく]れます。",
+          "kana": "おくれます。",
+          "romaji": "okuremasu.",
+          "baca": "o-ku-re-mas",
+          "arti": "(Saya) akan terlambat."
+        }
+      ],
+      "ex": [
+        {
+          "t": "mc",
+          "q": "Kamu akan terlambat karena kereta berhenti. Yang terbaik…",
+          "opts": [
+            "Datang saja, jelaskan nanti",
+            "Hubungi atasan sebelum jam mulai",
+            "Tidak masuk hari itu",
+            "Minta teman bilang"
+          ],
+          "a": 1,
+          "why": "Kabari atasan sebelum jam mulai — ini bagian dari 連絡."
+        },
+        {
+          "t": "fill",
+          "q": "Tidak paham instruksi: すみません、もう＿＿お願いします。",
+          "opts": [
+            "一度",
+            "一人",
+            "一日",
+            "一つ"
+          ],
+          "a": 0,
+          "why": "もう一度 = sekali lagi."
+        },
+        {
+          "t": "mc",
+          "q": "片付け artinya…",
+          "opts": [
+            "Merapikan",
+            "Memotong",
+            "Mengukur",
+            "Melapor"
+          ],
+          "a": 0,
+          "why": "片付け (katazuke) = merapikan."
+        }
+      ]
+    },
+    {
+      "id": "lv1-hak",
+      "title": "Hak dan Kewajiban Pekerja Asing",
+      "jp": "外国人労働者の権利",
+      "kana": "がいこくじん ろうどうしゃの けんり",
+      "romaji": "gaikokujin rōdōsha no kenri",
+      "estimate": "40 menit",
+      "kind": "text",
+      "goal": "Tahu bahwa kamu dilindungi hukum yang sama dengan pekerja Jepang dan ke mana mencari bantuan.",
+      "sections": [
+        {
+          "h": "Hukum yang sama berlaku untukmu",
+          "p": "Selama bekerja di Jepang, UU Standar Ketenagakerjaan (労働基準法), UU Upah Minimum, UU K3, dan asuransi kecelakaan kerja berlaku juga untuk pekerja asing. Diskriminasi syarat kerja berdasarkan kewarganegaraan dilarang.",
+          "tag": "rule",
+          "src": [
+            "mhlw-law"
+          ]
+        },
+        {
+          "h": "Asuransi kerja dan sosial",
+          "p": "Asuransi kerja (雇用保険), asuransi kecelakaan kerja (労災保険), asuransi kesehatan (健康保険), dan pensiun (厚生年金) berlaku untuk pekerja asing sesuai ketentuan.",
+          "tag": "guide",
+          "src": [
+            "mhlw-guide",
+            "mhlw-law"
+          ]
+        },
+        {
+          "h": "Pengembalian iuran pensiun saat pulang",
+          "p": "Pekerja asing yang sudah membayar iuran pensiun 厚生年金 minimal 6 bulan dapat mengajukan klaim pengembalian (脱退一時金) setelah pulang ke negara asal.",
+          "tag": "guide",
+          "src": [
+            "mhlw-leaflet"
+          ]
+        },
+        {
+          "h": "Kewajibanmu",
+          "p": "Bekerja sesuai status tinggal, mematuhi aturan keselamatan, melapor alamat tepat waktu, dan membawa kartu izin tinggal (在留カード).",
+          "tag": "rule",
+          "src": [
+            "isa-address",
+            "isa-card"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "jp": "労働基準法",
+          "furi": "労働基準法[ろうどうきじゅんほう]",
+          "kana": "ろうどうきじゅんほう",
+          "romaji": "rōdō kijun hō",
+          "baca": "roo-doo ki-jun hoo",
+          "arti": "UU Standar Ketenagakerjaan"
+        },
+        {
+          "jp": "最低賃金",
+          "furi": "最低賃金[さいていちんぎん]",
+          "kana": "さいていちんぎん",
+          "romaji": "saitei chingin",
+          "baca": "sai-tee chin-gin",
+          "arti": "upah minimum"
+        },
+        {
+          "jp": "労災",
+          "furi": "労災[ろうさい]",
+          "kana": "ろうさい",
+          "romaji": "rōsai",
+          "baca": "roo-sai",
+          "arti": "kecelakaan kerja (dan asuransinya)"
+        },
+        {
+          "jp": "雇用保険",
+          "furi": "雇用保険[こようほけん]",
+          "kana": "こようほけん",
+          "romaji": "koyō hoken",
+          "baca": "ko-yoo ho-ken",
+          "arti": "asuransi kerja"
+        },
+        {
+          "jp": "在留カード",
+          "furi": "在留[ざいりゅう]カード",
+          "kana": "ざいりゅうカード",
+          "romaji": "zairyū kādo",
+          "baca": "zai-ryuu kaa-do",
+          "arti": "kartu izin tinggal"
+        }
+      ],
+      "ex": [
+        {
+          "t": "mc",
+          "q": "Apakah UU Upah Minimum Jepang berlaku untuk pekerja asing?",
+          "opts": [
+            "Ya, berlaku",
+            "Tidak",
+            "Hanya untuk SSW 2",
+            "Hanya jika ada kontrak bahasa Jepang"
+          ],
+          "a": 0,
+          "why": "MHLW: UU Upah Minimum berlaku tanpa memandang kewarganegaraan."
+        },
+        {
+          "t": "mc",
+          "q": "労災 berkaitan dengan…",
+          "opts": [
+            "Kecelakaan kerja",
+            "Pajak",
+            "Visa",
+            "Libur nasional"
+          ],
+          "a": 0,
+          "why": "労災 = kecelakaan kerja dan asuransinya."
+        },
+        {
+          "t": "kanji",
+          "q": "Cara baca 「在留カード」",
+          "opts": [
+            "ざいりゅうカード",
+            "ざいりカード",
+            "じゅうりゅうカード",
+            "さいりゅうカード"
+          ],
+          "a": 0,
+          "why": "在留 = ざいりゅう (zairyū)."
+        }
+      ]
+    },
+    {
+      "id": "lv1-biaya",
+      "title": "Biaya Hidup dan Potongan Gaji",
+      "jp": "生活費と給料",
+      "kana": "せいかつひと きゅうりょう",
+      "romaji": "seikatsuhi to kyūryō",
+      "estimate": "30 menit",
+      "kind": "text",
+      "goal": "Memahami komponen biaya hidup dan potongan gaji agar bisa menilai tawaran kerja secara realistis.",
+      "sections": [
+        {
+          "h": "Gaji kotor ≠ gaji bersih",
+          "p": "Dari 給料 (gaji) dipotong iuran asuransi sosial yang berlaku untuk pekerja asing: asuransi kesehatan, pensiun, dan asuransi kerja.",
+          "tag": "guide",
+          "src": [
+            "mhlw-guide"
+          ]
+        },
+        {
+          "h": "Pajak",
+          "p": "Selain asuransi, ada pajak penghasilan (所得税) dan pajak penduduk (住民税). Pajak penduduk dihitung dari penghasilan tahun sebelumnya, sehingga biasanya baru terasa di tahun kedua. Pastikan detailnya ke perusahaan.",
+          "tag": "unverified"
+        },
+        {
+          "h": "Komponen biaya hidup",
+          "p": "Sewa (家賃), listrik-air-gas (光熱費), makan, transportasi, ponsel, dan kiriman untuk keluarga. Tanyakan apakah asrama disediakan dan berapa potongannya — harus tertulis di kontrak.",
+          "tag": "tip"
+        },
+        {
+          "h": "Angka bervariasi",
+          "p": "Upah minimum dan biaya hidup berbeda per prefektur. NICHIYOUBI tidak mencantumkan angka gaji agar tidak menyesatkan; cek di kontrak dan situs resmi prefektur.",
+          "tag": "unverified"
+        }
+      ],
+      "items": [
+        {
+          "jp": "給料",
+          "furi": "給料[きゅうりょう]",
+          "kana": "きゅうりょう",
+          "romaji": "kyūryō",
+          "baca": "kyuu-ryoo",
+          "arti": "gaji"
+        },
+        {
+          "jp": "手取り",
+          "furi": "手取[てど]り",
+          "kana": "てどり",
+          "romaji": "tedori",
+          "baca": "te-do-ri",
+          "arti": "gaji bersih (yang diterima)"
+        },
+        {
+          "jp": "家賃",
+          "furi": "家賃[やちん]",
+          "kana": "やちん",
+          "romaji": "yachin",
+          "baca": "ya-chin",
+          "arti": "uang sewa"
+        },
+        {
+          "jp": "寮",
+          "furi": "寮[りょう]",
+          "kana": "りょう",
+          "romaji": "ryō",
+          "baca": "ryoo",
+          "arti": "asrama"
+        },
+        {
+          "jp": "税金",
+          "furi": "税金[ぜいきん]",
+          "kana": "ぜいきん",
+          "romaji": "zeikin",
+          "baca": "zee-kin",
+          "arti": "pajak"
+        }
+      ],
+      "ex": [
+        {
+          "t": "mc",
+          "q": "手取り adalah…",
+          "opts": [
+            "Gaji kotor",
+            "Gaji bersih yang diterima",
+            "Bonus",
+            "Uang lembur"
+          ],
+          "a": 1,
+          "why": "手取り = jumlah yang benar-benar diterima setelah potongan."
+        },
+        {
+          "t": "mc",
+          "q": "Potongan asrama sebaiknya…",
+          "opts": [
+            "Disepakati lisan",
+            "Tertulis di kontrak",
+            "Ditanyakan setelah tiba",
+            "Tidak usah ditanyakan"
+          ],
+          "a": 1,
+          "why": "Semua potongan harus jelas dan tertulis."
+        },
+        {
+          "t": "kanji",
+          "q": "Cara baca 「家賃」",
+          "opts": [
+            "やちん",
+            "いえちん",
+            "かちん",
+            "やじん"
+          ],
+          "a": 0,
+          "why": "家賃 = やちん (yachin)."
+        }
+      ]
+    },
+    {
+      "id": "lv1-jalur",
+      "title": "Mengenal Jalur Kerja ke Jepang",
+      "jp": "日本で働く道",
+      "kana": "にほんで はたらく みち",
+      "romaji": "nihon de hataraku michi",
+      "estimate": "30 menit",
+      "kind": "text",
+      "goal": "Membedakan Ikusei Shuro dan Tokutei Ginou sebelum memilih.",
+      "sections": [
+        {
+          "h": "Ikusei Shuro (育成就労)",
+          "p": "Program pengembangan SDM ±3 tahun yang dimulai 1 April 2027, menggantikan Ginou Jisshu. Syarat bahasa sebelum kerja: setara A1. Target akhir: lulus ujian untuk pindah ke SSW 1.",
+          "tag": "rule",
+          "src": [
+            "kagawa",
+            "mhlw-shimane"
+          ]
+        },
+        {
+          "h": "Tokutei Ginou (特定技能)",
+          "p": "Status untuk pekerja yang sudah siap kerja: bahasa A2 (JLPT N4 atau JFT-Basic) + ujian keterampilan bidang. Bisa langsung dari Indonesia.",
+          "tag": "rule",
+          "src": [
+            "mhlw-shimane"
+          ]
+        },
+        {
+          "h": "Mana yang cocok?",
+          "p": "Belum punya pengalaman dan baru mulai bahasa → Ikusei Shuro lebih realistis. Sudah A2 dan siap ujian keterampilan → SSW langsung. Detail resmi ada di Level 5.",
+          "tag": "tip"
+        }
+      ],
+      "items": [
+        {
+          "jp": "育成就労",
+          "furi": "育成就労[いくせいしゅうろう]",
+          "kana": "いくせいしゅうろう",
+          "romaji": "ikusei shūrō",
+          "baca": "i-ku-see shuu-roo",
+          "arti": "pengembangan keterampilan melalui kerja"
+        },
+        {
+          "jp": "特定技能",
+          "furi": "特定技能[とくていぎのう]",
+          "kana": "とくていぎのう",
+          "romaji": "tokutei ginō",
+          "baca": "to-ku-tee gi-noo",
+          "arti": "keterampilan khusus (SSW)"
+        },
+        {
+          "jp": "技能実習",
+          "furi": "技能実習[ぎのうじっしゅう]",
+          "kana": "ぎのうじっしゅう",
+          "romaji": "ginō jisshū",
+          "baca": "gi-noo jis-shuu",
+          "arti": "magang teknis (sistem lama)"
+        }
+      ],
+      "ex": [
+        {
+          "t": "mc",
+          "q": "Syarat bahasa SSW 1 adalah setara…",
+          "opts": [
+            "A1",
+            "A2",
+            "B1",
+            "Tidak ada"
+          ],
+          "a": 1,
+          "why": "SSW 1: setara A2 (JLPT N4 atau JFT-Basic)."
+        },
+        {
+          "t": "mc",
+          "q": "Ikusei Shuro mulai menerima peserta pada…",
+          "opts": [
+            "1 April 2026",
+            "1 April 2027",
+            "1 Januari 2028",
+            "Sudah sejak 2019"
+          ],
+          "a": 1,
+          "why": "Penerimaan dimulai 1 April 2027."
+        },
+        {
+          "t": "kanji",
+          "q": "Cara baca 「特定技能」",
+          "opts": [
+            "とくていぎのう",
+            "とくべつぎのう",
+            "とくていぎじゅつ",
+            "どくていぎのう"
+          ],
+          "a": 0,
+          "why": "特定技能 = とくていぎのう."
+        }
+      ]
+    }
+  ]
+}

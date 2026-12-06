@@ -1,0 +1,99 @@
+{
+  "modules": [
+    {
+      "id": "s-legal",
+      "title": "Cek Legalitas Lembaga & Hindari Penipuan",
+      "jp": "詐欺に注意",
+      "kana": "さぎに ちゅうい",
+      "romaji": "sagi ni chūi",
+      "estimate": "45 menit",
+      "kind": "text",
+      "goal": "Mengenali tanda penipuan penempatan kerja dan cara mengecek lembaga resmi.",
+      "sections": [
+        {
+          "h": "Cek lembaga di sumber resmi",
+          "p": "Prosedur penempatan PMI dan daftar lembaga resmi dikelola KP2MI/SISKOP2MI. Cek nama dan izin lembaga di sana sebelum mendaftar atau membayar.",
+          "tag": "unverified",
+          "src": [
+            "kp2mi",
+            "siskop2mi"
+          ]
+        },
+        {
+          "h": "Tanda bahaya",
+          "p": "Janji pasti lolos/pasti berangkat, biaya besar tanpa rincian, transfer ke rekening pribadi, paspor ditahan, tidak ada kontrak tertulis, atau desakan membayar hari ini juga.",
+          "tag": "tip"
+        },
+        {
+          "h": "NICHIYOUBI bukan agen",
+          "p": "Platform ini tidak menyalurkan tenaga kerja dan tidak menjanjikan kelulusan, pekerjaan, visa, atau keberangkatan.",
+          "tag": "tip"
+        }
+      ],
+      "items": [
+        {
+          "jp": "詐欺",
+          "furi": "詐欺[さぎ]",
+          "kana": "さぎ",
+          "romaji": "sagi",
+          "baca": "sa-gi",
+          "arti": "penipuan"
+        },
+        {
+          "jp": "送出機関",
+          "furi": "送出機関[そうしゅつきかん]",
+          "kana": "そうしゅつきかん",
+          "romaji": "sōshutsu kikan",
+          "baca": "soo-shu-tsu ki-kan",
+          "arti": "lembaga pengirim"
+        },
+        {
+          "jp": "領収書",
+          "furi": "領収書[りょうしゅうしょ]",
+          "kana": "りょうしゅうしょ",
+          "romaji": "ryōshūsho",
+          "baca": "ryoo-shuu-sho",
+          "arti": "kuitansi"
+        }
+      ],
+      "ex": [
+        {
+          "t": "mc",
+          "q": "Mana yang merupakan tanda bahaya?",
+          "opts": [
+            "Kontrak tertulis lengkap",
+            "Janji \"pasti berangkat bulan depan\" + transfer ke rekening pribadi",
+            "Rincian biaya resmi",
+            "Lembaga terdaftar di KP2MI"
+          ],
+          "a": 1,
+          "why": "Janji pasti + rekening pribadi = tanda penipuan."
+        },
+        {
+          "t": "mc",
+          "q": "Siapa yang boleh menyimpan paspormu?",
+          "opts": [
+            "Kamu sendiri",
+            "Agen",
+            "Teman agen",
+            "Siapa saja"
+          ],
+          "a": 0,
+          "why": "Paspor adalah dokumen pribadi; jangan serahkan untuk ditahan."
+        },
+        {
+          "t": "kanji",
+          "q": "Cara baca 「領収書」",
+          "opts": [
+            "りょうしゅうしょ",
+            "りょうしゅしょ",
+            "れいしゅうしょ",
+            "りょうしゅうがき"
+          ],
+          "a": 0,
+          "why": "領収書 = りょうしゅうしょ (kuitansi)."
+        }
+      ]
+    }
+  ]
+}

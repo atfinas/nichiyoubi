@@ -1,0 +1,34 @@
+{
+  "app": "NICHIYOUBI",
+  "tagline": "Persiapkan Dirimu. Bangun Karier di Jepang.",
+  "version": "0.4.0",
+  "lastChecked": "2026-12-06",
+  "phases": [
+    {
+      "id": 1,
+      "title": "Dashboard, roadmap 8 level, pilihan jalur & bidang, progres lokal",
+      "status": "ready"
+    },
+    {
+      "id": 2,
+      "title": "Bahasa: Level 0 lengkap, paket awal N5 & N4/JFT-Basic",
+      "status": "partial"
+    },
+    {
+      "id": 3,
+      "title": "Spesialisasi konstruksi & manufaktur, simulasi tempat kerja",
+      "status": "partial"
+    },
+    {
+      "id": 4,
+      "title": "Exam Center (bank 5 tipe soal + simulasi), Career Readiness",
+      "status": "ready"
+    },
+    {
+      "id": 5,
+      "title": "Akun Supabase, kode aktivasi, materi premium, sinkron progres",
+      "status": "ready"
+    }
+  ],
+  "disclaimer": "NICHIYOUBI adalah platform belajar, bukan agen penyalur tenaga kerja. Kami tidak menjanjikan kelulusan, pekerjaan, visa, atau keberangkatan. Selalu cek ketentuan terbaru di sumber resmi."
+}

@@ -1,0 +1,239 @@
+{
+  "note": "Tautan beranda resmi diberikan apa adanya. Halaman spesifik hanya dicantumkan jika sudah dibuka dan diperiksa pada tanggal yang tertulis.",
+  "sources": [
+    {
+      "id": "isa",
+      "org": "Immigration Services Agency of Japan (出入国在留管理庁)",
+      "title": "Beranda ISA",
+      "url": "https://www.moj.go.jp/isa/",
+      "use": "Ikusei Shuro, Tokutei Ginou, status tinggal, kebijakan pekerja asing",
+      "checked": "2026-12-05",
+      "kind": "home"
+    },
+    {
+      "id": "isa-ikusei",
+      "org": "ISA",
+      "title": "育成就労制度 — halaman utama & daftar pembaruan",
+      "url": "https://www.moj.go.jp/isa/applications/index_00005.html",
+      "use": "Pembaruan resmi Ikusei Shuro: pedoman operasional per bidang, MOC bilateral, Q&A",
+      "checked": "2026-12-05",
+      "kind": "page"
+    },
+    {
+      "id": "isa-ikusei-qa",
+      "org": "ISA",
+      "title": "育成就労制度 Q&A",
+      "url": "https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html",
+      "use": "Tanya-jawab resmi: kuota, kursus A1/A2, kesepakatan bilateral",
+      "checked": "2026-12-05",
+      "kind": "page"
+    },
+    {
+      "id": "isa-policy",
+      "org": "ISA",
+      "title": "Kebijakan dasar & kebijakan per bidang (分野別運用方針) SSW + Ikusei",
+      "url": "https://www.moj.go.jp/isa/03_00169.html",
+      "use": "Daftar 19 bidang SSW, bidang yang tidak dibuka untuk Ikusei Shuro, keputusan kabinet 23 Jan 2026",
+      "checked": "2026-12-05",
+      "kind": "page"
+    },
+    {
+      "id": "isa-ssw-policy",
+      "org": "ISA",
+      "title": "特定技能制度 — kebijakan & pedoman operasional",
+      "url": "https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00132.html",
+      "use": "Kebijakan dasar dan pedoman operasional Tokutei Ginou",
+      "checked": "2026-12-05",
+      "kind": "page"
+    },
+    {
+      "id": "isa-2024",
+      "org": "ISA",
+      "title": "Keputusan kabinet 29 Maret 2024 (penambahan bidang & kategori kerja)",
+      "url": "https://www.moj.go.jp/isa/applications/ssw/2024.03.29.kakugikettei.html",
+      "use": "Tambahan 7 kategori kerja di bidang manufaktur produk industri",
+      "checked": "2026-12-05",
+      "kind": "page"
+    },
+    {
+      "id": "mhlw-shimane",
+      "org": "MHLW — Biro Tenaga Kerja Shimane (島根労働局)",
+      "title": "Materi ringkasan sistem Ikusei Shuro → SSW (PDF)",
+      "url": "https://jsite.mhlw.go.jp/shimane-roudoukyoku/content/contents/002767031.pdf",
+      "use": "Skema bahasa A1 → A2 → B1 dan syarat transisi ke SSW 1/SSW 2",
+      "checked": "2026-12-05",
+      "kind": "page"
+    },
+    {
+      "id": "kagawa",
+      "org": "Pemerintah Prefektur Kagawa — 労働政策課",
+      "title": "Info terbaru sistem & regulasi tenaga kerja asing (perbandingan Ginou Jisshu vs Ikusei Shuro)",
+      "url": "https://www.pref.kagawa.lg.jp/rosei/koyo/taisaku/gaikokujin/gaikokujin_seido.html",
+      "use": "Tabel perbandingan resmi pemerintah daerah: tujuan, durasi, pindah kerja, syarat bahasa, transisi SSW",
+      "checked": "2026-12-05",
+      "kind": "page"
+    },
+    {
+      "id": "ssw",
+      "org": "Specified Skilled Worker Official Website",
+      "title": "Beranda ssw.go.jp",
+      "url": "https://www.ssw.go.jp/",
+      "use": "Bidang kerja SSW, ujian keterampilan, kemampuan bahasa",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "jpf",
+      "org": "Japan Foundation",
+      "title": "Beranda Japan Foundation",
+      "url": "https://www.jpf.go.jp/",
+      "use": "JFT-Basic, materi bahasa Jepang",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "jlpt",
+      "org": "JLPT Official",
+      "title": "Beranda JLPT",
+      "url": "https://www.jlpt.jp/",
+      "use": "Struktur ujian, level N5–N1, pendaftaran, contoh soal resmi",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "otit",
+      "org": "OTIT (外国人技能実習機構)",
+      "title": "Beranda OTIT",
+      "url": "https://www.otit.go.jp/",
+      "use": "Ginou Jisshu dan transisi ke Ikusei Shuro",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "mhlw",
+      "org": "Ministry of Health, Labour and Welfare",
+      "title": "Beranda MHLW",
+      "url": "https://www.mhlw.go.jp/",
+      "use": "Ketenagakerjaan, hak pekerja, keselamatan kerja",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "mlit",
+      "org": "Ministry of Land, Infrastructure, Transport and Tourism",
+      "title": "Beranda MLIT",
+      "url": "https://www.mlit.go.jp/",
+      "use": "Sektor konstruksi",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "meti",
+      "org": "Ministry of Economy, Trade and Industry",
+      "title": "Beranda METI",
+      "url": "https://www.meti.go.jp/",
+      "use": "Sektor industri dan manufaktur",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "kp2mi",
+      "org": "Kementerian Pelindungan Pekerja Migran Indonesia",
+      "title": "Beranda KP2MI",
+      "url": "https://www.kp2mi.go.id/",
+      "use": "Prosedur penempatan, pelindungan pekerja, lembaga penempatan resmi",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "siskop2mi",
+      "org": "SISKOP2MI",
+      "title": "Beranda SISKOP2MI",
+      "url": "https://siskop2mi.bp2mi.go.id/",
+      "use": "Info negara tujuan, prosedur dan lembaga resmi",
+      "checked": null,
+      "kind": "home"
+    },
+    {
+      "id": "isa-transition",
+      "org": "ISA",
+      "title": "Leaflet: Ketentuan transisi Ginou Jisshu setelah Ikusei Shuro berlaku (PDF)",
+      "url": "https://www.moj.go.jp/isa/content/001452771.pdf",
+      "use": "Status peserta Ginou Jisshu yang sudah berjalan & batas masuk 30 Juni 2027",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "isa-preapp",
+      "org": "ISA",
+      "title": "育成就労 — permohonan sebelum tanggal berlaku (施行日前申請)",
+      "url": "https://www.moj.go.jp/isa/03_00174",
+      "use": "Jadwal permohonan izin lembaga & rencana Ikusei Shuro di OTIT",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "mhlw-law",
+      "org": "MHLW",
+      "title": "Hukum ketenagakerjaan berlaku juga untuk pekerja asing",
+      "url": "https://www.mhlw.go.jp/www2/topics/seido/anteikyoku/gairou/980908gai07.htm",
+      "use": "UU Standar Ketenagakerjaan, upah minimum, K3, asuransi kecelakaan kerja & asuransi kerja berlaku tanpa memandang kewarganegaraan",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "mhlw-guide",
+      "org": "MHLW",
+      "title": "Pedoman pengelolaan tenaga kerja asing bagi pemberi kerja (告示第276号)",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00005370",
+      "use": "Kewajiban pemberi kerja: menjelaskan syarat kerja tertulis, asuransi sosial, K3",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "mhlw-leaflet",
+      "org": "MHLW",
+      "title": "Leaflet pengelolaan tenaga kerja asing (PDF)",
+      "url": "https://www.mhlw.go.jp/bunya/koyou/other34/dl/02_0001.pdf",
+      "use": "Klaim pengembalian iuran pensiun (脱退一時金) saat pulang setelah ≥6 bulan",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "isa-address",
+      "org": "ISA",
+      "title": "Lapor alamat tempat tinggal setelah masuk Jepang",
+      "url": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00021.html",
+      "use": "Batas 14 hari sejak menetapkan tempat tinggal",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "isa-card",
+      "org": "ISA",
+      "title": "FAQ Kartu Izin Tinggal (在留カード)",
+      "url": "https://www.moj.go.jp/isa/publications/faq/newimmiact_4_port-city.html",
+      "use": "Penerbitan kartu di bandara utama atau dikirim setelah lapor alamat",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "jft",
+      "org": "Japan Foundation",
+      "title": "JFT-Basic (国際交流基金日本語基礎テスト)",
+      "url": "https://www.jpf.go.jp/jft-basic/",
+      "use": "Ujian bahasa untuk kehidupan sehari-hari; dipakai untuk SSW 1 dan Ikusei Shuro; pada prinsipnya tiap bulan",
+      "checked": "2026-12-06",
+      "kind": "page"
+    },
+    {
+      "id": "jitco",
+      "org": "JITCO",
+      "title": "Beranda JITCO",
+      "url": "https://www.jitco.or.jp/",
+      "use": "Informasi Ginou Jisshu & dukungan penerimaan",
+      "checked": null,
+      "kind": "home"
+    }
+  ]
+}

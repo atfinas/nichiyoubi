@@ -1,2 +1,129 @@
-# nichiyoubi
-Platform persiapan karier ke Jepang
+# NICHIYOUBI — Japan Career Roadmap
+
+> Persiapkan Dirimu. Bangun Karier di Jepang.
+
+Platform belajar statis (HTML + CSS + JavaScript murni, tanpa build, tanpa backend). Biaya hosting Rp0.
+
+## Struktur folder
+
+```
+nichiyoubi/
+├── index.html               # kerangka aplikasi (sidebar, tab bar, area konten)
+├── manifest.webmanifest     # PWA: nama, ikon, warna
+├── sw.js                    # PWA: cache offline (naikkan CACHE saat rilis baru)
+├── assets/
+│   ├── css/style.css
+│   ├── icons/               # ikon PWA & apple-touch-icon
+│   ├── vendor/              # supabase-js 2.119.2 (disalin lokal, tanpa CDN)
+│   └── js/
+│       ├── config.js        # URL & anon key Supabase, link pembelian
+│       ├── auth.js          # login, aktivasi kode, materi premium, sinkron progres
+│       ├── store.js         # progres, checklist, evaluasi, target, catatan (LocalStorage) + ekspor/impor
+│       ├── core.js          # utilitas, pemuatan data, perhitungan progres level
+│       ├── engine.js        # mesin latihan: pilihan ganda, kanji, melengkapi, susun kalimat, percakapan
+│       └── app.js           # halaman, router (#hash), aksi
+└── data/                    # SEMUA materi — edit di sini
+    ├── levels.json          # 8 level: tujuan, modul, checklist, syarat lanjut, cabang jalur, trek spesialisasi
+    ├── lessons/level0.json  # modul huruf & bahasa paling dasar (Level 2)
+    ├── modules/*.json       # modul GRATIS: lv1, bahasa (lv2-sehari, lv2-tata), karier (s-legal)
+    ├── catalog.json         # daftar modul PREMIUM tanpa isi (isinya di database Supabase)
+    ├── curriculum.json      # fungsi sertifikat per jalur
+    ├── regulations.json     # halaman Ikusei Shuro & Tokutei Ginou + label status
+    ├── readiness.json       # item Career Readiness (auto/manual) dan ambang status
+    ├── jobs.json            # lowongan Japan Career (kamu isi sendiri)
+    ├── jobs.example.json    # contoh format lowongan (TIDAK ditampilkan)
+    ├── strokes.json         # urutan goresan 142 kana (KanjiVG, CC BY-SA 3.0)
+    ├── fields.json · sources.json · news.json · config.json
+```
+
+## Format modul
+
+```json
+{ "id": "k-alat", "title": "...", "jp": "...", "kana": "...", "romaji": "...", "estimate": "1 minggu",
+  "goal": "...",
+  "sections": [{ "h": "Judul", "p": "Isi", "tag": "rule|guide|tip|unverified", "src": ["id-sumber"] }],
+  "items": [{ "jp": "足場", "furi": "足場[あしば]", "kana": "あしば", "romaji": "ashiba", "baca": "a-shi-ba", "arti": "perancah" }],
+  "ex": [
+    { "t": "mc|kanji|fill", "q": "...", "opts": ["..."], "a": 0, "why": "pembahasan" },
+    { "t": "order", "q": "Susun: ...", "tiles": ["urutan", "yang", "benar"], "why": "..." },
+    { "t": "dialog", "lines": [["上司", "..."]], "q": "...", "opts": ["..."], "a": 0, "why": "..." }
+  ] }
+```
+
+- `tag`: `rule` = Aturan resmi (wajib `src`), `guide` = Pedoman resmi, `tip` = Rekomendasi belajar, `unverified` = BELUM TERVERIFIKASI.
+- `furi`: tulis `漢字[かな]`, otomatis jadi furigana.
+- Untuk `order`, tulis potongan dalam urutan BENAR — aplikasi mengacaknya sendiri.
+- Modul baru: tambahkan ke file di `data/modules/`, lalu daftarkan id-nya di `levels.json`. Jika menambah file baru, daftarkan juga di `core.js` (fungsi `load`) dan `sw.js`.
+
+## Menjalankan di komputer
+
+Browser memblokir `fetch()` file JSON jika `index.html` dibuka langsung (file://). Jalankan server lokal:
+
+```
+cd nichiyoubi
+python -m http.server 8000
+```
+
+Lalu buka http://localhost:8000
+
+## Online gratis
+
+**GitHub Pages:** buat repo publik → unggah seluruh isi folder `nichiyoubi/` ke root repo → Settings → Pages → Source: *Deploy from a branch*, branch `main`, folder `/ (root)`.
+
+**Cloudflare Pages:** Create project → Direct Upload → unggah folder. Tidak perlu build command.
+
+## Aturan konten
+
+- Setiap persyaratan wajib bersumber resmi dan bertanggal.
+- Jangan menulis URL halaman spesifik hasil tebakan.
+- Informasi belum terverifikasi diberi status `pending`.
+- Soal latihan orisinal, bukan salinan soal resmi.
+- NICHIYOUBI bukan agen penyalur tenaga kerja dan tidak menjanjikan kelulusan, pekerjaan, visa, atau keberangkatan.
+
+## Akun & Premium
+
+Materi premium (Level 3, 4, 6, 7, 8) TIDAK ada di folder ini — isinya ada di database Supabase dan dikelola dari folder terpisah `nichiyoubi-admin` (rahasia). Ikuti `PANDUAN-PENJUAL.md` di folder tersebut. Tanpa konfigurasi Supabase, website tetap berjalan dengan materi gratis.
+
+## PWA
+
+Di hosting HTTPS (GitHub/Cloudflare Pages), NICHIYOUBI bisa dipasang ke layar utama dan dibuka offline. Ini web app, bukan aplikasi Play Store/App Store. Saat merilis versi baru, ubah `CACHE` di `sw.js` agar pengguna mendapat file terbaru.
+
+## Status pengembangan (v0.3.0)
+
+- [x] Roadmap 8 level + cabang jalur + trek spesialisasi, progres per level & keseluruhan
+- [x] Target belajar, hari belajar, catatan pribadi, ekspor/impor
+- [x] Bank latihan 5 tipe soal, simulasi berwaktu, evaluasi per level
+- [x] Career Readiness 7 area
+- [~] Materi N5 & N4/JFT-Basic: paket awal — perlu ditambah
+- [~] Spesialisasi: konstruksi & manufaktur (4 modul masing-masing); nama ujian keterampilan belum diverifikasi
+- [ ] Audio rekaman asli (sekarang suara sintetis perangkat)
+- [x] Akun Supabase, kode aktivasi, kunci materi premium di database, sinkron progres
+- [ ] Panel admin di website (sekarang lewat SQL Editor Supabase)
+
+## Menambah lowongan (Japan Career)
+
+1. Di GitHub buka `data/jobs.json` → ikon pensil.
+2. Salin satu objek dari `data/jobs.example.json`, tempel di dalam `"jobs": [ ... ]` (pisahkan antar-lowongan dengan koma), ganti semua isinya.
+3. Ubah `"updated"` ke tanggal hari ini, Commit, lalu naikkan `CACHE` di `sw.js`.
+
+| Kolom | Isi |
+| --- | --- |
+| `id` | Unik, mis. `2027-01-001` (dipakai di alamat halaman) |
+| `status` | `open` atau `closed` (lewat `deadline` otomatis dianggap ditutup) |
+| `field` | id bidang dari `fields.json`, mis. `konstruksi`, `manufaktur` |
+| `visa` | `SSW1`, `SSW2`, atau `Ikusei` |
+| `salary` | Tulis persis seperti dokumen resmi lowongan |
+| `agency` | Nama lembaga, jenis, nomor izin, `verifyUrl` |
+| `verified` | Tanggal kamu mengecek izin lembaga (YYYY-MM-DD). Kosong = tampil "BELUM TERVERIFIKASI" |
+| `apply.url` / `apply.wa` | Tautan lamaran lembaga / `https://wa.me/62…` milik lembaga |
+
+Hanya pasang lowongan dari lembaga penempatan resmi. NICHIYOUBI tidak menerima lamaran dan tidak memungut biaya.
+
+## Donasi
+
+Atur di `assets/js/config.js` → `donate`: pesan, daftar tautan (`links`), dan gambar QRIS opsional (`qris: 'assets/img/qris.png'`, unggah gambarnya ke folder itu). Kosongkan `links` dan `qris` untuk menyembunyikan semua tombol donasi.
+
+## Lisensi pihak ketiga
+
+- `data/strokes.json` — data urutan goresan diadaptasi dari [KanjiVG](https://kanjivg.tagaini.net) © Ulrich Apel, lisensi [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Boleh dipakai komersial dengan mencantumkan sumber; file ini (dan turunannya) harus tetap berlisensi sama. Keterangan sumber sudah tampil di bawah tabel urutan menulis — jangan dihapus.
+- `assets/vendor/supabase-2.119.2.js` — supabase-js, lisensi MIT.

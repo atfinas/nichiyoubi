@@ -1,0 +1,312 @@
+{
+  "modules": [
+    {
+      "id": "lv2-sehari",
+      "title": "Kosakata Kehidupan Sehari-hari",
+      "jp": "生活の言葉",
+      "kana": "せいかつの ことば",
+      "romaji": "seikatsu no kotoba",
+      "estimate": "1 jam",
+      "kind": "vocab",
+      "goal": "Menguasai kata yang dipakai setiap hari: orang, tempat, benda, makanan, dan kata kerja dasar.",
+      "sections": [
+        {
+          "h": "Belajar dalam kelompok",
+          "p": "Hafalkan per kelompok (tempat, benda, kegiatan) dan langsung buat kalimat pendek. Ketuk tombol suara untuk menirukan pengucapan.",
+          "tag": "tip"
+        }
+      ],
+      "items": [
+        {
+          "jp": "家",
+          "furi": "家[いえ]",
+          "kana": "いえ",
+          "romaji": "ie",
+          "baca": "i-e",
+          "arti": "rumah"
+        },
+        {
+          "jp": "会社",
+          "furi": "会社[かいしゃ]",
+          "kana": "かいしゃ",
+          "romaji": "kaisha",
+          "baca": "kai-sha",
+          "arti": "perusahaan"
+        },
+        {
+          "jp": "駅",
+          "furi": "駅[えき]",
+          "kana": "えき",
+          "romaji": "eki",
+          "baca": "e-ki",
+          "arti": "stasiun"
+        },
+        {
+          "jp": "病院",
+          "furi": "病院[びょういん]",
+          "kana": "びょういん",
+          "romaji": "byōin",
+          "baca": "byoo-in",
+          "arti": "rumah sakit"
+        },
+        {
+          "jp": "水",
+          "furi": "水[みず]",
+          "kana": "みず",
+          "romaji": "mizu",
+          "baca": "mi-zu",
+          "arti": "air"
+        },
+        {
+          "jp": "ご飯",
+          "furi": "ご飯[はん]",
+          "kana": "ごはん",
+          "romaji": "gohan",
+          "baca": "go-han",
+          "arti": "nasi / makan"
+        },
+        {
+          "jp": "お金",
+          "furi": "お金[かね]",
+          "kana": "おかね",
+          "romaji": "okane",
+          "baca": "o-ka-ne",
+          "arti": "uang"
+        },
+        {
+          "jp": "電車",
+          "furi": "電車[でんしゃ]",
+          "kana": "でんしゃ",
+          "romaji": "densha",
+          "baca": "den-sha",
+          "arti": "kereta"
+        },
+        {
+          "jp": "食べます",
+          "furi": "食[た]べます",
+          "kana": "たべます",
+          "romaji": "tabemasu",
+          "baca": "ta-be-mas",
+          "arti": "makan"
+        },
+        {
+          "jp": "飲みます",
+          "furi": "飲[の]みます",
+          "kana": "のみます",
+          "romaji": "nomimasu",
+          "baca": "no-mi-mas",
+          "arti": "minum"
+        },
+        {
+          "jp": "行きます",
+          "furi": "行[い]きます",
+          "kana": "いきます",
+          "romaji": "ikimasu",
+          "baca": "i-ki-mas",
+          "arti": "pergi"
+        },
+        {
+          "jp": "寝ます",
+          "furi": "寝[ね]ます",
+          "kana": "ねます",
+          "romaji": "nemasu",
+          "baca": "ne-mas",
+          "arti": "tidur"
+        }
+      ],
+      "ex": [
+        {
+          "t": "mc",
+          "q": "駅 artinya…",
+          "opts": [
+            "Stasiun",
+            "Rumah sakit",
+            "Perusahaan",
+            "Rumah"
+          ],
+          "a": 0,
+          "why": "駅 (eki) = stasiun."
+        },
+        {
+          "t": "kanji",
+          "q": "Cara baca 「会社」",
+          "opts": [
+            "かいしゃ",
+            "あいしゃ",
+            "かいじゃ",
+            "がいしゃ"
+          ],
+          "a": 0,
+          "why": "会社 = かいしゃ (kaisha)."
+        },
+        {
+          "t": "fill",
+          "q": "水を＿＿。 (minum air)",
+          "opts": [
+            "飲みます",
+            "食べます",
+            "寝ます",
+            "行きます"
+          ],
+          "a": 0,
+          "why": "水を飲みます = minum air."
+        },
+        {
+          "t": "order",
+          "q": "Susun: \"Saya pergi ke stasiun.\"",
+          "tiles": [
+            "私は",
+            "駅へ",
+            "行きます。"
+          ],
+          "why": "私は 駅へ 行きます。 Kata kerja di akhir; へ menunjukkan arah."
+        }
+      ]
+    },
+    {
+      "id": "lv2-tata",
+      "title": "Tata Bahasa Dasar",
+      "jp": "基本の文法",
+      "kana": "きほんの ぶんぽう",
+      "romaji": "kihon no bunpō",
+      "estimate": "2 jam",
+      "kind": "vocab",
+      "goal": "Membuat kalimat sopan: A は B です, kata tunjuk, partikel inti, dan bentuk 〜ます.",
+      "sections": [
+        {
+          "h": "A は B です / じゃありません",
+          "p": "私は 学生です (Saya pelajar). Negatif: 私は 学生じゃありません. Pertanyaan: tambahkan か di akhir — 学生ですか.",
+          "tag": "tip"
+        },
+        {
+          "h": "これ・それ・あれ・どれ",
+          "p": "これ = ini (dekat pembicara), それ = itu (dekat lawan bicara), あれ = itu (jauh dari keduanya), どれ = yang mana.",
+          "tag": "tip"
+        },
+        {
+          "h": "Partikel inti",
+          "p": "は topik, も juga, の kepemilikan (私の ヘルメット), を objek, に waktu/tujuan, で tempat kegiatan/alat, へ arah.",
+          "tag": "tip"
+        },
+        {
+          "h": "Bentuk 〜ます",
+          "p": "〜ます (sekarang/akan), 〜ません (tidak), 〜ました (sudah), 〜ませんでした (tidak … waktu lalu). Contoh: 食べます, 食べません, 食べました.",
+          "tag": "tip"
+        }
+      ],
+      "items": [
+        {
+          "jp": "私は 学生です。",
+          "furi": "私[わたし]は 学生[がくせい]です。",
+          "kana": "わたしは がくせいです。",
+          "romaji": "watashi wa gakusei desu.",
+          "baca": "wa-ta-shi wa ga-ku-see des",
+          "arti": "Saya pelajar."
+        },
+        {
+          "jp": "これは 私の ヘルメットです。",
+          "furi": "これは 私[わたし]の ヘルメットです。",
+          "kana": "これは わたしの ヘルメットです。",
+          "romaji": "kore wa watashi no herumetto desu.",
+          "baca": "ko-re wa wa-ta-shi no he-ru-met-to des",
+          "arti": "Ini helm saya."
+        },
+        {
+          "jp": "田中さんも 会社員です。",
+          "furi": "田中[たなか]さんも 会社員[かいしゃいん]です。",
+          "kana": "たなかさんも かいしゃいんです。",
+          "romaji": "tanaka-san mo kaishain desu.",
+          "baca": "ta-na-ka san mo kai-sha-in des",
+          "arti": "Pak/Bu Tanaka juga karyawan."
+        },
+        {
+          "jp": "七時に 起きます。",
+          "furi": "七時[しちじ]に 起[お]きます。",
+          "kana": "しちじに おきます。",
+          "romaji": "shichiji ni okimasu.",
+          "baca": "shi-chi-ji ni o-ki-mas",
+          "arti": "(Saya) bangun jam 7."
+        },
+        {
+          "jp": "昨日 働きませんでした。",
+          "furi": "昨日[きのう] 働[はたら]きませんでした。",
+          "kana": "きのう はたらきませんでした。",
+          "romaji": "kinō hatarakimasen deshita.",
+          "baca": "ki-noo ha-ta-ra-ki-ma-sen desh-ta",
+          "arti": "Kemarin (saya) tidak bekerja."
+        }
+      ],
+      "ex": [
+        {
+          "t": "fill",
+          "q": "私＿ブディです。",
+          "opts": [
+            "は",
+            "を",
+            "で",
+            "へ"
+          ],
+          "a": 0,
+          "why": "は menandai topik kalimat."
+        },
+        {
+          "t": "fill",
+          "q": "これは 私＿ 靴です。 (sepatu saya)",
+          "opts": [
+            "の",
+            "に",
+            "を",
+            "も"
+          ],
+          "a": 0,
+          "why": "の menunjukkan kepemilikan: 私の = milik saya."
+        },
+        {
+          "t": "fill",
+          "q": "工場＿ 働きます。 (bekerja di pabrik)",
+          "opts": [
+            "で",
+            "を",
+            "は",
+            "の"
+          ],
+          "a": 0,
+          "why": "で menandai tempat kegiatan."
+        },
+        {
+          "t": "mc",
+          "q": "Bentuk lampau negatif dari 食べます…",
+          "opts": [
+            "食べません",
+            "食べました",
+            "食べませんでした",
+            "食べましょう"
+          ],
+          "a": 2,
+          "why": "〜ませんでした = tidak … (lampau)."
+        },
+        {
+          "t": "order",
+          "q": "Susun: \"Ini bukan helm saya.\"",
+          "tiles": [
+            "これは",
+            "私の",
+            "ヘルメット",
+            "じゃありません。"
+          ],
+          "why": "これは 私の ヘルメット じゃありません。"
+        },
+        {
+          "t": "order",
+          "q": "Susun: \"Saya bangun jam 6.\"",
+          "tiles": [
+            "私は",
+            "六時に",
+            "起きます。"
+          ],
+          "why": "私は 六時に 起きます。 に menandai waktu."
+        }
+      ]
+    }
+  ]
+}

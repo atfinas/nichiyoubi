@@ -1,0 +1,2406 @@
+{
+  "level": "L0",
+  "lessons": [
+    {
+      "id": "l0-pengenalan",
+      "title": "Pengenalan Bahasa Jepang",
+      "jp": "日本語入門",
+      "kana": "にほんご にゅうもん",
+      "romaji": "nihongo nyuumon",
+      "estimate": "20 menit",
+      "kind": "text",
+      "sections": [
+        {
+          "h": "Kenapa bahasa Jepang penting?",
+          "p": "Peluang kerja dan studi: bahasa Jepang menjadi syarat utama banyak seleksi kerja dan beasiswa. Bonusnya, budaya populer (anime, drama, musik) bisa dinikmati tanpa subtitle, perjalanan di Jepang jadi lebih mudah (membaca papan, memesan makanan), dan banyak ide usaha digital lahir dari konten Jepang."
+        },
+        {
+          "h": "Struktur kalimat: Subjek – Objek – Predikat",
+          "p": "Bahasa Indonesia: Saya makan nasi (S–P–O). Bahasa Jepang: Saya nasi makan (S–O–P). Kata kerja selalu di akhir kalimat."
+        },
+        {
+          "h": "Partikel = penanda fungsi kata",
+          "p": "Kata kecil seperti は (wa), を (o), に (ni), で (de) diletakkan SETELAH kata untuk menunjukkan perannya: topik, objek, tujuan, tempat."
+        },
+        {
+          "h": "Tidak ada bentuk jamak dan tidak ada perubahan untuk orang",
+          "p": "本 (hon) bisa berarti satu buku atau banyak buku. Kata kerja tidak berubah untuk saya/kamu/dia — mirip bahasa Indonesia."
+        },
+        {
+          "h": "Tingkat kesopanan",
+          "p": "Di tempat kerja Jepang, gunakan bentuk sopan です (desu) dan 〜ます (-masu). Bentuk santai hanya untuk teman dekat. Mulai sekarang biasakan bentuk sopan."
+        },
+        {
+          "h": "Tips belajar efektif untuk pemula",
+          "p": "Sedikit tapi konsisten: 10–15 menit per hari. Mulai dari hiragana dan katakana, jangan langsung ke kanji. Hubungkan huruf dengan gambar (mnemonik). Jangan cuma hafal — tulis dan baca kata sederhana. Pakai media yang kamu suka (anime, lagu) sebagai latihan mendengar."
+        }
+      ],
+      "items": [
+        {
+          "jp": "私はコーヒーを飲みます。",
+          "kana": "わたしは コーヒーを のみます。",
+          "romaji": "watashi wa koohii o nomimasu.",
+          "baca": "wa-ta-shi wa koo-hii o no-mi-mas",
+          "arti": "Saya minum kopi. (Satu kalimat berisi kanji, hiragana, dan katakana.)"
+        },
+        {
+          "jp": "私は ブディです。",
+          "kana": "わたしは ブディです。",
+          "romaji": "watashi wa budi desu.",
+          "baca": "wa-ta-shi wa bu-di des",
+          "arti": "Saya Budi."
+        },
+        {
+          "jp": "ご飯を 食べます。",
+          "kana": "ごはんを たべます。",
+          "romaji": "gohan o tabemasu.",
+          "baca": "go-han o ta-be-mas",
+          "arti": "(Saya) makan nasi."
+        },
+        {
+          "jp": "工場で 働きます。",
+          "kana": "こうじょうで はたらきます。",
+          "romaji": "koujou de hatarakimasu.",
+          "baca": "koo-joo de ha-ta-ra-ki-mas",
+          "arti": "(Saya) bekerja di pabrik."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Di mana posisi kata kerja dalam kalimat bahasa Jepang?",
+          "opts": [
+            "Di awal",
+            "Setelah subjek",
+            "Di akhir kalimat",
+            "Bebas"
+          ],
+          "a": 2,
+          "why": "Pola dasar S–O–P: kata kerja di akhir, mis. ご飯を 食べます."
+        },
+        {
+          "q": "Dalam 工場で 働きます, partikel で menunjukkan…",
+          "opts": [
+            "Objek",
+            "Tempat kegiatan",
+            "Waktu",
+            "Subjek"
+          ],
+          "a": 1,
+          "why": "で menandai tempat terjadinya kegiatan: bekerja DI pabrik."
+        },
+        {
+          "q": "Bentuk mana yang dipakai kepada atasan?",
+          "opts": [
+            "Bentuk santai",
+            "Bentuk sopan です/ます",
+            "Keduanya sama",
+            "Tidak perlu kata kerja"
+          ],
+          "a": 1,
+          "why": "Di tempat kerja gunakan bentuk sopan です/ます."
+        },
+        {
+          "q": "本 (hon) berarti…",
+          "opts": [
+            "Hanya satu buku",
+            "Hanya banyak buku",
+            "Satu atau banyak buku",
+            "Bukan buku"
+          ],
+          "a": 2,
+          "why": "Bahasa Jepang tidak menandai jamak; konteks yang menentukan."
+        },
+        {
+          "q": "Berapa lama waktu belajar harian yang disarankan untuk pemula?",
+          "opts": [
+            "10–15 menit tapi rutin",
+            "3 jam sekali seminggu",
+            "Hanya saat mau ujian",
+            "Tidak perlu rutin"
+          ],
+          "a": 0,
+          "why": "Belajar sedikit tapi konsisten lebih efektif daripada lama tapi jarang."
+        }
+      ],
+      "credit": "Diadaptasi dari modul “Panduan Hiragana Katakana dari Nol” — @ATFINAS."
+    },
+    {
+      "id": "l0-tulisan",
+      "title": "Sistem Penulisan Jepang",
+      "jp": "文字",
+      "kana": "もじ",
+      "romaji": "moji",
+      "estimate": "20 menit",
+      "kind": "text",
+      "sections": [
+        {
+          "h": "Tiga jenis huruf dipakai bersamaan",
+          "p": "Hiragana untuk kata asli Jepang & partikel, katakana untuk kata serapan asing dan nama asing, kanji untuk makna inti kata. Satu kalimat biasanya berisi ketiganya."
+        },
+        {
+          "h": "Romaji hanya alat bantu",
+          "p": "Romaji (huruf Latin) membantu pemula, tetapi ujian JLPT dan JFT-Basic ditulis dalam huruf Jepang. Targetkan lepas dari romaji setelah menguasai hiragana & katakana."
+        },
+        {
+          "h": "Arah tulisan",
+          "p": "Bisa horizontal (kiri ke kanan) atau vertikal (atas ke bawah, kolom dari kanan). Dokumen kerja dan layar umumnya horizontal."
+        }
+      ],
+      "items": [
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "romaji": "neko",
+          "baca": "ne-ko",
+          "arti": "kucing — contoh kata asli Jepang (hiragana)"
+        },
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "romaji": "koohii",
+          "baca": "koo-hii",
+          "arti": "kopi — contoh kata serapan (katakana)"
+        },
+        {
+          "jp": "山",
+          "kana": "やま",
+          "romaji": "yama",
+          "baca": "ya-ma",
+          "arti": "gunung — contoh kanji (huruf bermakna)"
+        },
+        {
+          "jp": "ひらがな",
+          "kana": "ひらがな",
+          "romaji": "hiragana",
+          "baca": "hi-ra-ga-na",
+          "arti": "Huruf dasar untuk kata asli Jepang. Contoh: さくら (sakura)."
+        },
+        {
+          "jp": "カタカナ",
+          "kana": "かたかな",
+          "romaji": "katakana",
+          "baca": "ka-ta-ka-na",
+          "arti": "Huruf untuk kata serapan. Contoh: インドネシア (Indoneshia)."
+        },
+        {
+          "jp": "漢字",
+          "kana": "かんじ",
+          "romaji": "kanji",
+          "baca": "kan-ji",
+          "arti": "Huruf bermakna. Contoh: 日 (hari/matahari)."
+        },
+        {
+          "jp": "日曜日",
+          "kana": "にちようび",
+          "romaji": "nichiyoubi",
+          "baca": "ni-chi-yoo-bi",
+          "arti": "Hari Minggu — nama platform ini: hari untuk mempersiapkan diri."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "インドネシア ditulis dengan huruf…",
+          "opts": [
+            "Hiragana",
+            "Katakana",
+            "Kanji",
+            "Romaji"
+          ],
+          "a": 1,
+          "why": "Nama negara asing ditulis dengan katakana."
+        },
+        {
+          "q": "Partikel seperti は dan を ditulis dengan…",
+          "opts": [
+            "Hiragana",
+            "Katakana",
+            "Kanji",
+            "Romaji"
+          ],
+          "a": 0,
+          "why": "Partikel selalu ditulis dengan hiragana."
+        },
+        {
+          "q": "Apakah soal JLPT ditulis dalam romaji?",
+          "opts": [
+            "Ya",
+            "Tidak, huruf Jepang",
+            "Hanya N5",
+            "Bisa pilih"
+          ],
+          "a": 1,
+          "why": "Ujian memakai huruf Jepang. Romaji hanya alat bantu belajar."
+        },
+        {
+          "q": "日曜日 artinya…",
+          "opts": [
+            "Senin",
+            "Sabtu",
+            "Minggu",
+            "Hari kerja"
+          ],
+          "a": 2,
+          "why": "日曜日 (nichiyoubi) = hari Minggu."
+        },
+        {
+          "q": "山 (yama) adalah contoh huruf…",
+          "opts": [
+            "Hiragana",
+            "Katakana",
+            "Kanji",
+            "Romaji"
+          ],
+          "a": 2,
+          "why": "山 adalah kanji yang berarti gunung, dibaca やま."
+        }
+      ],
+      "credit": "Diadaptasi dari modul “Panduan Hiragana Katakana dari Nol” — @ATFINAS."
+    },
+    {
+      "id": "l0-hiragana",
+      "title": "Hiragana",
+      "jp": "平仮名",
+      "kana": "ひらがな",
+      "romaji": "hiragana",
+      "estimate": "1–2 minggu",
+      "kind": "kana",
+      "script": "hiragana",
+      "sections": [
+        {
+          "h": "Cara belajar",
+          "p": "Hafalkan per baris (あ, か, さ…). Ketuk huruf di tabel untuk mendengar suaranya (suara sintetis perangkat). Tulis tiap huruf minimal 5 kali sambil mengucapkannya keras-keras, lalu centang barisnya di bagian Latihan Menulis."
+        },
+        {
+          "h": "Trik 1 · Kartu memori (flashcard)",
+          "p": "Tulis huruf di satu sisi kartu dan cara bacanya di sisi lain. Mainkan seperti tebak-tebakan setiap hari. Bisa juga pakai aplikasi flashcard gratis seperti Anki atau Quizlet."
+        },
+        {
+          "h": "Trik 2 · Mnemonik gambar",
+          "p": "Bayangkan bentuk huruf sebagai benda lucu: い (i) seperti dua lidi berdiri, さ (sa) seperti ikan yang melompat, ぬ (nu) seperti ekor kucing yang melingkar."
+        },
+        {
+          "h": "Trik 3 · Lagu & cerita",
+          "p": "Nyanyikan lagu あいうえおのうた (Hiragana Song) sambil melihat tabel. Atau buat cerita: “あ (a)nak kecil suka い (i)kan, lalu pergi ke う (u)tan.”"
+        },
+        {
+          "h": "Trik 4 · Metode 5 menit",
+          "p": "5 menit pagi dan 5 menit malam lebih efektif daripada 1 jam tapi jarang. Gunakan kertas kotak (genkō yōshi) atau cetak tabel kosong untuk latihan menulis."
+        },
+        {
+          "h": "Tanda tenten ゛ dan maru ゜",
+          "p": "Tenten mengubah bunyi: か ka → が ga, さ sa → ざ za, た ta → だ da, は ha → ば ba. Maru: は ha → ぱ pa."
+        },
+        {
+          "h": "Huruf kecil ゃ ゅ ょ (yōon)",
+          "p": "Gabungan seperti き + ゃ = きゃ (kya) dibaca satu ketukan. じゃ ditulis ja (kadang diketik jya di keyboard)."
+        }
+      ],
+      "kanaRows": [
+        [
+          [
+            "あ",
+            "a"
+          ],
+          [
+            "い",
+            "i"
+          ],
+          [
+            "う",
+            "u"
+          ],
+          [
+            "え",
+            "e"
+          ],
+          [
+            "お",
+            "o"
+          ]
+        ],
+        [
+          [
+            "か",
+            "ka"
+          ],
+          [
+            "き",
+            "ki"
+          ],
+          [
+            "く",
+            "ku"
+          ],
+          [
+            "け",
+            "ke"
+          ],
+          [
+            "こ",
+            "ko"
+          ]
+        ],
+        [
+          [
+            "さ",
+            "sa"
+          ],
+          [
+            "し",
+            "shi"
+          ],
+          [
+            "す",
+            "su"
+          ],
+          [
+            "せ",
+            "se"
+          ],
+          [
+            "そ",
+            "so"
+          ]
+        ],
+        [
+          [
+            "た",
+            "ta"
+          ],
+          [
+            "ち",
+            "chi"
+          ],
+          [
+            "つ",
+            "tsu"
+          ],
+          [
+            "て",
+            "te"
+          ],
+          [
+            "と",
+            "to"
+          ]
+        ],
+        [
+          [
+            "な",
+            "na"
+          ],
+          [
+            "に",
+            "ni"
+          ],
+          [
+            "ぬ",
+            "nu"
+          ],
+          [
+            "ね",
+            "ne"
+          ],
+          [
+            "の",
+            "no"
+          ]
+        ],
+        [
+          [
+            "は",
+            "ha"
+          ],
+          [
+            "ひ",
+            "hi"
+          ],
+          [
+            "ふ",
+            "fu"
+          ],
+          [
+            "へ",
+            "he"
+          ],
+          [
+            "ほ",
+            "ho"
+          ]
+        ],
+        [
+          [
+            "ま",
+            "ma"
+          ],
+          [
+            "み",
+            "mi"
+          ],
+          [
+            "む",
+            "mu"
+          ],
+          [
+            "め",
+            "me"
+          ],
+          [
+            "も",
+            "mo"
+          ]
+        ],
+        [
+          [
+            "や",
+            "ya"
+          ],
+          null,
+          [
+            "ゆ",
+            "yu"
+          ],
+          null,
+          [
+            "よ",
+            "yo"
+          ]
+        ],
+        [
+          [
+            "ら",
+            "ra"
+          ],
+          [
+            "り",
+            "ri"
+          ],
+          [
+            "る",
+            "ru"
+          ],
+          [
+            "れ",
+            "re"
+          ],
+          [
+            "ろ",
+            "ro"
+          ]
+        ],
+        [
+          [
+            "わ",
+            "wa"
+          ],
+          null,
+          null,
+          null,
+          [
+            "を",
+            "o (wo)"
+          ]
+        ],
+        [
+          [
+            "ん",
+            "n"
+          ],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "kanaExtra": [
+        [
+          [
+            "が",
+            "ga"
+          ],
+          [
+            "ぎ",
+            "gi"
+          ],
+          [
+            "ぐ",
+            "gu"
+          ],
+          [
+            "げ",
+            "ge"
+          ],
+          [
+            "ご",
+            "go"
+          ]
+        ],
+        [
+          [
+            "ざ",
+            "za"
+          ],
+          [
+            "じ",
+            "ji"
+          ],
+          [
+            "ず",
+            "zu"
+          ],
+          [
+            "ぜ",
+            "ze"
+          ],
+          [
+            "ぞ",
+            "zo"
+          ]
+        ],
+        [
+          [
+            "だ",
+            "da"
+          ],
+          [
+            "ぢ",
+            "ji"
+          ],
+          [
+            "づ",
+            "zu"
+          ],
+          [
+            "で",
+            "de"
+          ],
+          [
+            "ど",
+            "do"
+          ]
+        ],
+        [
+          [
+            "ば",
+            "ba"
+          ],
+          [
+            "び",
+            "bi"
+          ],
+          [
+            "ぶ",
+            "bu"
+          ],
+          [
+            "べ",
+            "be"
+          ],
+          [
+            "ぼ",
+            "bo"
+          ]
+        ],
+        [
+          [
+            "ぱ",
+            "pa"
+          ],
+          [
+            "ぴ",
+            "pi"
+          ],
+          [
+            "ぷ",
+            "pu"
+          ],
+          [
+            "ぺ",
+            "pe"
+          ],
+          [
+            "ぽ",
+            "po"
+          ]
+        ]
+      ],
+      "kanaYoon": [
+        [
+          "きゃ",
+          "kya"
+        ],
+        [
+          "きゅ",
+          "kyu"
+        ],
+        [
+          "きょ",
+          "kyo"
+        ],
+        [
+          "しゃ",
+          "sha"
+        ],
+        [
+          "しゅ",
+          "shu"
+        ],
+        [
+          "しょ",
+          "sho"
+        ],
+        [
+          "ちゃ",
+          "cha"
+        ],
+        [
+          "ちゅ",
+          "chu"
+        ],
+        [
+          "ちょ",
+          "cho"
+        ],
+        [
+          "にゃ",
+          "nya"
+        ],
+        [
+          "にゅ",
+          "nyu"
+        ],
+        [
+          "にょ",
+          "nyo"
+        ],
+        [
+          "ひゃ",
+          "hya"
+        ],
+        [
+          "ひゅ",
+          "hyu"
+        ],
+        [
+          "ひょ",
+          "hyo"
+        ],
+        [
+          "みゃ",
+          "mya"
+        ],
+        [
+          "みゅ",
+          "myu"
+        ],
+        [
+          "みょ",
+          "myo"
+        ],
+        [
+          "りゃ",
+          "rya"
+        ],
+        [
+          "りゅ",
+          "ryu"
+        ],
+        [
+          "りょ",
+          "ryo"
+        ],
+        [
+          "ぎゃ",
+          "gya"
+        ],
+        [
+          "ぎゅ",
+          "gyu"
+        ],
+        [
+          "ぎょ",
+          "gyo"
+        ],
+        [
+          "じゃ",
+          "ja"
+        ],
+        [
+          "じゅ",
+          "ju"
+        ],
+        [
+          "じょ",
+          "jo"
+        ],
+        [
+          "びゃ",
+          "bya"
+        ],
+        [
+          "びゅ",
+          "byu"
+        ],
+        [
+          "びょ",
+          "byo"
+        ],
+        [
+          "ぴゃ",
+          "pya"
+        ],
+        [
+          "ぴゅ",
+          "pyu"
+        ],
+        [
+          "ぴょ",
+          "pyo"
+        ]
+      ],
+      "items": [
+        {
+          "jp": "あさ",
+          "kana": "あさ",
+          "romaji": "asa",
+          "baca": "a-sa",
+          "arti": "pagi"
+        },
+        {
+          "jp": "いぬ",
+          "kana": "いぬ",
+          "romaji": "inu",
+          "baca": "i-nu",
+          "arti": "anjing"
+        },
+        {
+          "jp": "ねこ",
+          "kana": "ねこ",
+          "romaji": "neko",
+          "baca": "ne-ko",
+          "arti": "kucing"
+        },
+        {
+          "jp": "すし",
+          "kana": "すし",
+          "romaji": "sushi",
+          "baca": "su-shi",
+          "arti": "sushi"
+        },
+        {
+          "jp": "あめ",
+          "kana": "あめ",
+          "romaji": "ame",
+          "baca": "a-me",
+          "arti": "hujan (juga: permen)"
+        },
+        {
+          "jp": "みず",
+          "kana": "みず",
+          "romaji": "mizu",
+          "baca": "mi-zu",
+          "arti": "air"
+        },
+        {
+          "jp": "くつ",
+          "kana": "くつ",
+          "romaji": "kutsu",
+          "baca": "ku-tsu",
+          "arti": "sepatu"
+        },
+        {
+          "jp": "かぎ",
+          "kana": "かぎ",
+          "romaji": "kagi",
+          "baca": "ka-gi",
+          "arti": "kunci"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "romaji": "shigoto",
+          "baca": "shi-go-to",
+          "arti": "pekerjaan"
+        },
+        {
+          "jp": "きょう",
+          "kana": "きょう",
+          "romaji": "kyou",
+          "baca": "kyoo",
+          "arti": "hari ini"
+        }
+      ],
+      "credit": "Diadaptasi dari modul “Panduan Hiragana Katakana dari Nol” — @ATFINAS.",
+      "writing": [
+        "あいうえお",
+        "かきくけこ",
+        "さしすせそ",
+        "たちつてと",
+        "なにぬねの",
+        "はひふへほ",
+        "まみむめも",
+        "やゆよ",
+        "らりるれろ",
+        "わをん",
+        "がぎぐげご · ざじずぜぞ",
+        "だぢづでど · ばびぶべぼ · ぱぴぷぺぽ"
+      ],
+      "randomCount": 5,
+      "quiz": [
+        {
+          "q": "あ dibaca…",
+          "opts": [
+            "a",
+            "i",
+            "u",
+            "o"
+          ],
+          "a": 0,
+          "why": "あ = a."
+        },
+        {
+          "q": "え dibaca…",
+          "opts": [
+            "i",
+            "e",
+            "a",
+            "o"
+          ],
+          "a": 1,
+          "why": "え = e."
+        },
+        {
+          "q": "つ dibaca…",
+          "opts": [
+            "shi",
+            "tsu",
+            "su",
+            "chi"
+          ],
+          "a": 1,
+          "why": "つ = tsu."
+        },
+        {
+          "q": "め dibaca…",
+          "opts": [
+            "nu",
+            "re",
+            "me",
+            "ne"
+          ],
+          "a": 2,
+          "why": "め = me. Bedakan dengan ぬ (nu) yang punya lingkaran di ujung."
+        },
+        {
+          "q": "り dibaca…",
+          "opts": [
+            "ri",
+            "i",
+            "ko",
+            "ru"
+          ],
+          "a": 0,
+          "why": "り = ri. Bedakan dengan い (i) yang lebih pendek dan terpisah."
+        },
+        {
+          "q": "ぬ dibaca…",
+          "opts": [
+            "me",
+            "nu",
+            "no",
+            "ne"
+          ],
+          "a": 1,
+          "why": "ぬ = nu — 'ekor kucing yang melingkar'."
+        },
+        {
+          "q": "Huruf hiragana untuk “mo”?",
+          "opts": [
+            "も",
+            "ま",
+            "む",
+            "め"
+          ],
+          "a": 0,
+          "why": "mo = も."
+        },
+        {
+          "q": "Huruf hiragana untuk “yu”?",
+          "opts": [
+            "よ",
+            "や",
+            "ゆ",
+            "わ"
+          ],
+          "a": 2,
+          "why": "yu = ゆ."
+        },
+        {
+          "q": "いぬ artinya…",
+          "opts": [
+            "Kucing",
+            "Anjing",
+            "Ikan",
+            "Burung"
+          ],
+          "a": 1,
+          "why": "いぬ (inu) = anjing."
+        },
+        {
+          "q": "みず artinya…",
+          "opts": [
+            "Hujan",
+            "Air",
+            "Pagi",
+            "Sepatu"
+          ],
+          "a": 1,
+          "why": "みず (mizu) = air."
+        },
+        {
+          "q": "あさ artinya…",
+          "opts": [
+            "Malam",
+            "Siang",
+            "Pagi",
+            "Besok"
+          ],
+          "a": 2,
+          "why": "あさ (asa) = pagi."
+        },
+        {
+          "q": "Cara baca じゃ menurut romaji Hepburn…",
+          "opts": [
+            "ja",
+            "ya",
+            "zya saja",
+            "gya"
+          ],
+          "a": 0,
+          "why": "じゃ ditulis ja; 'jya' hanya cara mengetik di keyboard."
+        }
+      ]
+    },
+    {
+      "id": "l0-katakana",
+      "title": "Katakana",
+      "jp": "片仮名",
+      "kana": "かたかな",
+      "romaji": "katakana",
+      "estimate": "1–2 minggu",
+      "kind": "kana",
+      "script": "katakana",
+      "sections": [
+        {
+          "h": "Kapan memakai katakana?",
+          "p": "Untuk kata serapan asing (コーヒー kopi, テレビ televisi), nama negara & orang asing (インドネシア), dan istilah kerja dari bahasa Inggris: ヘルメット (helm), ライン (lini produksi), マニュアル (manual)."
+        },
+        {
+          "h": "Tanda panjang ー",
+          "p": "Garis ー memperpanjang vokal sebelumnya: コーヒー (koohii, kopi), タクシー (takushii, taksi). Tanpa ー, bacaannya berbeda — コーヒ salah tulis."
+        },
+        {
+          "h": "Huruf yang sering tertukar",
+          "p": "シ (shi) vs ツ (tsu), ソ (so) vs ン (n). シ dan ン ditulis dari bawah ke atas, ツ dan ソ dari atas ke bawah. Hati-hati juga: ニ (katakana ni) mirip angka kanji 二 (dua), dan ヘ (he) hampir sama dengan hiragana へ."
+        },
+        {
+          "h": "Bunyi khusus kata asing",
+          "p": "Katakana punya gabungan tambahan untuk bunyi asing: ファ (fa), ティ (ti), ディ (di), ウェ (we). Contoh: パーティー (party)."
+        },
+        {
+          "h": "Latihan: hiragana → katakana",
+          "p": "Coba tulis ulang kata hiragana dalam katakana: あさ → アサ, いぬ → イヌ, ねこ → ネコ. Ini hanya latihan bentuk huruf; dalam tulisan sehari-hari kata asli Jepang tetap ditulis hiragana/kanji (katakana kadang dipakai untuk nama hewan dalam istilah ilmiah atau untuk penekanan)."
+        }
+      ],
+      "kanaRows": [
+        [
+          [
+            "ア",
+            "a"
+          ],
+          [
+            "イ",
+            "i"
+          ],
+          [
+            "ウ",
+            "u"
+          ],
+          [
+            "エ",
+            "e"
+          ],
+          [
+            "オ",
+            "o"
+          ]
+        ],
+        [
+          [
+            "カ",
+            "ka"
+          ],
+          [
+            "キ",
+            "ki"
+          ],
+          [
+            "ク",
+            "ku"
+          ],
+          [
+            "ケ",
+            "ke"
+          ],
+          [
+            "コ",
+            "ko"
+          ]
+        ],
+        [
+          [
+            "サ",
+            "sa"
+          ],
+          [
+            "シ",
+            "shi"
+          ],
+          [
+            "ス",
+            "su"
+          ],
+          [
+            "セ",
+            "se"
+          ],
+          [
+            "ソ",
+            "so"
+          ]
+        ],
+        [
+          [
+            "タ",
+            "ta"
+          ],
+          [
+            "チ",
+            "chi"
+          ],
+          [
+            "ツ",
+            "tsu"
+          ],
+          [
+            "テ",
+            "te"
+          ],
+          [
+            "ト",
+            "to"
+          ]
+        ],
+        [
+          [
+            "ナ",
+            "na"
+          ],
+          [
+            "ニ",
+            "ni"
+          ],
+          [
+            "ヌ",
+            "nu"
+          ],
+          [
+            "ネ",
+            "ne"
+          ],
+          [
+            "ノ",
+            "no"
+          ]
+        ],
+        [
+          [
+            "ハ",
+            "ha"
+          ],
+          [
+            "ヒ",
+            "hi"
+          ],
+          [
+            "フ",
+            "fu"
+          ],
+          [
+            "ヘ",
+            "he"
+          ],
+          [
+            "ホ",
+            "ho"
+          ]
+        ],
+        [
+          [
+            "マ",
+            "ma"
+          ],
+          [
+            "ミ",
+            "mi"
+          ],
+          [
+            "ム",
+            "mu"
+          ],
+          [
+            "メ",
+            "me"
+          ],
+          [
+            "モ",
+            "mo"
+          ]
+        ],
+        [
+          [
+            "ヤ",
+            "ya"
+          ],
+          null,
+          [
+            "ユ",
+            "yu"
+          ],
+          null,
+          [
+            "ヨ",
+            "yo"
+          ]
+        ],
+        [
+          [
+            "ラ",
+            "ra"
+          ],
+          [
+            "リ",
+            "ri"
+          ],
+          [
+            "ル",
+            "ru"
+          ],
+          [
+            "レ",
+            "re"
+          ],
+          [
+            "ロ",
+            "ro"
+          ]
+        ],
+        [
+          [
+            "ワ",
+            "wa"
+          ],
+          null,
+          null,
+          null,
+          [
+            "ヲ",
+            "o (wo)"
+          ]
+        ],
+        [
+          [
+            "ン",
+            "n"
+          ],
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "kanaExtra": [
+        [
+          [
+            "ガ",
+            "ga"
+          ],
+          [
+            "ギ",
+            "gi"
+          ],
+          [
+            "グ",
+            "gu"
+          ],
+          [
+            "ゲ",
+            "ge"
+          ],
+          [
+            "ゴ",
+            "go"
+          ]
+        ],
+        [
+          [
+            "ザ",
+            "za"
+          ],
+          [
+            "ジ",
+            "ji"
+          ],
+          [
+            "ズ",
+            "zu"
+          ],
+          [
+            "ゼ",
+            "ze"
+          ],
+          [
+            "ゾ",
+            "zo"
+          ]
+        ],
+        [
+          [
+            "ダ",
+            "da"
+          ],
+          [
+            "ヂ",
+            "ji"
+          ],
+          [
+            "ヅ",
+            "zu"
+          ],
+          [
+            "デ",
+            "de"
+          ],
+          [
+            "ド",
+            "do"
+          ]
+        ],
+        [
+          [
+            "バ",
+            "ba"
+          ],
+          [
+            "ビ",
+            "bi"
+          ],
+          [
+            "ブ",
+            "bu"
+          ],
+          [
+            "ベ",
+            "be"
+          ],
+          [
+            "ボ",
+            "bo"
+          ]
+        ],
+        [
+          [
+            "パ",
+            "pa"
+          ],
+          [
+            "ピ",
+            "pi"
+          ],
+          [
+            "プ",
+            "pu"
+          ],
+          [
+            "ペ",
+            "pe"
+          ],
+          [
+            "ポ",
+            "po"
+          ]
+        ]
+      ],
+      "kanaYoon": [
+        [
+          "キャ",
+          "kya"
+        ],
+        [
+          "キュ",
+          "kyu"
+        ],
+        [
+          "キョ",
+          "kyo"
+        ],
+        [
+          "シャ",
+          "sha"
+        ],
+        [
+          "シュ",
+          "shu"
+        ],
+        [
+          "ショ",
+          "sho"
+        ],
+        [
+          "チャ",
+          "cha"
+        ],
+        [
+          "チュ",
+          "chu"
+        ],
+        [
+          "チョ",
+          "cho"
+        ],
+        [
+          "ニャ",
+          "nya"
+        ],
+        [
+          "ニュ",
+          "nyu"
+        ],
+        [
+          "ニョ",
+          "nyo"
+        ],
+        [
+          "ヒャ",
+          "hya"
+        ],
+        [
+          "ヒュ",
+          "hyu"
+        ],
+        [
+          "ヒョ",
+          "hyo"
+        ],
+        [
+          "ミャ",
+          "mya"
+        ],
+        [
+          "ミュ",
+          "myu"
+        ],
+        [
+          "ミョ",
+          "myo"
+        ],
+        [
+          "リャ",
+          "rya"
+        ],
+        [
+          "リュ",
+          "ryu"
+        ],
+        [
+          "リョ",
+          "ryo"
+        ],
+        [
+          "ギャ",
+          "gya"
+        ],
+        [
+          "ギュ",
+          "gyu"
+        ],
+        [
+          "ギョ",
+          "gyo"
+        ],
+        [
+          "ジャ",
+          "ja"
+        ],
+        [
+          "ジュ",
+          "ju"
+        ],
+        [
+          "ジョ",
+          "jo"
+        ],
+        [
+          "ビャ",
+          "bya"
+        ],
+        [
+          "ビュ",
+          "byu"
+        ],
+        [
+          "ビョ",
+          "byo"
+        ],
+        [
+          "ピャ",
+          "pya"
+        ],
+        [
+          "ピュ",
+          "pyu"
+        ],
+        [
+          "ピョ",
+          "pyo"
+        ],
+        [
+          "ファ",
+          "fa"
+        ],
+        [
+          "フィ",
+          "fi"
+        ],
+        [
+          "ティ",
+          "ti"
+        ],
+        [
+          "ディ",
+          "di"
+        ],
+        [
+          "ウェ",
+          "we"
+        ],
+        [
+          "ヴ",
+          "vu"
+        ]
+      ],
+      "items": [
+        {
+          "jp": "コーヒー",
+          "kana": "コーヒー",
+          "romaji": "koohii",
+          "baca": "koo-hii",
+          "arti": "kopi"
+        },
+        {
+          "jp": "テレビ",
+          "kana": "テレビ",
+          "romaji": "terebi",
+          "baca": "te-re-bi",
+          "arti": "televisi"
+        },
+        {
+          "jp": "コンピューター",
+          "kana": "コンピューター",
+          "romaji": "konpyuutaa",
+          "baca": "kom-pyuu-taa",
+          "arti": "komputer (juga ditulis コンピュータ)"
+        },
+        {
+          "jp": "タクシー",
+          "kana": "タクシー",
+          "romaji": "takushii",
+          "baca": "ta-ku-shii",
+          "arti": "taksi"
+        },
+        {
+          "jp": "ホテル",
+          "kana": "ホテル",
+          "romaji": "hoteru",
+          "baca": "ho-te-ru",
+          "arti": "hotel"
+        },
+        {
+          "jp": "カメラ",
+          "kana": "カメラ",
+          "romaji": "kamera",
+          "baca": "ka-me-ra",
+          "arti": "kamera"
+        },
+        {
+          "jp": "ピザ",
+          "kana": "ピザ",
+          "romaji": "piza",
+          "baca": "pi-za",
+          "arti": "pizza"
+        },
+        {
+          "jp": "スーパー",
+          "kana": "スーパー",
+          "romaji": "suupaa",
+          "baca": "suu-paa",
+          "arti": "supermarket"
+        },
+        {
+          "jp": "アメリカ",
+          "kana": "アメリカ",
+          "romaji": "amerika",
+          "baca": "a-me-ri-ka",
+          "arti": "Amerika"
+        },
+        {
+          "jp": "ケータイ",
+          "kana": "ケータイ",
+          "romaji": "keetai",
+          "baca": "kee-ta-i",
+          "arti": "ponsel"
+        },
+        {
+          "jp": "ヘルメット",
+          "kana": "ヘルメット",
+          "romaji": "herumetto",
+          "baca": "he-ru-met-to",
+          "arti": "helm (APD)"
+        },
+        {
+          "jp": "マニュアル",
+          "kana": "マニュアル",
+          "romaji": "manyuaru",
+          "baca": "ma-nyu-a-ru",
+          "arti": "manual / buku petunjuk"
+        },
+        {
+          "jp": "インドネシア",
+          "kana": "インドネシア",
+          "romaji": "indoneshia",
+          "baca": "in-do-ne-shi-a",
+          "arti": "Indonesia"
+        }
+      ],
+      "credit": "Diadaptasi dari modul “Panduan Hiragana Katakana dari Nol” — @ATFINAS.",
+      "writing": [
+        "アイウエオ",
+        "カキクケコ",
+        "サシスセソ",
+        "タチツテト",
+        "ナニヌネノ",
+        "ハヒフヘホ",
+        "マミムメモ",
+        "ヤユヨ",
+        "ラリルレロ",
+        "ワヲン",
+        "ガギグゲゴ · ザジズゼゾ",
+        "ダヂヅデド · バビブベボ · パピプペポ"
+      ],
+      "randomCount": 5,
+      "quiz": [
+        {
+          "q": "ミ dibaca…",
+          "opts": [
+            "mi",
+            "shi",
+            "tsu",
+            "ni"
+          ],
+          "a": 0,
+          "why": "ミ = mi."
+        },
+        {
+          "q": "ツ dibaca…",
+          "opts": [
+            "shi",
+            "tsu",
+            "so",
+            "n"
+          ],
+          "a": 1,
+          "why": "ツ = tsu; goresannya dari atas ke bawah. シ (shi) dari bawah ke atas."
+        },
+        {
+          "q": "Huruf katakana untuk “su”?",
+          "opts": [
+            "ヌ",
+            "ス",
+            "ヨ",
+            "ア"
+          ],
+          "a": 1,
+          "why": "su = ス."
+        },
+        {
+          "q": "Huruf katakana untuk “ra”?",
+          "opts": [
+            "ウ",
+            "フ",
+            "ラ",
+            "ヲ"
+          ],
+          "a": 2,
+          "why": "ra = ラ."
+        },
+        {
+          "q": "Huruf katakana untuk “ke”?",
+          "opts": [
+            "ケ",
+            "ク",
+            "ナ",
+            "メ"
+          ],
+          "a": 0,
+          "why": "ke = ケ."
+        },
+        {
+          "q": "Lengkapi: テ＿ビ (televisi)",
+          "opts": [
+            "レ",
+            "ル",
+            "ロ",
+            "リ"
+          ],
+          "a": 0,
+          "why": "テレビ (terebi)."
+        },
+        {
+          "q": "Lengkapi: ア＿リカ (Amerika)",
+          "opts": [
+            "マ",
+            "メ",
+            "ム",
+            "モ"
+          ],
+          "a": 1,
+          "why": "アメリカ (amerika)."
+        },
+        {
+          "q": "Lengkapi: スー＿ー (supermarket)",
+          "opts": [
+            "バ",
+            "パ",
+            "ハ",
+            "ホ"
+          ],
+          "a": 1,
+          "why": "スーパー (suupaa) memakai パ (pa), bukan バ (ba)."
+        },
+        {
+          "q": "Tulisan katakana yang benar untuk “taxi”…",
+          "opts": [
+            "タクシ",
+            "タクシー",
+            "タシク"
+          ],
+          "a": 1,
+          "why": "タクシー — vokal akhir panjang ditandai ー."
+        },
+        {
+          "q": "Tulisan katakana yang benar untuk “coffee”…",
+          "opts": [
+            "コーヒ",
+            "コーヒー",
+            "コヒー"
+          ],
+          "a": 1,
+          "why": "コーヒー — kedua vokal panjang."
+        },
+        {
+          "q": "Tulisan katakana yang benar untuk “pizza”…",
+          "opts": [
+            "ピザ",
+            "ビサ",
+            "ピサ"
+          ],
+          "a": 0,
+          "why": "ピザ (piza)."
+        },
+        {
+          "q": "Tulisan katakana yang benar untuk “camera”…",
+          "opts": [
+            "カメラ",
+            "カミラ",
+            "カメル"
+          ],
+          "a": 0,
+          "why": "カメラ (kamera)."
+        },
+        {
+          "q": "Tulisan katakana yang benar untuk “hotel”…",
+          "opts": [
+            "ホテル",
+            "ホテリ",
+            "ホテロ"
+          ],
+          "a": 0,
+          "why": "ホテル (hoteru)."
+        }
+      ]
+    },
+    {
+      "id": "l0-ucapan",
+      "title": "Pengucapan",
+      "jp": "発音",
+      "kana": "はつおん",
+      "romaji": "hatsuon",
+      "estimate": "30 menit",
+      "kind": "text",
+      "sections": [
+        {
+          "h": "Lima vokal seperti bahasa Indonesia",
+          "p": "a, i, u, e, o diucapkan bersih dan pendek. Kabar baik: orang Indonesia umumnya mudah mengucapkan bahasa Jepang."
+        },
+        {
+          "h": "Vokal panjang mengubah arti",
+          "p": "おばさん (obasan) = bibi, おばあさん (obaasan) = nenek. Tahan vokal dua ketukan."
+        },
+        {
+          "h": "っ kecil = jeda sejenak",
+          "p": "きて (kite) = datanglah, きって (kitte) = perangko. Tahan konsonan berikutnya satu ketukan."
+        },
+        {
+          "h": "u sering hampir tidak terdengar",
+          "p": "です dibaca 'des', ます dibaca 'mas'. Jangan diucapkan 'de-su' dengan keras."
+        },
+        {
+          "h": "Partikel yang dibaca berbeda",
+          "p": "は sebagai partikel dibaca 'wa', へ dibaca 'e', を dibaca 'o'."
+        }
+      ],
+      "items": [
+        {
+          "jp": "おばさん",
+          "kana": "おばさん",
+          "romaji": "obasan",
+          "baca": "o-ba-san",
+          "arti": "bibi / tante"
+        },
+        {
+          "jp": "おばあさん",
+          "kana": "おばあさん",
+          "romaji": "obaasan",
+          "baca": "o-baa-san",
+          "arti": "nenek"
+        },
+        {
+          "jp": "きて",
+          "kana": "きて",
+          "romaji": "kite",
+          "baca": "ki-te",
+          "arti": "datanglah"
+        },
+        {
+          "jp": "きって",
+          "kana": "きって",
+          "romaji": "kitte",
+          "baca": "kit-te",
+          "arti": "perangko"
+        },
+        {
+          "jp": "です",
+          "kana": "です",
+          "romaji": "desu",
+          "baca": "des",
+          "arti": "adalah (sopan)"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "おばあさん artinya…",
+          "opts": [
+            "Bibi",
+            "Nenek",
+            "Ibu",
+            "Kakak"
+          ],
+          "a": 1,
+          "why": "Vokal panjang ばあ: obaasan = nenek. Obasan = bibi."
+        },
+        {
+          "q": "です biasanya diucapkan…",
+          "opts": [
+            "de-su",
+            "des",
+            "das",
+            "di-su"
+          ],
+          "a": 1,
+          "why": "Vokal u di akhir です melemah: 'des'."
+        },
+        {
+          "q": "Partikel は dibaca…",
+          "opts": [
+            "ha",
+            "wa",
+            "a",
+            "ba"
+          ],
+          "a": 1,
+          "why": "Sebagai partikel topik, は dibaca 'wa'."
+        },
+        {
+          "q": "きって (kitte) berarti…",
+          "opts": [
+            "Datanglah",
+            "Perangko",
+            "Memotong",
+            "Kunci"
+          ],
+          "a": 1,
+          "why": "っ kecil menambah jeda: kitte = perangko."
+        }
+      ]
+    },
+    {
+      "id": "l0-angka",
+      "title": "Angka",
+      "jp": "数字",
+      "kana": "すうじ",
+      "romaji": "suuji",
+      "estimate": "45 menit",
+      "kind": "vocab",
+      "sections": [
+        {
+          "h": "Pola sederhana",
+          "p": "11 = 10 + 1 (じゅういち), 20 = 2 × 10 (にじゅう), 35 = さんじゅうご. Hafalkan 1–10, lalu pola ini otomatis."
+        },
+        {
+          "h": "Perubahan bunyi di ratusan & ribuan",
+          "p": "300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Satuan besar dihitung per 万 (10.000), bukan per ribu."
+        }
+      ],
+      "items": [
+        {
+          "jp": "一",
+          "kana": "いち",
+          "romaji": "ichi",
+          "baca": "i-chi",
+          "arti": "1"
+        },
+        {
+          "jp": "二",
+          "kana": "に",
+          "romaji": "ni",
+          "baca": "ni",
+          "arti": "2"
+        },
+        {
+          "jp": "三",
+          "kana": "さん",
+          "romaji": "san",
+          "baca": "san",
+          "arti": "3"
+        },
+        {
+          "jp": "四",
+          "kana": "よん / し",
+          "romaji": "yon / shi",
+          "baca": "yon",
+          "arti": "4"
+        },
+        {
+          "jp": "五",
+          "kana": "ご",
+          "romaji": "go",
+          "baca": "go",
+          "arti": "5"
+        },
+        {
+          "jp": "六",
+          "kana": "ろく",
+          "romaji": "roku",
+          "baca": "ro-ku",
+          "arti": "6"
+        },
+        {
+          "jp": "七",
+          "kana": "なな / しち",
+          "romaji": "nana / shichi",
+          "baca": "na-na",
+          "arti": "7"
+        },
+        {
+          "jp": "八",
+          "kana": "はち",
+          "romaji": "hachi",
+          "baca": "ha-chi",
+          "arti": "8"
+        },
+        {
+          "jp": "九",
+          "kana": "きゅう / く",
+          "romaji": "kyuu / ku",
+          "baca": "kyuu",
+          "arti": "9"
+        },
+        {
+          "jp": "十",
+          "kana": "じゅう",
+          "romaji": "juu",
+          "baca": "juu",
+          "arti": "10"
+        },
+        {
+          "jp": "百",
+          "kana": "ひゃく",
+          "romaji": "hyaku",
+          "baca": "hya-ku",
+          "arti": "100"
+        },
+        {
+          "jp": "三百",
+          "kana": "さんびゃく",
+          "romaji": "sanbyaku",
+          "baca": "sam-bya-ku",
+          "arti": "300"
+        },
+        {
+          "jp": "千",
+          "kana": "せん",
+          "romaji": "sen",
+          "baca": "sen",
+          "arti": "1.000"
+        },
+        {
+          "jp": "一万",
+          "kana": "いちまん",
+          "romaji": "ichiman",
+          "baca": "i-chi-man",
+          "arti": "10.000"
+        },
+        {
+          "jp": "千円",
+          "kana": "せんえん",
+          "romaji": "sen en",
+          "baca": "sen en",
+          "arti": "1.000 yen"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "じゅうご adalah angka…",
+          "opts": [
+            "5",
+            "15",
+            "50",
+            "105"
+          ],
+          "a": 1,
+          "why": "じゅう (10) + ご (5) = 15."
+        },
+        {
+          "q": "Cara baca 300 yang benar…",
+          "opts": [
+            "さんひゃく",
+            "さんびゃく",
+            "さんぴゃく",
+            "みひゃく"
+          ],
+          "a": 1,
+          "why": "Bunyi berubah: さんびゃく (sanbyaku)."
+        },
+        {
+          "q": "一万 (ichiman) sama dengan…",
+          "opts": [
+            "1.000",
+            "10.000",
+            "100.000",
+            "1.000.000"
+          ],
+          "a": 1,
+          "why": "万 = 10.000."
+        },
+        {
+          "q": "Angka 4 paling umum dibaca…",
+          "opts": [
+            "よん",
+            "ご",
+            "ろく",
+            "し saja"
+          ],
+          "a": 0,
+          "why": "よん lebih umum; し dihindari dalam banyak konteks."
+        },
+        {
+          "q": "800 dibaca…",
+          "opts": [
+            "はちひゃく",
+            "はっぴゃく",
+            "はちびゃく",
+            "はっせん"
+          ],
+          "a": 1,
+          "why": "はっぴゃく (happyaku). はっせん = 8000."
+        }
+      ]
+    },
+    {
+      "id": "l0-waktu",
+      "title": "Waktu dan Tanggal",
+      "jp": "時間と日付",
+      "kana": "じかんと ひづけ",
+      "romaji": "jikan to hizuke",
+      "estimate": "1 jam",
+      "kind": "vocab",
+      "sections": [
+        {
+          "h": "Jam: angka + 時 (ji)",
+          "p": "Perhatikan: 4時 よじ, 7時 しちじ, 9時 くじ. Setengah = 半 (han): 8時半 はちじはん."
+        },
+        {
+          "h": "Hari dalam seminggu",
+          "p": "Semua diakhiri 曜日 (youbi). Penting untuk jadwal kerja dan shift."
+        },
+        {
+          "h": "Tanggal 1–10 punya bacaan khusus",
+          "p": "1日 ついたち, 2日 ふつか, 3日 みっか, 4日 よっか, 5日 いつか, 6日 むいか, 7日 なのか, 8日 ようか, 9日 ここのか, 10日 とおか, 20日 はつか. Sisanya: angka + にち."
+        }
+      ],
+      "items": [
+        {
+          "jp": "今 何時ですか。",
+          "kana": "いま なんじですか。",
+          "romaji": "ima nanji desu ka.",
+          "baca": "i-ma nan-ji des ka",
+          "arti": "Sekarang jam berapa?"
+        },
+        {
+          "jp": "四時",
+          "kana": "よじ",
+          "romaji": "yoji",
+          "baca": "yo-ji",
+          "arti": "jam 4"
+        },
+        {
+          "jp": "九時半",
+          "kana": "くじはん",
+          "romaji": "kuji han",
+          "baca": "ku-ji han",
+          "arti": "jam setengah 10 (9.30)"
+        },
+        {
+          "jp": "月曜日",
+          "kana": "げつようび",
+          "romaji": "getsuyoubi",
+          "baca": "ge-tsu-yoo-bi",
+          "arti": "Senin"
+        },
+        {
+          "jp": "火曜日",
+          "kana": "かようび",
+          "romaji": "kayoubi",
+          "baca": "ka-yoo-bi",
+          "arti": "Selasa"
+        },
+        {
+          "jp": "水曜日",
+          "kana": "すいようび",
+          "romaji": "suiyoubi",
+          "baca": "su-i-yoo-bi",
+          "arti": "Rabu"
+        },
+        {
+          "jp": "木曜日",
+          "kana": "もくようび",
+          "romaji": "mokuyoubi",
+          "baca": "mo-ku-yoo-bi",
+          "arti": "Kamis"
+        },
+        {
+          "jp": "金曜日",
+          "kana": "きんようび",
+          "romaji": "kin'youbi",
+          "baca": "kin-yoo-bi",
+          "arti": "Jumat"
+        },
+        {
+          "jp": "土曜日",
+          "kana": "どようび",
+          "romaji": "doyoubi",
+          "baca": "do-yoo-bi",
+          "arti": "Sabtu"
+        },
+        {
+          "jp": "日曜日",
+          "kana": "にちようび",
+          "romaji": "nichiyoubi",
+          "baca": "ni-chi-yoo-bi",
+          "arti": "Minggu"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "romaji": "kyou",
+          "baca": "kyoo",
+          "arti": "hari ini"
+        },
+        {
+          "jp": "明日",
+          "kana": "あした",
+          "romaji": "ashita",
+          "baca": "a-shi-ta",
+          "arti": "besok"
+        },
+        {
+          "jp": "昨日",
+          "kana": "きのう",
+          "romaji": "kinou",
+          "baca": "ki-noo",
+          "arti": "kemarin"
+        },
+        {
+          "jp": "四月",
+          "kana": "しがつ",
+          "romaji": "shigatsu",
+          "baca": "shi-ga-tsu",
+          "arti": "April"
+        },
+        {
+          "jp": "一日",
+          "kana": "ついたち",
+          "romaji": "tsuitachi",
+          "baca": "tsu-i-ta-chi",
+          "arti": "tanggal 1"
+        },
+        {
+          "jp": "二十日",
+          "kana": "はつか",
+          "romaji": "hatsuka",
+          "baca": "ha-tsu-ka",
+          "arti": "tanggal 20"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Jam 9 dibaca…",
+          "opts": [
+            "きゅうじ",
+            "くじ",
+            "くうじ",
+            "ここのじ"
+          ],
+          "a": 1,
+          "why": "Untuk jam, 9 dibaca く: くじ."
+        },
+        {
+          "q": "金曜日 adalah hari…",
+          "opts": [
+            "Kamis",
+            "Jumat",
+            "Sabtu",
+            "Minggu"
+          ],
+          "a": 1,
+          "why": "金曜日 (kin'youbi) = Jumat."
+        },
+        {
+          "q": "Tanggal 1 dibaca…",
+          "opts": [
+            "いちにち",
+            "ついたち",
+            "ひとひ",
+            "いちび"
+          ],
+          "a": 1,
+          "why": "Bacaan khusus: ついたち."
+        },
+        {
+          "q": "あした artinya…",
+          "opts": [
+            "Kemarin",
+            "Hari ini",
+            "Besok",
+            "Lusa"
+          ],
+          "a": 2,
+          "why": "明日 (ashita) = besok."
+        },
+        {
+          "q": "April dalam bahasa Jepang…",
+          "opts": [
+            "よんがつ",
+            "しがつ",
+            "よがつ",
+            "しげつ"
+          ],
+          "a": 1,
+          "why": "4月 dibaca しがつ (shigatsu)."
+        }
+      ]
+    },
+    {
+      "id": "l0-salam",
+      "title": "Salam dan Perkenalan",
+      "jp": "挨拶と自己紹介",
+      "kana": "あいさつと じこしょうかい",
+      "romaji": "aisatsu to jiko shoukai",
+      "estimate": "1 jam",
+      "kind": "vocab",
+      "sections": [
+        {
+          "h": "Salam adalah keterampilan kerja",
+          "p": "Di tempat kerja Jepang, salam yang jelas dan tepat waktu dinilai sebagai sikap kerja. お疲れ様です dipakai berkali-kali setiap hari."
+        },
+        {
+          "h": "Pola perkenalan diri (自己紹介)",
+          "p": "はじめまして → nama → asal → (pengalaman) → よろしくお願いします. Diakhiri dengan membungkuk."
+        }
+      ],
+      "items": [
+        {
+          "jp": "おはようございます。",
+          "kana": "おはようございます。",
+          "romaji": "ohayou gozaimasu.",
+          "baca": "o-ha-yoo go-za-i-mas",
+          "arti": "Selamat pagi (sopan). Di banyak tempat kerja juga dipakai saat mulai shift."
+        },
+        {
+          "jp": "こんにちは。",
+          "kana": "こんにちは。",
+          "romaji": "konnichiwa.",
+          "baca": "kon-ni-chi-wa",
+          "arti": "Selamat siang / halo."
+        },
+        {
+          "jp": "こんばんは。",
+          "kana": "こんばんは。",
+          "romaji": "konbanwa.",
+          "baca": "kom-ban-wa",
+          "arti": "Selamat malam."
+        },
+        {
+          "jp": "ありがとうございます。",
+          "kana": "ありがとうございます。",
+          "romaji": "arigatou gozaimasu.",
+          "baca": "a-ri-ga-too go-za-i-mas",
+          "arti": "Terima kasih (sopan)."
+        },
+        {
+          "jp": "すみません。",
+          "kana": "すみません。",
+          "romaji": "sumimasen.",
+          "baca": "su-mi-ma-sen",
+          "arti": "Maaf / permisi."
+        },
+        {
+          "jp": "お疲れ様です。",
+          "kana": "おつかれさまです。",
+          "romaji": "otsukaresama desu.",
+          "baca": "o-tsu-ka-re-sa-ma des",
+          "arti": "Terima kasih atas kerja kerasnya (salam rekan kerja)."
+        },
+        {
+          "jp": "失礼します。",
+          "kana": "しつれいします。",
+          "romaji": "shitsurei shimasu.",
+          "baca": "shi-tsu-ree shi-mas",
+          "arti": "Permisi (masuk/keluar ruangan)."
+        },
+        {
+          "jp": "お先に失礼します。",
+          "kana": "おさきに しつれいします。",
+          "romaji": "osaki ni shitsurei shimasu.",
+          "baca": "o-sa-ki ni shi-tsu-ree shi-mas",
+          "arti": "Saya pulang duluan, permisi."
+        },
+        {
+          "jp": "はじめまして。",
+          "kana": "はじめまして。",
+          "romaji": "hajimemashite.",
+          "baca": "ha-ji-me-ma-shi-te",
+          "arti": "Senang berkenalan (pertemuan pertama)."
+        },
+        {
+          "jp": "ブディと申します。",
+          "kana": "ブディと もうします。",
+          "romaji": "budi to moushimasu.",
+          "baca": "bu-di to moo-shi-mas",
+          "arti": "Nama saya Budi (sangat sopan)."
+        },
+        {
+          "jp": "インドネシアから来ました。",
+          "kana": "インドネシアから きました。",
+          "romaji": "indoneshia kara kimashita.",
+          "baca": "in-do-ne-shi-a ka-ra ki-ma-shi-ta",
+          "arti": "Saya datang dari Indonesia."
+        },
+        {
+          "jp": "よろしくお願いします。",
+          "kana": "よろしく おねがいします。",
+          "romaji": "yoroshiku onegai shimasu.",
+          "baca": "yo-ro-shi-ku o-ne-ga-i shi-mas",
+          "arti": "Mohon bimbingannya / salam kenal."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Salam kepada rekan kerja setelah bekerja…",
+          "opts": [
+            "こんばんは",
+            "お疲れ様です",
+            "いただきます",
+            "はじめまして"
+          ],
+          "a": 1,
+          "why": "お疲れ様です dipakai antar rekan kerja sepanjang hari kerja."
+        },
+        {
+          "q": "Pulang lebih dulu dari rekan, kamu mengatakan…",
+          "opts": [
+            "お先に失礼します",
+            "すみません",
+            "おはようございます",
+            "ありがとう"
+          ],
+          "a": 0,
+          "why": "お先に失礼します = permisi, saya duluan."
+        },
+        {
+          "q": "〜と申します digunakan untuk…",
+          "opts": [
+            "Menanyakan nama",
+            "Menyebut nama sendiri dengan sopan",
+            "Meminta maaf",
+            "Berterima kasih"
+          ],
+          "a": 1,
+          "why": "申します adalah bentuk merendah dari 'bernama'."
+        },
+        {
+          "q": "Kalimat penutup perkenalan diri yang tepat…",
+          "opts": [
+            "さようなら",
+            "よろしくお願いします",
+            "おやすみなさい",
+            "どうぞ"
+          ],
+          "a": 1,
+          "why": "よろしくお願いします menutup perkenalan diri."
+        },
+        {
+          "q": "Masuk ke ruang atasan, kamu mengatakan…",
+          "opts": [
+            "失礼します",
+            "こんばんは",
+            "お疲れ様でした saja",
+            "ただいま"
+          ],
+          "a": 0,
+          "why": "失礼します saat masuk atau keluar ruangan."
+        }
+      ]
+    }
+  ]
+}

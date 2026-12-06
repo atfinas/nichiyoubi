@@ -1,0 +1,42 @@
+{
+  "source": ["isa-policy", "mhlw-shimane"],
+  "checked": "2026-12-05",
+  "note": "Daftar 19 bidang (特定産業分野) mengikuti keputusan kabinet 23 Januari 2026. Bidang ditandai 'Tidak untuk Ikusei' hanya bisa ditempuh lewat SSW.",
+  "fields": [
+    { "id": "kaigo", "jp": "介護", "romaji": "kaigo", "id_name": "Perawatan lansia", "ikusei": true },
+    { "id": "building", "jp": "ビルクリーニング", "romaji": "biru kuriiningu", "id_name": "Kebersihan gedung", "ikusei": true },
+    { "id": "linen", "jp": "リネンサプライ", "romaji": "rinen sapurai", "id_name": "Linen supply", "ikusei": true, "isNew": true },
+    { "id": "manufaktur", "jp": "工業製品製造業", "romaji": "kōgyō seihin seizōgyō", "id_name": "Manufaktur produk industri", "ikusei": true, "priority": true },
+    { "id": "konstruksi", "jp": "建設", "romaji": "kensetsu", "id_name": "Konstruksi", "ikusei": true, "priority": true },
+    { "id": "kapal", "jp": "造船・舶用工業", "romaji": "zōsen · hakuyō kōgyō", "id_name": "Galangan kapal & industri perkapalan", "ikusei": true },
+    { "id": "otomotif", "jp": "自動車整備", "romaji": "jidōsha seibi", "id_name": "Perawatan kendaraan", "ikusei": true },
+    { "id": "aviasi", "jp": "航空", "romaji": "kōkū", "id_name": "Penerbangan", "ikusei": false },
+    { "id": "hotel", "jp": "宿泊", "romaji": "shukuhaku", "id_name": "Perhotelan / penginapan", "ikusei": true },
+    { "id": "transport", "jp": "自動車運送業", "romaji": "jidōsha unsōgyō", "id_name": "Transportasi otomotif (pengemudi)", "ikusei": false },
+    { "id": "kereta", "jp": "鉄道", "romaji": "tetsudō", "id_name": "Perkeretaapian", "ikusei": true },
+    { "id": "gudang", "jp": "物流倉庫", "romaji": "butsuryū sōko", "id_name": "Logistik gudang", "ikusei": true, "isNew": true },
+    { "id": "pertanian", "jp": "農業", "romaji": "nōgyō", "id_name": "Pertanian", "ikusei": true },
+    { "id": "perikanan", "jp": "漁業", "romaji": "gyogyō", "id_name": "Perikanan", "ikusei": true },
+    { "id": "makanan", "jp": "飲食料品製造業", "romaji": "inshokuryōhin seizōgyō", "id_name": "Manufaktur makanan & minuman", "ikusei": true },
+    { "id": "restoran", "jp": "外食業", "romaji": "gaishokugyō", "id_name": "Restoran / jasa makanan", "ikusei": true },
+    { "id": "kehutanan", "jp": "林業", "romaji": "ringyō", "id_name": "Kehutanan", "ikusei": true },
+    { "id": "kayu", "jp": "木材産業", "romaji": "mokuzai sangyō", "id_name": "Industri kayu", "ikusei": true },
+    { "id": "daurulang", "jp": "資源循環", "romaji": "shigen junkan", "id_name": "Daur ulang sumber daya", "ikusei": true, "isNew": true }
+  ],
+  "priority": {
+    "konstruksi": {
+      "title": "建設 · Konstruksi",
+      "summary": "Bidang konstruksi berada di bawah MLIT. Ujian keterampilan, kategori pekerjaan (業務区分), dan standar tambahan bidang ini akan dimuat di Phase 3 setelah dicek ke ssw.go.jp dan MLIT.",
+      "status": "pending",
+      "sources": ["isa-policy", "mlit", "ssw"],
+      "modules": ["Kosakata konstruksi", "Nama peralatan", "Alat pelindung diri (APD)", "Keselamatan kerja", "Instruksi kerja", "Pengukuran", "Material konstruksi", "Membaca gambar kerja dasar", "Istilah teknis", "Simulasi ujian keterampilan"]
+    },
+    "manufaktur": {
+      "title": "工業製品製造業 · Manufaktur produk industri",
+      "summary": "PENTING: manufaktur tidak satu kategori ujian. Manufaktur produk industri (工業製品製造業), manufaktur makanan & minuman (飲食料品製造業), dan galangan kapal (造船・舶用工業) adalah bidang terpisah. Di dalam 工業製品製造業 pun ada beberapa kategori kerja; tahun 2024 ditambah 7 kategori: kotak kertas & karton, produk beton, keramik, tekstil, jahit (縫製), RPF, cetak & jilid.",
+      "status": "set",
+      "sources": ["isa-2024", "isa-policy", "meti"],
+      "modules": ["Kosakata pabrik", "Mesin produksi", "Proses manufaktur", "Quality Control", "Quality Assurance", "Keselamatan kerja", "SOP", "Pemeriksaan produk", "Istilah teknis", "Simulasi ujian keterampilan"]
+    }
+  }
+}

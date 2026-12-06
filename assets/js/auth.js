@@ -1,0 +1,100 @@
+/* NICHIYOUBI — akun (Supabase Auth), aktivasi kode, materi premium, dan sinkron progres.
+   Bergantung pada config.js, pustaka supabase (assets/vendor), store.js, core.js. */
+window.Auth = (function () {
+  const C = window.NCY_CONFIG || {};
+  const st = { configured: false, ready: false, user: null, entitled: false, premiumLoaded: false, recovery: false, syncAt: null, syncErr: null, conflict: null, msg: null, busy: false };
+  let sb = null, pushT = null, paused = true;
+  const subs = [];
+  const emit = () => subs.forEach(f => { try { f(st); } catch (e) { console.error(e); } });
+  const redirect = () => C.siteUrl || (location.origin + location.pathname);
+
+  const ERR = [
+    [/invalid login credentials/i, 'Email atau kata sandi salah.'],
+    [/email not confirmed/i, 'Email belum dikonfirmasi. Buka tautan konfirmasi di kotak masuk emailmu.'],
+    [/already registered|already been registered/i, 'Email ini sudah terdaftar. Silakan masuk.'],
+    [/password should be at least|at least 6/i, 'Kata sandi minimal 6 karakter.'],
+    [/rate limit|too many/i, 'Terlalu banyak percobaan. Tunggu beberapa menit lalu coba lagi.'],
+    [/kode tidak ditemukan/i, 'Kode tidak ditemukan. Periksa penulisannya.'],
+    [/kode sudah dipakai/i, 'Kode ini sudah dipakai akun lain.'],
+    [/failed to fetch|network/i, 'Tidak bisa terhubung ke server. Periksa koneksi internet.']
+  ];
+  const tr = e => { const m = (e && (e.message || e.error_description)) || String(e); const hit = ERR.find(([r]) => r.test(m)); return hit ? hit[1] : m; };
+
+  function restoreCatalog() {
+    const D = N.D;
+    (D.catalog || []).forEach(meta => { D.mods[meta.id] = Object.assign({ premium: true, locked: true }, meta); });
+    st.premiumLoaded = false;
+  }
+  async function loadPremium() {
+    const { data, error } = await sb.from('premium_modules').select('id, body').order('sort');
+    if (error) throw error;
+    (data || []).forEach(r => { N.D.mods[r.id] = Object.assign({ premium: true }, r.body, { locked: false }); });
+    st.premiumLoaded = (data || []).length > 0;
+  }
+  const hasData = d => d && (Object.keys(d.lessons || {}).length || Object.keys(d.checks || {}).length || (d.exams || []).length || Object.keys(d.notes || {}).length);
+  async function pull() {
+    const { data, error } = await sb.from('progress').select('data, updated_at').eq('user_id', st.user.id).maybeSingle();
+    if (error) throw error;
+    const local = Store.get();
+    if (!data) { paused = false; await push(); return; }
+    if (!hasData(local)) { paused = true; Store.replace(data.data); paused = false; st.syncAt = data.updated_at; return; }
+    if (JSON.stringify(Object.assign({}, data.data, { updatedAt: null })) === JSON.stringify(Object.assign({}, local, { updatedAt: null }))) { paused = false; st.syncAt = data.updated_at; return; }
+    st.conflict = { remoteAt: data.updated_at, localAt: local.updatedAt, remote: data.data };
+    paused = true;
+  }
+  async function push() {
+    if (!sb || !st.user || paused) return;
+    const now = new Date().toISOString();
+    const { error } = await sb.from('progress').upsert({ user_id: st.user.id, data: Store.get(), updated_at: now });
+    if (error) { st.syncErr = tr(error); } else { st.syncAt = now; st.syncErr = null; }
+    emit();
+  }
+  async function refresh(session) {
+    st.user = session ? session.user : null;
+    st.entitled = false; st.conflict = null; paused = true;
+    if (st.user) {
+      try {
+        const { data, error } = await sb.from('entitlements').select('product').eq('user_id', st.user.id).maybeSingle();
+        if (error) throw error;
+        st.entitled = !!data;
+        if (st.entitled) await loadPremium(); else restoreCatalog();
+        await pull();
+      } catch (e) { st.msg = tr(e); }
+    } else restoreCatalog();
+    st.ready = true; emit();
+  }
+  function init() {
+    if (!C.supabaseUrl || !C.supabaseAnonKey) { st.ready = true; return; }
+    if (!window.supabase || !window.supabase.createClient) { st.ready = true; st.msg = 'Pustaka login gagal dimuat.'; return; }
+    try {
+      sb = window.supabase.createClient(C.supabaseUrl, C.supabaseAnonKey, { auth: { flowType: 'pkce', persistSession: true, detectSessionInUrl: true, autoRefreshToken: true } });
+      st.configured = true;
+    } catch (e) { st.ready = true; st.msg = tr(e); return; }
+    // Jangan memanggil Supabase langsung di dalam callback ini (bisa macet) — tunda dengan setTimeout.
+    sb.auth.onAuthStateChange((ev, session) => {
+      if (ev === 'PASSWORD_RECOVERY') { st.recovery = true; if (location.hash !== '#akun') location.hash = 'akun'; }
+      if (ev === 'SIGNED_IN' || ev === 'SIGNED_OUT' || ev === 'USER_UPDATED' || ev === 'INITIAL_SESSION') setTimeout(() => refresh(session), 0);
+    });
+    if (/[?&](code|error)=/.test(location.search)) setTimeout(() => history.replaceState(null, '', location.pathname + (location.hash || '#akun')), 1500);
+    Store.onSave(() => { if (paused || !st.user) return; clearTimeout(pushT); pushT = setTimeout(push, 2500); });
+  }
+  async function run(fn, okMsg) {
+    if (!sb) return { error: 'Login belum dikonfigurasi.' };
+    st.busy = true; emit();
+    try { const r = await fn(); st.busy = false; emit(); return { ok: okMsg || true, data: r }; }
+    catch (e) { st.busy = false; emit(); return { error: tr(e) }; }
+  }
+  const must = r => { if (r.error) throw r.error; return r.data; };
+  return {
+    state: st, init, onChange: f => subs.push(f),
+    signUp: (email, password) => run(async () => { const d = must(await sb.auth.signUp({ email, password, options: { emailRedirectTo: redirect() } })); return d.session ? 'Akun dibuat dan sudah masuk.' : 'Akun dibuat. Buka tautan konfirmasi yang dikirim ke emailmu, lalu masuk.'; }),
+    signIn: (email, password) => run(async () => { must(await sb.auth.signInWithPassword({ email, password })); return 'Berhasil masuk.'; }),
+    signOut: () => run(async () => { await push(); must(await sb.auth.signOut()); return 'Kamu sudah keluar.'; }),
+    resetPassword: email => run(async () => { must(await sb.auth.resetPasswordForEmail(email, { redirectTo: redirect() })); return 'Jika email terdaftar, tautan atur ulang kata sandi sudah dikirim.'; }),
+    updatePassword: password => run(async () => { must(await sb.auth.updateUser({ password })); st.recovery = false; return 'Kata sandi baru tersimpan.'; }),
+    redeem: code => run(async () => { const r = must(await sb.rpc('redeem_code', { p_code: code })); const { data } = await sb.auth.getSession(); await refresh(data.session); return r === 'sudah_aktif' ? 'Akunmu sudah aktif sebelumnya.' : 'Aktivasi berhasil. Semua materi premium terbuka.'; }),
+    syncNow: () => run(async () => { paused = false; await push(); return 'Progres tersinkron.'; }),
+    resolve: useCloud => { if (!st.conflict) return; paused = true; if (useCloud) Store.replace(st.conflict.remote); st.conflict = null; paused = false; push(); emit(); },
+    buyUrl: () => C.buyUrl || '', productName: () => C.productName || 'Premium', freeLevels: () => C.freeLevels || []
+  };
+})();

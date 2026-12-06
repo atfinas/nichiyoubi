@@ -1,0 +1,25 @@
+/* NICHIYOUBI — konfigurasi login & penjualan.
+   supabaseUrl     : Project URL dari Supabase (https://xxxxx.supabase.co).
+   supabaseAnonKey : kunci PUBLISHABLE (sb_publishable_...) dari Settings → API Keys.
+                     (Anon key lama juga bisa, tapi Supabase sedang menghentikannya.)
+   Kunci publishable memang boleh publik: keamanan dijaga Row Level Security di database.
+   JANGAN PERNAH menaruh kunci SECRET (sb_secret_...) atau service_role di sini.
+   Jika dikosongkan, website tetap jalan: materi gratis terbuka, materi premium terkunci. */
+window.NCY_CONFIG = {
+  supabaseUrl: '',
+  supabaseAnonKey: '',
+  buyUrl: 'https://lynk.id/atfinasandrian',
+  productName: 'NICHIYOUBI Premium',
+  freeLevels: ['lv1', 'lv2', 'lv5'],
+
+  /* Donasi seikhlasnya. Kosongkan links DAN qris untuk menyembunyikan semua tombol donasi.
+     links: tombol ke halaman donasi (mis. Saweria, Trakteer, produk "donasi" di Lynk.id).
+     qris : path gambar QRIS milikmu, mis. 'assets/img/qris.png' (unggah gambarnya ke folder itu). */
+  donate: {
+    message: 'Materi dasar NICHIYOUBI gratis untuk semua. Jika bermanfaat, kamu bisa mendukung pengembangan materi dengan donasi seikhlasnya.',
+    links: [
+      { label: 'Dukung lewat Lynk.id', url: 'https://lynk.id/atfinasandrian' }
+    ],
+    qris: ''
+  }
+};

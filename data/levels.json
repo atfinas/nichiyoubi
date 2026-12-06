@@ -1,0 +1,383 @@
+{
+  "passScore": 70,
+  "levels": [
+    {
+      "id": "lv1",
+      "no": 1,
+      "title": "Mengenal Jepang",
+      "jp": "日本を知る",
+      "romaji": "nihon o shiru",
+      "estimate": "1 minggu",
+      "goal": "Memahami cara kerja dan hidup di Jepang, hak dasar pekerja asing, serta gambaran jalur kerja sebelum mulai belajar bahasa.",
+      "modules": [
+        "lv1-sistem",
+        "lv1-budaya",
+        "lv1-hak",
+        "lv1-biaya",
+        "lv1-jalur"
+      ],
+      "checklist": [
+        "Saya tahu dua jalur utama: Ikusei Shuro dan Tokutei Ginou",
+        "Saya tahu hukum ketenagakerjaan Jepang juga melindungi pekerja asing",
+        "Saya sudah membicarakan rencana ini dengan keluarga"
+      ],
+      "unlock": "Semua modul selesai, checklist lengkap, dan evaluasi ≥70%."
+    },
+    {
+      "id": "lv2",
+      "no": 2,
+      "title": "Bahasa Jepang Dasar",
+      "jp": "日本語の基礎",
+      "romaji": "nihongo no kiso",
+      "estimate": "4–6 minggu",
+      "goal": "Membaca hiragana dan katakana, mengucapkan dengan benar, memakai angka, waktu, salam, kosakata sehari-hari, dan pola kalimat dasar.",
+      "modules": [
+        "l0-pengenalan",
+        "l0-tulisan",
+        "l0-hiragana",
+        "l0-katakana",
+        "l0-ucapan",
+        "l0-angka",
+        "l0-waktu",
+        "l0-salam",
+        "lv2-sehari",
+        "lv2-tata"
+      ],
+      "checklist": [
+        "Saya bisa membaca seluruh tabel hiragana tanpa romaji",
+        "Saya bisa membaca seluruh tabel katakana tanpa romaji",
+        "Saya bisa memperkenalkan diri dalam 30 detik"
+      ],
+      "unlock": "Semua modul selesai, checklist lengkap, dan evaluasi ≥70%."
+    },
+    {
+      "id": "lv3",
+      "no": 3,
+      "title": "JLPT N5",
+      "jp": "日本語能力試験 N5",
+      "romaji": "nihongo nōryoku shiken N5",
+      "estimate": "3–4 bulan",
+      "goal": "Menguasai kosakata, kanji, dan tata bahasa tingkat N5 (setara A1) — bukti bahasa untuk Ikusei Shuro bisa berupa N5 atau JFT-Basic A1.",
+      "modules": [
+        "n5-kosakata",
+        "n5-kanji",
+        "n5-tata",
+        "n5-baca",
+        "n5-dengar"
+      ],
+      "checklist": [
+        "Saya belajar minimal 5 hari seminggu selama level ini",
+        "Saya sudah mengecek jadwal JLPT atau JFT-Basic di situs resmi"
+      ],
+      "unlock": "Semua modul selesai dan evaluasi ≥70%. Paket awal: materi N5 akan terus ditambah.",
+      "starter": true,
+      "premium": true
+    },
+    {
+      "id": "lv4",
+      "no": 4,
+      "title": "JLPT N4 / JFT-Basic",
+      "jp": "N4・JFT-Basic",
+      "romaji": "enu yon · jei efu tī bēshikku",
+      "estimate": "4–6 bulan",
+      "goal": "Mencapai setara A2: syarat bahasa SSW 1 dan target transisi Ikusei Shuro → SSW 1. Fokus pada percakapan dan instruksi kerja.",
+      "modules": [
+        "n4-tata",
+        "n4-kanji",
+        "n4-percakapan",
+        "n4-instruksi"
+      ],
+      "checklist": [
+        "Saya sudah mencoba Tes Campuran di Exam Center",
+        "Saya sudah memilih ujian: JLPT N4 atau JFT-Basic"
+      ],
+      "unlock": "Semua modul selesai dan evaluasi ≥70%. Paket awal: materi N4 akan terus ditambah.",
+      "starter": true,
+      "premium": true
+    },
+    {
+      "id": "lv5",
+      "no": 5,
+      "title": "Memilih Jalur Kerja",
+      "jp": "進路を選ぶ",
+      "romaji": "shinro o erabu",
+      "estimate": "1–2 minggu",
+      "goal": "Memahami syarat, proses, dan perbedaan jalur yang kamu pilih berdasarkan sumber resmi.",
+      "modules": [],
+      "branches": {
+        "ikusei": {
+          "title": "Jalur A · Ikusei Shuro",
+          "jp": "育成就労",
+          "page": "ikusei",
+          "topics": [
+            "Pengertian dan tujuan program",
+            "Persyaratan peserta (bahasa A1)",
+            "Sistem pelatihan dan pekerjaan ±3 tahun",
+            "Proses seleksi",
+            "Organisasi pengirim & lembaga pengawas-pendukung",
+            "Kontrak dan hak pekerja",
+            "Persiapan keberangkatan",
+            "Hubungan dengan Tokutei Ginou 1"
+          ],
+          "checklist": [
+            "Saya paham perbedaan Ikusei Shuro dan Ginou Jisshu",
+            "Saya tahu syarat bahasa A1 sebelum mulai kerja",
+            "Saya sudah cek bidang yang menerima Ikusei Shuro",
+            "Saya sudah cek status kerja sama (MOC) Indonesia di ISA/KP2MI",
+            "Saya tahu syarat pindah ke SSW 1 (ujian keterampilan + bahasa A2)"
+          ],
+          "eval": [
+            {
+              "t": "mc",
+              "q": "Ikusei Shuro mulai menerima peserta pada…",
+              "opts": [
+                "1 April 2027",
+                "1 April 2026",
+                "30 Juni 2027",
+                "1 Januari 2028"
+              ],
+              "a": 0,
+              "why": "Penerimaan dimulai 1 April 2027."
+            },
+            {
+              "t": "mc",
+              "q": "Syarat bahasa sebelum mulai bekerja di Ikusei Shuro…",
+              "opts": [
+                "Wajib JLPT N4",
+                "Lulus ujian setara A1 atau kursus setara A1",
+                "Tidak ada syarat",
+                "Wajib JLPT N3"
+              ],
+              "a": 1,
+              "why": "A1: ujian (mis. N5/JFT-Basic A1) atau kursus setara A1."
+            },
+            {
+              "t": "mc",
+              "q": "Durasi Ikusei Shuro pada prinsipnya…",
+              "opts": [
+                "1 tahun",
+                "3 tahun",
+                "5 tahun",
+                "Tidak terbatas"
+              ],
+              "a": 1,
+              "why": "Prinsipnya 3 tahun."
+            },
+            {
+              "t": "mc",
+              "q": "Untuk pindah ke SSW 1 dari Ikusei Shuro…",
+              "opts": [
+                "Otomatis tanpa ujian",
+                "Lulus ujian keterampilan + bahasa A2",
+                "Cukup 3 tahun kerja",
+                "Cukup surat atasan"
+              ],
+              "a": 1,
+              "why": "Tidak ada pembebasan ujian; perlu ujian keterampilan + A2."
+            },
+            {
+              "t": "mc",
+              "q": "Pindah tempat kerja atas kemauan sendiri…",
+              "opts": [
+                "Tidak pernah boleh",
+                "Mungkin setelah 1–2 tahun dengan syarat (termasuk lulus ujian)",
+                "Boleh kapan saja",
+                "Hanya di bulan pertama"
+              ],
+              "a": 1,
+              "why": "Setelah 1–2 tahun (per bidang) dengan syarat."
+            },
+            {
+              "t": "mc",
+              "q": "Bidang yang TIDAK dibuka untuk Ikusei Shuro…",
+              "opts": [
+                "Konstruksi",
+                "Manufaktur produk industri",
+                "Transportasi otomotif & penerbangan",
+                "Pertanian"
+              ],
+              "a": 2,
+              "why": "自動車運送業 dan 航空 hanya SSW."
+            }
+          ]
+        },
+        "ssw": {
+          "title": "Jalur B · Tokutei Ginou",
+          "jp": "特定技能",
+          "page": "ssw",
+          "topics": [
+            "Pengertian Tokutei Ginou 1 dan 2",
+            "Persyaratan bahasa A2 (JLPT N4 atau JFT-Basic)",
+            "Ujian keterampilan bidang",
+            "Proses pendaftaran",
+            "Perusahaan penerima",
+            "Prosedur COE, visa, keberangkatan",
+            "Perbedaan TG 1 dan TG 2"
+          ],
+          "checklist": [
+            "Saya paham perbedaan SSW 1 dan SSW 2",
+            "Saya tahu cukup salah satu: JLPT N4 atau JFT-Basic A2",
+            "Saya sudah cek ujian keterampilan bidang saya di ssw.go.jp",
+            "Saya tahu bidang saya terbuka (tidak sedang ditangguhkan)"
+          ],
+          "eval": [
+            {
+              "t": "mc",
+              "q": "Syarat bahasa SSW 1…",
+              "opts": [
+                "A2: JLPT N4 atau JFT-Basic",
+                "Wajib keduanya",
+                "JLPT N3",
+                "Tidak ada"
+              ],
+              "a": 0,
+              "why": "Cukup salah satu yang setara A2."
+            },
+            {
+              "t": "mc",
+              "q": "Masa tinggal maksimal SSW 1…",
+              "opts": [
+                "1 tahun",
+                "3 tahun",
+                "5 tahun",
+                "Tidak terbatas"
+              ],
+              "a": 2,
+              "why": "SSW 1: maksimal 5 tahun."
+            },
+            {
+              "t": "mc",
+              "q": "Bisakah masuk SSW 1 langsung tanpa Ikusei Shuro?",
+              "opts": [
+                "Ya, dengan lulus ujian di luar Jepang",
+                "Tidak",
+                "Hanya untuk bidang perawatan",
+                "Hanya setelah 2027"
+              ],
+              "a": 0,
+              "why": "Boleh lulus ujian di luar Jepang lalu masuk langsung."
+            },
+            {
+              "t": "mc",
+              "q": "Syarat bahasa SSW 2 menurut desain sistem baru…",
+              "opts": [
+                "A1",
+                "A2",
+                "B1 (mis. JLPT N3)",
+                "Tidak ada"
+              ],
+              "a": 2,
+              "why": "Setara B1."
+            },
+            {
+              "t": "mc",
+              "q": "Dokumen yang diajukan perusahaan Jepang sebelum visa…",
+              "opts": [
+                "COE (在留資格認定証明書)",
+                "Kartu izin tinggal",
+                "Paspor baru",
+                "Ijazah"
+              ],
+              "a": 0,
+              "why": "COE diajukan lebih dulu, lalu visa."
+            },
+            {
+              "t": "mc",
+              "q": "JFT-Basic pada prinsipnya diadakan…",
+              "opts": [
+                "Setahun sekali",
+                "Dua kali setahun",
+                "Setiap bulan",
+                "Hanya di Jepang"
+              ],
+              "a": 2,
+              "why": "Japan Foundation: pada prinsipnya tiap bulan."
+            }
+          ]
+        }
+      },
+      "unlock": "Checklist jalur pilihanmu lengkap dan evaluasi ≥70%."
+    },
+    {
+      "id": "lv6",
+      "no": 6,
+      "title": "Spesialisasi Pekerjaan",
+      "jp": "専門分野",
+      "romaji": "senmon bun'ya",
+      "estimate": "1–2 bulan",
+      "goal": "Menguasai bahasa Jepang dan pengetahuan dasar tempat kerja di bidang pilihanmu.",
+      "modules": [],
+      "tracks": {
+        "konstruksi": {
+          "title": "Konstruksi",
+          "jp": "建設",
+          "modules": [
+            "k-alat",
+            "k-k3",
+            "k-instruksi",
+            "k-komunikasi"
+          ]
+        },
+        "manufaktur": {
+          "title": "Manufaktur",
+          "jp": "製造業",
+          "modules": [
+            "m-mesin",
+            "m-5s",
+            "m-qc",
+            "m-komunikasi"
+          ]
+        }
+      },
+      "checklist": [
+        "Saya sudah mengecek kategori kerja (業務区分) dan nama ujian keterampilan bidang saya di sumber resmi"
+      ],
+      "unlock": "Semua modul bidangmu selesai dan evaluasi ≥70%. Bidang lain di luar konstruksi/manufaktur belum tersedia.",
+      "premium": true
+    },
+    {
+      "id": "lv7",
+      "no": 7,
+      "title": "Seleksi dan Administrasi",
+      "jp": "選考と手続き",
+      "romaji": "senkō to tetsuzuki",
+      "estimate": "1–3 bulan",
+      "goal": "Siap mengikuti seleksi: rirekisho, wawancara, dokumen, kontrak, biaya, dan pengecekan legalitas.",
+      "modules": [
+        "s-rirekisho",
+        "s-wawancara",
+        "s-dokumen",
+        "s-legal"
+      ],
+      "checklist": [
+        "Rirekisho saya sudah ditulis dan diperiksa orang lain",
+        "Saya bisa perkenalan diri 1 menit tanpa melihat teks",
+        "Lembaga yang saya hubungi sudah saya cek legalitasnya",
+        "Saya tidak membayar biaya apa pun tanpa kuitansi resmi"
+      ],
+      "unlock": "Semua modul selesai, checklist lengkap, dan evaluasi ≥70%.",
+      "premium": true
+    },
+    {
+      "id": "lv8",
+      "no": 8,
+      "title": "Siap Bekerja di Jepang",
+      "jp": "日本で働く",
+      "romaji": "nihon de hataraku",
+      "estimate": "berkelanjutan",
+      "goal": "Tahu apa yang dilakukan saat berangkat, tiba, beradaptasi di tempat kerja, menjalani hidup sehari-hari, dan mengembangkan karier.",
+      "modules": [
+        "j-tiba",
+        "j-adaptasi",
+        "j-karier"
+      ],
+      "checklist": [
+        "Saya menyimpan kontak KBRI/KJRI dan lembaga pendukung",
+        "Saya tahu batas lapor alamat setelah tiba",
+        "Saya punya rencana bahasa lanjutan (mis. target N3)"
+      ],
+      "unlock": "Level terakhir — selesaikan untuk menuntaskan roadmap.",
+      "premium": true
+    }
+  ]
+}

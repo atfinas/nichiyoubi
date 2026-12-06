@@ -1,0 +1,146 @@
+{
+  "note": "Skor kesiapan adalah alat bantu belajar, bukan penilaian resmi. Skor tinggi tidak berarti kamu pasti memenuhi syarat visa, ujian, atau seleksi.",
+  "thresholds": {
+    "ready": 80,
+    "prep": 40
+  },
+  "categories": [
+    {
+      "id": "bahasa",
+      "title": "Kemampuan bahasa",
+      "items": [
+        {
+          "t": "Level 2 Bahasa Dasar selesai",
+          "auto": "level:lv2",
+          "go": "#level-lv2"
+        },
+        {
+          "t": "Level 3 N5 selesai",
+          "auto": "level:lv3",
+          "go": "#level-lv3"
+        },
+        {
+          "t": "Punya sertifikat setara A1 (JLPT N5 / JFT-Basic A1)",
+          "go": "#level-lv3"
+        },
+        {
+          "t": "Punya sertifikat setara A2 (JLPT N4 / JFT-Basic A2)",
+          "go": "#level-lv4"
+        }
+      ]
+    },
+    {
+      "id": "jalur",
+      "title": "Pemahaman jalur kerja",
+      "items": [
+        {
+          "t": "Level 1 Mengenal Jepang selesai",
+          "auto": "level:lv1",
+          "go": "#level-lv1"
+        },
+        {
+          "t": "Level 5 jalur pilihan selesai",
+          "auto": "level:lv5",
+          "go": "#level-lv5"
+        },
+        {
+          "t": "Sudah memilih jalur dan bidang",
+          "auto": "choice",
+          "go": "#home"
+        }
+      ]
+    },
+    {
+      "id": "bidang",
+      "title": "Kemampuan bidang",
+      "items": [
+        {
+          "t": "Level 6 spesialisasi selesai",
+          "auto": "level:lv6",
+          "go": "#level-lv6"
+        },
+        {
+          "t": "Punya pengalaman kerja atau pelatihan di bidang ini",
+          "go": "#level-lv6"
+        }
+      ]
+    },
+    {
+      "id": "ujian",
+      "title": "Kesiapan ujian",
+      "items": [
+        {
+          "t": "Skor simulasi Exam Center ≥70%",
+          "auto": "exam70",
+          "go": "#ujian"
+        },
+        {
+          "t": "Sudah mengecek jadwal & pendaftaran ujian bahasa di situs resmi",
+          "go": "#sumber"
+        },
+        {
+          "t": "Sudah mengecek ujian keterampilan bidang di situs resmi",
+          "go": "#bidang"
+        }
+      ]
+    },
+    {
+      "id": "wawancara",
+      "title": "Kesiapan wawancara",
+      "items": [
+        {
+          "t": "Modul Wawancara & Perkenalan Diri selesai",
+          "auto": "mod:s-wawancara",
+          "go": "#mod-s-wawancara"
+        },
+        {
+          "t": "Bisa perkenalan diri 1 menit tanpa teks",
+          "go": "#mod-s-wawancara"
+        },
+        {
+          "t": "Rirekisho sudah ditulis",
+          "go": "#mod-s-rirekisho"
+        }
+      ]
+    },
+    {
+      "id": "dokumen",
+      "title": "Kelengkapan dokumen",
+      "items": [
+        {
+          "t": "Paspor masih berlaku",
+          "go": "#mod-s-dokumen"
+        },
+        {
+          "t": "Ijazah & sertifikat siap (asli + salinan)",
+          "go": "#mod-s-dokumen"
+        },
+        {
+          "t": "Lembaga yang dihubungi sudah dicek legalitasnya",
+          "go": "#mod-s-legal"
+        }
+      ]
+    },
+    {
+      "id": "hak",
+      "title": "Pemahaman hak pekerja",
+      "items": [
+        {
+          "t": "Modul Hak dan Kewajiban Pekerja Asing selesai",
+          "auto": "mod:lv1-hak",
+          "go": "#mod-lv1-hak"
+        },
+        {
+          "t": "Modul Dokumen, Kontrak, dan Biaya selesai",
+          "auto": "mod:s-dokumen",
+          "go": "#mod-s-dokumen"
+        },
+        {
+          "t": "Tahu batas lapor alamat setelah tiba",
+          "auto": "mod:j-tiba",
+          "go": "#mod-j-tiba"
+        }
+      ]
+    }
+  ]
+}

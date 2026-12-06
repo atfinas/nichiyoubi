@@ -1,0 +1,358 @@
+{
+  "note": "Daftar modul premium (tanpa isi). Isi modul disimpan di database Supabase dan hanya bisa dibaca akun yang sudah aktivasi.",
+  "modules": [
+    {
+      "id": "n5-kosakata",
+      "title": "Kosakata N5 Inti",
+      "jp": "N5 語彙",
+      "kana": "N5 ごい",
+      "romaji": "N5 goi",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Kata sifat, kata keterangan waktu, dan kata kerja yang paling sering muncul di N5.",
+      "level": "lv3",
+      "counts": {
+        "items": 12,
+        "ex": 5
+      }
+    },
+    {
+      "id": "n5-kanji",
+      "title": "Kanji N5 Pertama",
+      "jp": "N5 漢字",
+      "kana": "N5 かんじ",
+      "romaji": "N5 kanji",
+      "estimate": "1–2 minggu",
+      "kind": "vocab",
+      "goal": "Mengenali 20 kanji dasar dan bacaannya dalam kata sehari-hari.",
+      "level": "lv3",
+      "counts": {
+        "items": 20,
+        "ex": 5
+      }
+    },
+    {
+      "id": "n5-tata",
+      "title": "Tata Bahasa N5",
+      "jp": "N5 文法",
+      "kana": "N5 ぶんぽう",
+      "romaji": "N5 bunpō",
+      "estimate": "2 minggu",
+      "kind": "vocab",
+      "goal": "Pola N5 yang paling sering: ada/tidak ada, ingin, ajakan, dan permintaan.",
+      "level": "lv3",
+      "counts": {
+        "items": 5,
+        "ex": 5
+      }
+    },
+    {
+      "id": "n5-baca",
+      "title": "Membaca Teks Pendek N5",
+      "jp": "読解",
+      "kana": "どっかい",
+      "romaji": "dokkai",
+      "estimate": "1 jam",
+      "kind": "vocab",
+      "goal": "Memahami teks pendek tentang diri sendiri dan jadwal.",
+      "level": "lv3",
+      "counts": {
+        "items": 4,
+        "ex": 3
+      }
+    },
+    {
+      "id": "n5-dengar",
+      "title": "Mendengarkan Percakapan N5",
+      "jp": "聴解",
+      "kana": "ちょうかい",
+      "romaji": "chōkai",
+      "estimate": "1 jam",
+      "kind": "vocab",
+      "goal": "Memahami percakapan pendek di tempat kerja. Dengarkan dulu tanpa membaca, lalu cek teksnya.",
+      "level": "lv3",
+      "counts": {
+        "items": 3,
+        "ex": 3
+      }
+    },
+    {
+      "id": "n4-tata",
+      "title": "Tata Bahasa N4: Bentuk て dan Turunannya",
+      "jp": "N4 文法",
+      "kana": "N4 ぶんぽう",
+      "romaji": "N4 bunpō",
+      "estimate": "3 minggu",
+      "kind": "vocab",
+      "goal": "Bentuk て dan pola yang paling dipakai di tempat kerja: meminta, sedang, boleh, harus, pernah, dan bisa.",
+      "level": "lv4",
+      "counts": {
+        "items": 6,
+        "ex": 6
+      }
+    },
+    {
+      "id": "n4-kanji",
+      "title": "Kanji & Kosakata N4 untuk Kerja",
+      "jp": "N4 漢字・語彙",
+      "kana": "N4 かんじ・ごい",
+      "romaji": "N4 kanji · goi",
+      "estimate": "2 minggu",
+      "kind": "vocab",
+      "goal": "Kanji yang sering terlihat di papan, rambu, dan lembar kerja.",
+      "level": "lv4",
+      "counts": {
+        "items": 10,
+        "ex": 4
+      }
+    },
+    {
+      "id": "n4-percakapan",
+      "title": "Percakapan Sehari-hari",
+      "jp": "日常会話",
+      "kana": "にちじょう かいわ",
+      "romaji": "nichijō kaiwa",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Percakapan di toko, stasiun, rumah sakit, dan kantor kota.",
+      "level": "lv4",
+      "counts": {
+        "items": 5,
+        "ex": 3
+      }
+    },
+    {
+      "id": "n4-instruksi",
+      "title": "Memahami Instruksi Kerja",
+      "jp": "仕事の指示",
+      "kana": "しごとの しじ",
+      "romaji": "shigoto no shiji",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Memahami perintah, larangan, dan peringatan yang biasa diucapkan atasan atau senpai.",
+      "level": "lv4",
+      "counts": {
+        "items": 6,
+        "ex": 4
+      }
+    },
+    {
+      "id": "k-alat",
+      "title": "Konstruksi: Alat dan Material",
+      "jp": "工具と資材",
+      "kana": "こうぐと しざい",
+      "romaji": "kōgu to shizai",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Mengenali nama alat dan material yang paling sering diminta senpai.",
+      "track": "konstruksi",
+      "level": "lv6",
+      "counts": {
+        "items": 12,
+        "ex": 4
+      }
+    },
+    {
+      "id": "k-k3",
+      "title": "Konstruksi: Keselamatan Kerja",
+      "jp": "安全作業",
+      "kana": "あんぜん さぎょう",
+      "romaji": "anzen sagyō",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Mengenal APD, bahaya utama, dan kebiasaan keselamatan di lokasi konstruksi.",
+      "track": "konstruksi",
+      "level": "lv6",
+      "counts": {
+        "items": 9,
+        "ex": 4
+      }
+    },
+    {
+      "id": "k-instruksi",
+      "title": "Konstruksi: Instruksi Lapangan & Ukuran",
+      "jp": "現場の指示と寸法",
+      "kana": "げんばの しじと すんぽう",
+      "romaji": "genba no shiji to sunpō",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Memahami arah, ukuran, dan instruksi dasar saat membaca gambar sederhana.",
+      "track": "konstruksi",
+      "level": "lv6",
+      "counts": {
+        "items": 8,
+        "ex": 4
+      }
+    },
+    {
+      "id": "k-komunikasi",
+      "title": "Konstruksi: Komunikasi dengan Senpai & Atasan",
+      "jp": "先輩との会話",
+      "kana": "せんぱいとの かいわ",
+      "romaji": "senpai to no kaiwa",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Simulasi percakapan: menerima instruksi, bertanya, melapor selesai, dan melapor kondisi tidak aman.",
+      "track": "konstruksi",
+      "level": "lv6",
+      "counts": {
+        "items": 5,
+        "ex": 3
+      }
+    },
+    {
+      "id": "m-mesin",
+      "title": "Manufaktur: Mesin dan Proses Produksi",
+      "jp": "機械と工程",
+      "kana": "きかいと こうてい",
+      "romaji": "kikai to kōtei",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Kosakata mesin, alat ukur, dan proses yang umum di pabrik produk industri.",
+      "track": "manufaktur",
+      "level": "lv6",
+      "counts": {
+        "items": 10,
+        "ex": 4
+      }
+    },
+    {
+      "id": "m-5s",
+      "title": "Manufaktur: 5S dan SOP",
+      "jp": "5Sと作業手順",
+      "kana": "ごエスと さぎょう てじゅん",
+      "romaji": "go-esu to sagyō tejun",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Memahami 5S dan cara mengikuti SOP (作業手順書) dengan benar.",
+      "track": "manufaktur",
+      "level": "lv6",
+      "counts": {
+        "items": 7,
+        "ex": 4
+      }
+    },
+    {
+      "id": "m-qc",
+      "title": "Manufaktur: Quality Control & Pemeriksaan",
+      "jp": "品質管理と検査",
+      "kana": "ひんしつかんりと けんさ",
+      "romaji": "hinshitsu kanri to kensa",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Kosakata QC/QA: pemeriksaan, produk cacat, toleransi, dan pelaporan.",
+      "track": "manufaktur",
+      "level": "lv6",
+      "counts": {
+        "items": 8,
+        "ex": 4
+      }
+    },
+    {
+      "id": "m-komunikasi",
+      "title": "Manufaktur: Keselamatan & Komunikasi Pabrik",
+      "jp": "工場の安全と会話",
+      "kana": "こうじょうの あんぜんと かいわ",
+      "romaji": "kōjō no anzen to kaiwa",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Keselamatan dasar di sekitar mesin dan simulasi percakapan di lini produksi.",
+      "track": "manufaktur",
+      "level": "lv6",
+      "counts": {
+        "items": 6,
+        "ex": 4
+      }
+    },
+    {
+      "id": "s-rirekisho",
+      "title": "CV dan Rirekisho",
+      "jp": "履歴書",
+      "kana": "りれきしょ",
+      "romaji": "rirekisho",
+      "estimate": "2 jam",
+      "kind": "vocab",
+      "goal": "Menyusun rirekisho yang rapi dan jujur.",
+      "level": "lv7",
+      "counts": {
+        "items": 7,
+        "ex": 3
+      }
+    },
+    {
+      "id": "s-wawancara",
+      "title": "Wawancara dan Perkenalan Diri",
+      "jp": "面接と自己紹介",
+      "kana": "めんせつと じこしょうかい",
+      "romaji": "mensetsu to jiko shōkai",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Menjawab pertanyaan wawancara umum dengan sopan dan jelas.",
+      "level": "lv7",
+      "counts": {
+        "items": 5,
+        "ex": 3
+      }
+    },
+    {
+      "id": "s-dokumen",
+      "title": "Dokumen, Kontrak, dan Biaya",
+      "jp": "書類と契約",
+      "kana": "しょるいと けいやく",
+      "romaji": "shorui to keiyaku",
+      "estimate": "1 jam",
+      "kind": "text",
+      "goal": "Tahu dokumen apa yang perlu disiapkan dan apa yang harus dicek di kontrak.",
+      "level": "lv7",
+      "counts": {
+        "items": 5,
+        "ex": 3
+      }
+    },
+    {
+      "id": "j-tiba",
+      "title": "Keberangkatan dan Kedatangan",
+      "jp": "出国と入国",
+      "kana": "しゅっこくと にゅうこく",
+      "romaji": "shukkoku to nyūkoku",
+      "estimate": "45 menit",
+      "kind": "text",
+      "goal": "Tahu urutan administrasi setelah mendarat di Jepang.",
+      "level": "lv8",
+      "counts": {
+        "items": 4,
+        "ex": 3
+      }
+    },
+    {
+      "id": "j-adaptasi",
+      "title": "Adaptasi Kerja dan Kehidupan",
+      "jp": "生活と職場への適応",
+      "kana": "せいかつと しょくばへの てきおう",
+      "romaji": "seikatsu to shokuba e no tekiō",
+      "estimate": "45 menit",
+      "kind": "text",
+      "goal": "Menjalani bulan-bulan pertama dengan sehat dan tertib.",
+      "level": "lv8",
+      "counts": {
+        "items": 3,
+        "ex": 2
+      }
+    },
+    {
+      "id": "j-karier",
+      "title": "Hak Pekerja dan Pengembangan Karier",
+      "jp": "キャリアアップ",
+      "kana": "キャリアアップ",
+      "romaji": "kyaria appu",
+      "estimate": "45 menit",
+      "kind": "text",
+      "goal": "Merencanakan langkah setelah mulai bekerja: bahasa, keterampilan, dan status.",
+      "level": "lv8",
+      "counts": {
+        "items": 3,
+        "ex": 2
+      }
+    }
+  ]
+}
