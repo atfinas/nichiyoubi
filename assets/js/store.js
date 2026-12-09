@@ -15,10 +15,38 @@ window.Store = (function () {
     last: null,           // modul terakhir dibuka
     createdAt: new Date().toISOString(), updatedAt: null
   });
+  /* Keamanan: semua data progres (LocalStorage, file impor, sinkron cloud) dibersihkan
+     di sini sebelum dipakai — tipe dipaksa, kunci dibatasi, teks dipotong. Ini menutup
+     celah XSS lewat file progres palsu dan polusi prototipe (__proto__). */
+  const MAX_IMPORT = 1024 * 1024;
+  const KEY_OK = k => typeof k === 'string' && /^[A-Za-z0-9_-]{1,64}$/.test(k) && k !== '__proto__' && k !== 'constructor' && k !== 'prototype';
+  const num = (v, lo, hi) => { const n = Number(v); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, Math.round(n))) : null; };
+  const txt = (v, max) => typeof v === 'string' ? v.slice(0, max) : '';
+  const dateStr = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.slice(0, 30) : null;
+  const obj = v => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  const each = (o, fn) => { const out = {}; Object.keys(obj(o)).forEach(k => { if (KEY_OK(k)) { const r = fn(o[k], k); if (r !== undefined) out[k] = r; } }); return out; };
+  function sanitize(d) {
+    const b = blank(); d = obj(d);
+    b.path = d.path === 'ikusei' || d.path === 'ssw' ? d.path : null;
+    b.field = KEY_OK(d.field) ? d.field : null;
+    b.track = KEY_OK(d.track) ? d.track : null;
+    b.lessons = each(d.lessons, l => { l = obj(l); const status = l.status === 'done' ? 'done' : l.status === 'prog' ? 'prog' : null; if (!status) return undefined; return { status, score: num(l.score, 0, 100), at: num(l.at, 0, 4102444800000) }; });
+    b.checks = each(d.checks, c => each(c, v => v === true ? true : undefined));
+    Object.keys(b.checks).forEach(k => { const o = {}; Object.keys(obj(d.checks[k])).forEach(i => { if (/^\d{1,3}$/.test(i) && d.checks[k][i] === true) o[i] = true; }); b.checks[k] = o; });
+    b.evals = each(d.evals, v => { const n = num(v, 0, 100); return n === null ? undefined : n; });
+    b.exams = (Array.isArray(d.exams) ? d.exams : []).slice(0, 50).map(e => { e = obj(e); return { at: dateStr(e.at) || new Date(0).toISOString(), name: txt(e.name, 80), score: num(e.score, 0, 100) ?? 0, total: num(e.total, 0, 500) ?? 0, secs: num(e.secs, 0, 86400) ?? 0 }; });
+    b.notes = each(d.notes, n => { n = obj(n); const t = txt(n.text, 5000); return t ? { text: t, at: dateStr(n.at) || new Date().toISOString() } : undefined; });
+    const t = obj(d.target); b.target = d.target && txt(t.label, 120) ? { label: txt(t.label, 120), date: dateStr(t.date) ? t.date.slice(0, 10) : '', minutes: num(t.minutes, 5, 600) ?? 30 } : null;
+    Object.keys(obj(d.days)).forEach(k => { if (/^\d{4}-\d{2}-\d{2}$/.test(k) && d.days[k] === true) b.days[k] = true; });
+    const s = obj(d.settings); b.settings = { furi: s.furi !== false, romaji: s.romaji !== false };
+    b.last = KEY_OK(d.last) ? d.last : null;
+    b.createdAt = dateStr(d.createdAt) || b.createdAt; b.updatedAt = dateStr(d.updatedAt);
+    return b;
+  }
   let mem = blank(), ok = true, hook = null;
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) { const o = JSON.parse(raw); mem = Object.assign(blank(), o); mem.settings = Object.assign(blank().settings, o.settings || {}); mem.v = 2; }
+    if (raw) mem = sanitize(JSON.parse(raw));
   } catch (e) { ok = false; }
   const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
   function save() { mem.updatedAt = new Date().toISOString(); try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch (e) { ok = false; } if (hook) try { hook(); } catch (e) { } }
@@ -41,12 +69,14 @@ window.Store = (function () {
     markStudy() { studied(); save(); },
     exportText() { return JSON.stringify({ app: 'NICHIYOUBI', exportedAt: new Date().toISOString(), data: mem }, null, 1); },
     importText(txt) {
+      if (typeof txt !== 'string' || txt.length > MAX_IMPORT) throw new Error('File terlalu besar (maks. 1 MB)');
       const o = JSON.parse(txt);
       const d = o && o.app === 'NICHIYOUBI' ? o.data : o;
       if (!d || typeof d !== 'object' || typeof d.lessons !== 'object') throw new Error('Format tidak dikenal');
-      mem = Object.assign(blank(), d); mem.settings = Object.assign(blank().settings, d.settings || {}); save();
+      mem = sanitize(d); save();
     },
-    replace(d) { if (!d || typeof d !== 'object') return; mem = Object.assign(blank(), d); mem.settings = Object.assign(blank().settings, d.settings || {}); save(); },
+    replace(d) { if (!d || typeof d !== 'object') return; mem = sanitize(d); save(); },
+    sanitize,
     onSave(fn) { hook = fn; },
     reset() { mem = blank(); save(); }
   };
