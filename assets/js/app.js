@@ -1,6 +1,6 @@
 /* NICHIYOUBI — halaman, router (#hash), aksi, dan boot. Bergantung pada store.js, core.js, engine.js. */
 {
-const { locked, $, esc, fmtDate, shuffle, furi, ic, D, S, TAG, STATUS, level, trackOf, levelMods, levelChecks, levelParts, levelPct, levelStatus, overallPct, nextAction, modState, srcMap, srcLinks, toast, say } = N;
+const { locked, $, esc, escUrl, fmtDate, shuffle, furi, ic, D, S, TAG, STATUS, level, trackOf, levelMods, levelChecks, levelParts, levelPct, levelStatus, overallPct, nextAction, modState, srcMap, srcLinks, toast, say } = N;
 
 /* ---------- navigasi ---------- */
 const NAV = [
@@ -27,7 +27,7 @@ const bar = (p, w) => `<div class="bar" ${w ? `style="max-width:${w}px"` : ''}><
 const ADMIN_WA = () => String((window.NCY_CONFIG && window.NCY_CONFIG.adminWa) || '').replace(/\D/g, '');
 const waAdmin = (txt) => ADMIN_WA() ? `https://wa.me/${ADMIN_WA()}?text=${encodeURIComponent(txt || 'Halo admin NICHIYOUBI, saya mau bertanya.')}` : '';
 const waAdminLabel = () => { const d = ADMIN_WA(); return d ? '0' + d.replace(/^62/, '') : ''; };
-const foot = () => `${donateStrip()}<footer class="foot">${esc(D.config.disclaimer)}<br>Informasi regulasi terakhir diperiksa ${fmtDate(D.config.lastChecked)} · Versi ${esc(D.config.version)}${ADMIN_WA() ? `<br>Pertanyaan atau keluhan: <a href="${esc(waAdmin())}" target="_blank" rel="noopener">WhatsApp Admin ${esc(waAdminLabel())}</a>` : ''}</footer>`;
+const foot = () => `${donateStrip()}<footer class="foot">${esc(D.config.disclaimer)}<br>Informasi regulasi terakhir diperiksa ${fmtDate(D.config.lastChecked)} · Versi ${esc(D.config.version)}${ADMIN_WA() ? `<br>Pertanyaan atau keluhan: <a href="${escUrl(waAdmin())}" target="_blank" rel="noopener">WhatsApp Admin ${esc(waAdminLabel())}</a>` : ''}</footer>`;
 function head(o) {
   return `${o.crumb ? `<div class="crumb">${o.crumb}</div>` : ''}<div class="term"><span class="k jp">${esc(o.jp)}</span>${o.kana ? `<span class="jp mute">${esc(o.kana)}</span>` : ''}<span class="mute rmj">${esc(o.romaji || '')}</span></div><h1 style="margin-top:6px">${esc(o.title)}</h1>${o.sub ? `<p class="mute lead2">${o.sub}</p>` : ''}`;
 }
@@ -39,7 +39,7 @@ function modRow(id) {
   const m = D.mods[id]; if (!m) return '';
   const s = Store.lesson(id), st = s ? s.status : 'open';
   if (m.locked) return `<li><a href="#mod-${id}"><span class="st lock">${ic('lock', 16)}</span><span class="lt"><b>${esc(m.title)}</b><br><span class="tiny jp">${esc(m.jp)}<span class="rmj"> · ${esc(m.romaji)}</span> · ${esc(m.estimate)}</span></span><span class="chip prem">${ic('lock', 12)}Premium</span></a></li>`;
-  return `<li><a href="#mod-${id}"><span class="st ${st}" style="--p:25%">${stIcon(st)}</span><span class="lt"><b>${esc(m.title)}</b><br><span class="tiny jp">${esc(m.jp)}<span class="rmj"> · ${esc(m.romaji)}</span> · ${esc(m.estimate)}</span></span><span class="chip ${st}">${st === 'done' ? 'Selesai' + (s.score != null ? ' · ' + s.score + '%' : '') : st === 'prog' ? 'Dibuka' : 'Belum'}</span></a></li>`;
+  return `<li><a href="#mod-${id}"><span class="st ${st}" style="--p:25%">${stIcon(st)}</span><span class="lt"><b>${esc(m.title)}</b><br><span class="tiny jp">${esc(m.jp)}<span class="rmj"> · ${esc(m.romaji)}</span> · ${esc(m.estimate)}</span></span><span class="chip ${st}">${st === 'done' ? 'Selesai' + (s.score != null ? ' · ' + esc(s.score) + '%' : '') : st === 'prog' ? 'Dibuka' : 'Belum'}</span></a></li>`;
 }
 const modList = ids => `<ul class="lessons">${ids.map(modRow).join('')}</ul>`;
 function checkList(items) {
@@ -225,9 +225,9 @@ V.home = () => {
   </div></section>
   <section class="sec grid g2" style="align-items:start">
     <div class="card"><h2 class="h20">Sedang dipelajari</h2>${learning.length ? modList(learning) : '<p class="mute small">Belum ada modul yang sedang dibuka. Mulai dari tombol Lanjutkan di atas.</p>'}</div>
-    <div class="card"><h2 class="h20">Informasi regulasi terbaru</h2><ul class="news">${D.news.items.slice(0, 5).map(n => { const s = srcMap()[n.source]; return `<li><time>${fmtDate(n.date)}</time><span>${esc(n.title)}${s ? ` · <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.org.split(' (')[0].split(' —')[0])}</a>` : ''}</span></li>`; }).join('')}</ul></div>
+    <div class="card"><h2 class="h20">Informasi regulasi terbaru</h2><ul class="news">${D.news.items.slice(0, 5).map(n => { const s = srcMap()[n.source]; return `<li><time>${fmtDate(n.date)}</time><span>${esc(n.title)}${s ? ` · <a href="${escUrl(s.url)}" target="_blank" rel="noopener">${esc(s.org.split(' (')[0].split(' —')[0])}</a>` : ''}</span></li>`; }).join('')}</ul></div>
   </section>
-  <section class="sec card"><div class="row between"><h2 class="h20">Sumber informasi resmi</h2><a href="#sumber" class="small">Semua sumber →</a></div><div class="srcgrid">${['isa-ikusei', 'isa-policy', 'jft', 'mhlw-law', 'kp2mi', 'jlpt'].map(id => srcMap()[id]).filter(Boolean).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener"><b>${esc(s.org.split(' (')[0].split(' —')[0])}</b><span class="tiny">${esc(s.title)}</span></a>`).join('')}</div></section>
+  <section class="sec card"><div class="row between"><h2 class="h20">Sumber informasi resmi</h2><a href="#sumber" class="small">Semua sumber →</a></div><div class="srcgrid">${['isa-ikusei', 'isa-policy', 'jft', 'mhlw-law', 'kp2mi', 'jlpt'].map(id => srcMap()[id]).filter(Boolean).map(s => `<a href="${escUrl(s.url)}" target="_blank" rel="noopener"><b>${esc(s.org.split(' (')[0].split(' —')[0])}</b><span class="tiny">${esc(s.title)}</span></a>`).join('')}</div></section>
   <div id="installBox"></div>${foot()}`;
 };
 
@@ -259,7 +259,7 @@ V.level = id => {
   ${choose}
   ${P2.mods.length ? `<section class="sec"><h2 class="h20">Modul (${P2.mods.filter(m => modState(m) === 'done').length}/${P2.mods.length})</h2><div class="card">${modList(P2.mods)}</div></section>` : ''}
   ${P2.checks.length ? `<section class="sec"><h2 class="h20">Checklist</h2><div class="card">${checkList(P2.checks)}</div></section>` : ''}
-  <section class="sec"><h2 class="h20">Evaluasi level</h2><div class="card row between"><div><p class="small mute">${L.branches ? '6 soal tentang jalur pilihanmu' : '10 soal acak dari semua modul level ini'} · lulus ≥${D.levels.passScore}%</p><p>${best != null ? `Skor terbaik: <b>${best}%</b> ${best >= D.levels.passScore ? '<span class="chip done">Lulus</span>' : ''}` : 'Belum pernah dicoba.'}</p></div><a class="btn pri" href="#eval-${L.id}" ${P2.need ? 'aria-disabled="true" data-act="needchoice"' : ''}>${ic('pen', 18)}Mulai evaluasi</a></div></section>
+  <section class="sec"><h2 class="h20">Evaluasi level</h2><div class="card row between"><div><p class="small mute">${L.branches ? '6 soal tentang jalur pilihanmu' : '10 soal acak dari semua modul level ini'} · lulus ≥${D.levels.passScore}%</p><p>${best != null ? `Skor terbaik: <b>${esc(best)}%</b> ${best >= D.levels.passScore ? '<span class="chip done">Lulus</span>' : ''}` : 'Belum pernah dicoba.'}</p></div><a class="btn pri" href="#eval-${L.id}" ${P2.need ? 'aria-disabled="true" data-act="needchoice"' : ''}>${ic('pen', 18)}Mulai evaluasi</a></div></section>
   <div class="row" style="margin-top:22px">${prev ? `<a class="btn" href="#level-${prev.id}">← Level ${prev.no}</a>` : ''}${next ? `<a class="btn" href="#level-${next.id}">Level ${next.no} →</a>` : ''}</div>${foot()}`;
 };
 
@@ -354,7 +354,7 @@ V.ujian = () => {
     <p class="small mute" style="margin:10px 0">${cnt()} soal cocok dengan filter. Latihan berisi maksimal 10 soal acak dengan pembahasan langsung.</p>
     <div class="row"><button class="btn pri" data-act="bank">${ic('play', 18)}Mulai latihan</button><button class="btn" data-act="sim">${ic('pen', 18)}Simulasi ujian 15 soal · 10 menit</button></div>
     <div id="timerBox"></div><div id="bankq" style="margin-top:16px"></div></section>
-  <section class="sec"><h2 class="h20">Riwayat simulasi</h2>${hist.length ? `<table class="stack"><thead><tr><th>Tanggal</th><th>Tes</th><th>Skor</th><th>Durasi</th></tr></thead><tbody>${hist.map(h => `<tr><td>${fmtDate(h.at)}</td><td>${esc(h.name)}</td><td>${h.score}% (${h.total} soal)</td><td>${Math.floor(h.secs / 60)}m ${h.secs % 60}d</td></tr>`).join('')}</tbody></table>` : '<div class="empty">Belum ada riwayat. Mulai simulasi pertamamu.</div>'}</section>${foot()}`;
+  <section class="sec"><h2 class="h20">Riwayat simulasi</h2>${hist.length ? `<table class="stack"><thead><tr><th>Tanggal</th><th>Tes</th><th>Skor</th><th>Durasi</th></tr></thead><tbody>${hist.map(h => `<tr><td>${fmtDate(h.at)}</td><td>${esc(h.name)}</td><td>${esc(h.score)}% (${esc(h.total)} soal)</td><td>${esc(Math.floor(h.secs / 60))}m ${esc(h.secs % 60)}d</td></tr>`).join('')}</tbody></table>` : '<div class="empty">Belum ada riwayat. Mulai simulasi pertamamu.</div>'}</section>${foot()}`;
 };
 const bankMatch = q => (bankF.lv === 'all' || q.lv === bankF.lv) && (bankF.t === 'all' || q.t === bankF.t) && (bankF.trk === 'all' || q.trk === bankF.trk);
 function bankSet(n) { return shuffle(bankPool().filter(bankMatch)).slice(0, n); }
@@ -385,12 +385,12 @@ V.catatan = () => {
     <div class="row"><button class="btn pri" type="submit">Simpan target</button>${t.label ? '<button class="btn ghost" type="button" data-act="cleartarget">Hapus</button>' : ''}</div></form>
     ${t.label ? `<p class="note" style="margin-top:14px"><b>${esc(t.label)}</b> · ${fmtDate(t.date)} · ${esc(t.minutes || 30)} menit/hari. ${esc(pace)}</p>` : ''}</section>
   <section class="sec"><h2 class="h20">Catatan umum</h2><textarea class="inp note-in" data-note="_umum" placeholder="Rencana, jadwal ujian, kontak lembaga resmi yang sudah dicek…">${esc(Store.note('_umum'))}</textarea></section>
-  <section class="sec"><h2 class="h20">Catatan per modul</h2>${notes.length ? `<div class="grid g2">${notes.map(([k, v]) => `<a class="card notecard" href="#mod-${k}"><div class="tiny">${D.mods[k] ? esc(D.mods[k].title) : esc(k)} · ${fmtDate(v.at)}</div><p class="small">${esc(v.text.slice(0, 220))}${v.text.length > 220 ? '…' : ''}</p></a>`).join('')}</div>` : '<div class="empty">Belum ada catatan. Setiap modul punya kolom Catatan pribadi di bagian bawah.</div>'}</section>${foot()}`;
+  <section class="sec"><h2 class="h20">Catatan per modul</h2>${notes.length ? `<div class="grid g2">${notes.map(([k, v]) => `<a class="card notecard" href="#mod-${esc(k)}"><div class="tiny">${D.mods[k] ? esc(D.mods[k].title) : esc(k)} · ${fmtDate(v.at)}</div><p class="small">${esc(v.text.slice(0, 220))}${v.text.length > 220 ? '…' : ''}</p></a>`).join('')}</div>` : '<div class="empty">Belum ada catatan. Setiap modul punya kolom Catatan pribadi di bagian bawah.</div>'}</section>${foot()}`;
 };
 
 V.sumber = () => `${head({ jp: '公式情報源', kana: 'こうしき じょうほうげん', romaji: 'kōshiki jōhōgen', title: 'Sumber Resmi', sub: esc(D.sources.note) })}
   <div class="note" style="margin:18px 0">Label di NICHIYOUBI: <span class="chip set">Aturan resmi</span> ketentuan hukum/kebijakan · <span class="chip guide">Pedoman resmi</span> pedoman/penjelasan instansi · <span class="chip">Rekomendasi belajar</span> saran NICHIYOUBI · <span class="chip pending">BELUM TERVERIFIKASI</span> belum dikonfirmasi ke sumber resmi.</div>
-  <div class="grid g2">${D.sources.sources.map(s => `<div class="card"><div class="tiny">${esc(s.org)}</div><h3 style="margin:4px 0 6px">${esc(s.title)}</h3><p class="small mute">${esc(s.use)}</p>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" class="url">${esc(s.url)}</a>` : '<span class="tiny">Buku resmi — unduh dari situs resmi penerbit.</span>'}<div class="tiny" style="margin-top:8px">${s.checked ? `Halaman diperiksa ${fmtDate(s.checked)}` : 'Beranda resmi — halaman spesifik belum diperiksa'}</div></div>`).join('')}</div>${foot()}`;
+  <div class="grid g2">${D.sources.sources.map(s => `<div class="card"><div class="tiny">${esc(s.org)}</div><h3 style="margin:4px 0 6px">${esc(s.title)}</h3><p class="small mute">${esc(s.use)}</p>${s.url ? `<a href="${escUrl(s.url)}" target="_blank" rel="noopener" class="url">${esc(s.url)}</a>` : '<span class="tiny">Buku resmi — unduh dari situs resmi penerbit.</span>'}<div class="tiny" style="margin-top:8px">${s.checked ? `Halaman diperiksa ${fmtDate(s.checked)}` : 'Beranda resmi — halaman spesifik belum diperiksa'}</div></div>`).join('')}</div>${foot()}`;
 
 V.progres = () => {
   const st = S(), Ld = Object.keys(st.lessons).filter(k => st.lessons[k].status === 'done' && D.mods[k]).length;
@@ -419,7 +419,7 @@ function paywall(m, Lv) {
   <div class="card premcard sec"><div class="row" style="gap:12px">${ic('lock', 28)}<div><h2 class="h20" style="margin:0">Materi ${esc(Auth.productName())}</h2><p class="small mute">${m ? `${esc(m.estimate)} · ${(m.counts && m.counts.items) || 0} kosakata/kalimat · ${(m.counts && m.counts.ex) || 0} soal latihan` : 'Evaluasi level ini memakai soal dari modul premium.'}</p></div></div>
   ${m && m.goal ? `<p style="margin-top:12px"><b>Yang kamu pelajari:</b> ${esc(m.goal)}</p>` : ''}
   <div class="tiny" style="margin-top:14px">Premium membuka</div><ul class="planned" style="margin:8px 0 14px">${prem.map(x => `<li>Level ${x.no} · ${esc(x.title)}</li>`).join('')}<li>${nMods} modul · ${nEx} soal tambahan</li><li>Sinkron progres antar perangkat</li></ul>
-  <div class="row">${cta}${Auth.buyUrl() ? `<a class="btn" href="${esc(Auth.buyUrl())}" target="_blank" rel="noopener">Beli Premium</a>` : ''}</div>
+  <div class="row">${cta}${Auth.buyUrl() ? `<a class="btn" href="${escUrl(Auth.buyUrl())}" target="_blank" rel="noopener">Beli Premium</a>` : ''}</div>
   <p class="tiny" style="margin-top:12px">Level 1, 2, 5, dan modul anti-penipuan tetap gratis tanpa akun.</p></div>${foot()}`;
 }
 let authTab = 'masuk';
@@ -428,15 +428,15 @@ V.akun = () => {
   const A = Auth.state;
   const intro = head({ jp: 'アカウント', kana: 'アカウント', romaji: 'akaunto', title: 'Akun & Premium', sub: 'Akun hanya dibutuhkan untuk materi premium dan sinkron progres antar perangkat. Materi gratis tetap bisa dipakai tanpa akun.' });
   const msg = '<p id="authMsg" class="authmsg" role="status" aria-live="polite"></p>';
-  if (!A.configured) return `${intro}<div class="card sec"><h2 class="h20">Login belum aktif di versi ini</h2><p class="small mute">${A.msg ? esc(A.msg) + ' ' : ''}Fitur akun berjalan di website NICHIYOUBI yang di-hosting pemiliknya (mis. GitHub Pages) setelah Supabase dikonfigurasi. Di penampil Claude, login tidak tersedia.</p>${Auth.buyUrl() ? `<a class="btn" href="${esc(Auth.buyUrl())}" target="_blank" rel="noopener">Info pembelian</a>` : ''}</div>${foot()}`;
+  if (!A.configured) return `${intro}<div class="card sec"><h2 class="h20">Login belum aktif di versi ini</h2><p class="small mute">${A.msg ? esc(A.msg) + ' ' : ''}Fitur akun berjalan di website NICHIYOUBI yang di-hosting pemiliknya (mis. GitHub Pages) setelah Supabase dikonfigurasi. Di penampil Claude, login tidak tersedia.</p>${Auth.buyUrl() ? `<a class="btn" href="${escUrl(Auth.buyUrl())}" target="_blank" rel="noopener">Info pembelian</a>` : ''}</div>${foot()}`;
   if (!A.ready) return `${intro}<p class="loading">Memeriksa sesi…</p>`;
-  if (A.recovery) return `${intro}<div class="card sec auth"><h2 class="h20">Buat kata sandi baru</h2><form id="fNewpw" class="stackf"><label class="tiny">Kata sandi baru<input class="inp" type="password" name="pw" minlength="6" autocomplete="new-password" required></label><button class="btn pri" type="submit">Simpan kata sandi</button></form>${msg}</div>${foot()}`;
+  if (A.recovery) return `${intro}<div class="card sec auth"><h2 class="h20">Buat kata sandi baru</h2><form id="fNewpw" class="stackf"><label class="tiny">Kata sandi baru<input class="inp" type="password" name="pw" minlength="8" autocomplete="new-password" required></label><button class="btn pri" type="submit">Simpan kata sandi</button></form>${msg}</div>${foot()}`;
   if (!A.user) {
     const tabs = { masuk: 'Masuk', daftar: 'Daftar', lupa: 'Lupa kata sandi' };
     const form = authTab === 'lupa' ? `<form id="fReset" class="stackf"><label class="tiny">Email<input class="inp" type="email" name="email" autocomplete="email" required></label><button class="btn pri" type="submit">Kirim tautan atur ulang</button></form>`
-      : `<form id="${authTab === 'daftar' ? 'fSignup' : 'fLogin'}" class="stackf"><label class="tiny">Email<input class="inp" type="email" name="email" autocomplete="email" required></label><label class="tiny">Kata sandi${authTab === 'daftar' ? ' (min. 6 karakter)' : ''}<input class="inp" type="password" name="pw" minlength="6" autocomplete="${authTab === 'daftar' ? 'new-password' : 'current-password'}" required></label><button class="btn pri" type="submit" ${A.busy ? 'disabled' : ''}>${authTab === 'daftar' ? 'Buat akun' : 'Masuk'}</button></form>`;
+      : `<form id="${authTab === 'daftar' ? 'fSignup' : 'fLogin'}" class="stackf"><label class="tiny">Email<input class="inp" type="email" name="email" autocomplete="email" required></label><label class="tiny">Kata sandi${authTab === 'daftar' ? ' (min. 8 karakter, huruf + angka)' : ''}<input class="inp" type="password" name="pw" minlength="${authTab === 'daftar' ? 8 : 6}" autocomplete="${authTab === 'daftar' ? 'new-password' : 'current-password'}" required></label><button class="btn pri" type="submit" ${A.busy ? 'disabled' : ''}>${authTab === 'daftar' ? 'Buat akun' : 'Masuk'}</button></form>`;
     return `${intro}<div class="grid g2 sec" style="align-items:start"><div class="card auth"><div class="tabs">${Object.entries(tabs).map(([k, v]) => `<button type="button" class="${authTab === k ? 'on' : ''}" data-act="authtab" data-v="${k}">${v}</button>`).join('')}</div>${form}${msg}${authTab === 'daftar' ? '<p class="tiny">Daftar dengan <b>email yang sama</b> seperti saat membeli di Lynk.id: Premium aktif otomatis. Punya kode aktivasi? Masuk, lalu masukkan kodenya.</p>' : ''}</div>
-      <div class="card"><h2 class="h20">Cara mendapatkan Premium</h2><ol class="steps"><li>Beli ${esc(Auth.productName())} di Lynk.id. Ingat <b>email</b> yang kamu isi saat membayar.</li><li>Daftar di halaman ini dengan <b>email yang sama</b>. Premium aktif otomatis, tanpa menunggu kode.</li><li>Punya kode aktivasi (NCY-XXXX-XXXX-XXXX)? Masuk, lalu masukkan kodenya di halaman ini.</li></ol>${Auth.buyUrl() ? `<a class="btn" href="${esc(Auth.buyUrl())}" target="_blank" rel="noopener">Beli Premium</a>` : ''}${ADMIN_WA() ? `<a class="btn ghost" href="${esc(waAdmin('Halo admin NICHIYOUBI, saya mau bertanya tentang Premium.'))}" target="_blank" rel="noopener">Tanya Admin (WhatsApp)</a>` : ''}<p class="tiny" style="margin-top:10px">Progres yang sudah ada di perangkat ini akan ditawarkan untuk disimpan ke akunmu.</p></div></div>${foot()}`;
+      <div class="card"><h2 class="h20">Cara mendapatkan Premium</h2><ol class="steps"><li>Beli ${esc(Auth.productName())} di Lynk.id. Ingat <b>email</b> yang kamu isi saat membayar.</li><li>Daftar di halaman ini dengan <b>email yang sama</b>. Premium aktif otomatis, tanpa menunggu kode.</li><li>Punya kode aktivasi (NCY-XXXX-XXXX-XXXX)? Masuk, lalu masukkan kodenya di halaman ini.</li></ol>${Auth.buyUrl() ? `<a class="btn" href="${escUrl(Auth.buyUrl())}" target="_blank" rel="noopener">Beli Premium</a>` : ''}${ADMIN_WA() ? `<a class="btn ghost" href="${escUrl(waAdmin('Halo admin NICHIYOUBI, saya mau bertanya tentang Premium.'))}" target="_blank" rel="noopener">Tanya Admin (WhatsApp)</a>` : ''}<p class="tiny" style="margin-top:10px">Progres yang sudah ada di perangkat ini akan ditawarkan untuk disimpan ke akunmu.</p></div></div>${foot()}`;
   }
   const conflict = A.conflict ? `<div class="card note" style="margin-top:16px"><b>Ada dua versi progres.</b><p class="small">Di akun (cloud): diperbarui ${fmtTime(A.conflict.remoteAt)}. Di perangkat ini: diperbarui ${fmtTime(A.conflict.localAt)}. Pilih yang dipakai — versi lain akan ditimpa.</p><div class="row"><button class="btn pri sm" data-act="resolve" data-v="cloud">Pakai progres di akun</button><button class="btn sm" data-act="resolve" data-v="local">Pakai progres perangkat ini</button></div></div>` : '';
   return `${intro}${conflict}<div class="grid g2 sec" style="align-items:start">
@@ -445,7 +445,7 @@ V.akun = () => {
       <p class="small mute" id="syncStatus">${A.conflict ? 'Sinkron dijeda sampai kamu memilih versi progres.' : A.syncErr ? 'Gagal sinkron: ' + esc(A.syncErr) : 'Progres tersinkron: ' + fmtTime(A.syncAt)}</p>
       <div class="row"><button class="btn sm" data-act="syncnow" ${A.conflict ? 'disabled' : ''}>${ic('cloud', 16)}Sinkron sekarang</button><button class="btn ghost sm" data-act="logout">Keluar</button></div></div>
     ${A.entitled ? `<div class="card"><h2 class="h20">Materi premium terbuka</h2><p class="small mute">${D.catalog.length} modul di Level 3, 4, 6, 7, dan 8 sekarang bisa dipelajari.</p><a class="btn pri" href="${nextAction().href}">Lanjutkan belajar</a></div>`
-      : `<div class="card auth"><h2 class="h20">Aktivasi Premium</h2><form id="fRedeem" class="stackf"><label class="tiny">Kode aktivasi<input class="inp code" name="code" placeholder="NCY-XXXX-XXXX-XXXX" autocapitalize="characters" autocomplete="off" required></label><button class="btn pri" type="submit">Aktifkan</button></form>${msg}${Auth.buyUrl() ? `<p class="tiny">Belum membeli? <a href="${esc(Auth.buyUrl())}" target="_blank" rel="noopener">Beli di sini</a>. Setelah membayar dengan email ini, muat ulang halaman: Premium aktif otomatis.</p>` : ''}${ADMIN_WA() ? `<p class="tiny">Sudah membeli tapi belum aktif (misalnya memakai email lain saat membayar)? <a href="${esc(waAdmin('Halo admin NICHIYOUBI, saya sudah membeli Premium tapi belum aktif. Email akun saya: ' + A.user.email))}" target="_blank" rel="noopener">Hubungi admin lewat WhatsApp</a>.</p>` : ''}</div>`}
+      : `<div class="card auth"><h2 class="h20">Aktivasi Premium</h2><form id="fRedeem" class="stackf"><label class="tiny">Kode aktivasi<input class="inp code" name="code" placeholder="NCY-XXXX-XXXX-XXXX" autocapitalize="characters" autocomplete="off" required></label><button class="btn pri" type="submit">Aktifkan</button></form>${msg}${Auth.buyUrl() ? `<p class="tiny">Belum membeli? <a href="${escUrl(Auth.buyUrl())}" target="_blank" rel="noopener">Beli di sini</a>. Setelah membayar dengan email ini, muat ulang halaman: Premium aktif otomatis.</p>` : ''}${ADMIN_WA() ? `<p class="tiny">Sudah membeli tapi belum aktif (misalnya memakai email lain saat membayar)? <a href="${escUrl(waAdmin('Halo admin NICHIYOUBI, saya sudah membeli Premium tapi belum aktif. Email akun saya: ' + A.user.email))}" target="_blank" rel="noopener">Hubungi admin lewat WhatsApp</a>.</p>` : ''}</div>`}
   </div>${A.entitled ? msg : ''}${foot()}`;
 };
 
@@ -462,7 +462,7 @@ V.donasi = () => {
   if (!donateOn()) return `${intro}<div class="empty sec">Donasi belum dibuka saat ini.</div>${foot()}`;
   return `${intro}<div class="grid g2 sec" style="align-items:start">
     <div class="card doncard"><div class="row" style="gap:10px">${ic('heart', 26)}<h2 class="h20" style="margin:0">Pilih cara mendukung</h2></div>
-      <div class="donbtns">${links.map(l => `<a class="btn pri" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || 'Donasi')} ${ic('arrow', 16)}</a>`).join('')}</div>
+      <div class="donbtns">${links.map(l => `<a class="btn pri" href="${escUrl(l.url)}" target="_blank" rel="noopener">${esc(l.label || 'Donasi')} ${ic('arrow', 16)}</a>`).join('')}</div>
       ${d.qris ? `<figure class="qris"><img src="${esc(d.qris)}" alt="Kode QRIS donasi NICHIYOUBI" loading="lazy"><figcaption class="tiny">Pindai dengan aplikasi bank atau e-wallet. Periksa nama penerima sebelum membayar.</figcaption></figure>` : ''}
     </div>
     <div class="card"><h2 class="h20">Perlu diketahui</h2><ul class="plain">
@@ -519,7 +519,7 @@ V.job = id => {
     <p><b>${esc(ag.name || 'Lembaga belum dicantumkan')}</b>${ag.type ? ` · ${esc(ag.type)}` : ''}${ag.license ? `<br><span class="small">Izin: ${esc(ag.license)}</span>` : ''}</p>
     ${!j.verified ? '<p class="note red small">Izin lembaga untuk lowongan ini belum dicek oleh NICHIYOUBI. Cek sendiri di SISKOP2MI/KP2MI sebelum mendaftar.</p>' : ''}
     ${ap.note ? `<p class="small">${esc(ap.note)}</p>` : ''}
-    <div class="row" style="margin-top:10px">${op && ap.url ? `<a class="btn pri" href="${esc(ap.url)}" target="_blank" rel="noopener">Lamar di situs lembaga ${ic('arrow', 16)}</a>` : ''}${op && ap.wa ? `<a class="btn" href="${esc(ap.wa)}" target="_blank" rel="noopener">Hubungi via WhatsApp</a>` : ''}${ag.verifyUrl ? `<a class="btn ghost" href="${esc(ag.verifyUrl)}" target="_blank" rel="noopener">${ic('shield', 16)}Cek izin lembaga</a>` : ''}${j.source ? `<a class="btn ghost" href="${esc(j.source)}" target="_blank" rel="noopener">Pengumuman asli</a>` : ''}<button class="btn ghost" data-act="copyjob">Salin tautan lowongan</button></div>
+    <div class="row" style="margin-top:10px">${op && ap.url ? `<a class="btn pri" href="${escUrl(ap.url)}" target="_blank" rel="noopener">Lamar di situs lembaga ${ic('arrow', 16)}</a>` : ''}${op && ap.wa ? `<a class="btn" href="${escUrl(ap.wa)}" target="_blank" rel="noopener">Hubungi via WhatsApp</a>` : ''}${ag.verifyUrl ? `<a class="btn ghost" href="${escUrl(ag.verifyUrl)}" target="_blank" rel="noopener">${ic('shield', 16)}Cek izin lembaga</a>` : ''}${j.source ? `<a class="btn ghost" href="${escUrl(j.source)}" target="_blank" rel="noopener">Pengumuman asli</a>` : ''}<button class="btn ghost" data-act="copyjob">Salin tautan lowongan</button></div>
     ${!op ? '<p class="tiny" style="margin-top:8px">Lowongan ini sudah ditutup.</p>' : ''}</section>
   <div class="note" style="margin-top:16px">Jangan membayar apa pun sebelum ada kontrak tertulis dan kuitansi resmi dari lembaga berizin. NICHIYOUBI tidak memungut biaya dan tidak menerima lamaran.</div>${foot()}`;
 };
@@ -544,7 +544,7 @@ function render() {
   else if (h.startsWith('eval-')) html = V.eval(h.slice(5));
   else if (h.startsWith('job-')) html = V.job(decodeURIComponent(h.slice(4)));
   else if (h.startsWith('fc-')) html = V.fc(h.slice(3));
-  else html = (V[h] || V.notfound)();
+  else html = (Object.prototype.hasOwnProperty.call(V, h) ? V[h] : V.notfound)();
   $('#view').innerHTML = html;
   drawNav(h); applySettings(); installUI();
   $('#side').classList.remove('open');
