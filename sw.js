@@ -1,10 +1,10 @@
 /* NICHIYOUBI service worker — cache aplikasi agar bisa dibuka offline.
    Data JSON: network-first (selalu coba versi terbaru), fallback ke cache. */
-const CACHE = 'nichiyoubi-v0.4.1';
+const CACHE = 'nichiyoubi-v0.5.1';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'assets/css/style.css', 'assets/js/config.js', 'assets/vendor/supabase-2.119.2.js', 'assets/js/store.js', 'assets/js/auth.js', 'assets/js/core.js', 'assets/js/engine.js', 'assets/js/app.js',
   'assets/icons/icon-192.png', 'assets/icons/icon-512.png',
   'data/config.json', 'data/levels.json', 'data/curriculum.json', 'data/sources.json', 'data/regulations.json', 'data/fields.json', 'data/news.json', 'data/readiness.json', 'data/catalog.json', 'data/strokes.json', 'data/jobs.json',
-  'data/lessons/level0.json', 'data/modules/lv1.json', 'data/modules/bahasa.json', 'data/modules/karier.json'];
+  'data/lessons/level0.json', 'data/modules/lv1.json', 'data/modules/bahasa.json', 'data/modules/karier.json', 'data/modules/makanan.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
