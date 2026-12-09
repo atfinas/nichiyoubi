@@ -6,8 +6,7 @@
    JANGAN PERNAH menaruh kunci SECRET (sb_secret_...) atau service_role di sini.
    Jika dikosongkan, website tetap jalan: materi gratis terbuka, materi premium terkunci. */
 window.NCY_CONFIG = {
-  supabaseUrl: 'https://aavjhgouxzoggjprwfrl.supabase.co
-',
+  supabaseUrl: 'https://aavjhgouxzoggjprwfrl.supabase.co',
   supabaseAnonKey: 'sb_publishable_nHiFTQlIP75ydc5pp8raSA_QL0i2wMv',
   buyUrl: 'https://lynk.id/atfinasandrian',
   productName: 'NICHIYOUBI Premium',
