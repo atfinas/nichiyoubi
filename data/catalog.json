@@ -353,6 +353,150 @@
         "items": 3,
         "ex": 2
       }
+    },
+    {
+      "id": "pm-bahaya",
+      "title": "Pengolahan Makanan: Bahaya pada Makanan (危害要因)",
+      "jp": "危害要因",
+      "kana": "きがいよういん",
+      "romaji": "kigai yōin",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Membedakan tiga jenis bahaya (fisik, kimia, biologis) dan cara mencegahnya masuk ke produk.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 18,
+        "ex": 9
+      }
+    },
+    {
+      "id": "pm-mikroba",
+      "title": "Pengolahan Makanan: Bakteri, Virus & Keracunan Makanan",
+      "jp": "食中毒",
+      "kana": "しょくちゅうどく",
+      "romaji": "shokuchūdoku",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Memahami bakteri, virus, jamur, dan parasit penyebab keracunan makanan serta angka suhu yang wajib diingat.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 18,
+        "ex": 10
+      }
+    },
+    {
+      "id": "pm-5s",
+      "title": "Pengolahan Makanan: 5S, Zona Kerja & Kebersihan Fasilitas",
+      "jp": "一般衛生管理",
+      "kana": "いっぱんえいせいかんり",
+      "romaji": "ippan eisei kanri",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Memahami 5S di pabrik makanan, pembagian zona kerja, kontaminasi silang, dan pengelolaan bahan kimia.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 18,
+        "ex": 9
+      }
+    },
+    {
+      "id": "pm-pekerja",
+      "title": "Pengolahan Makanan: Kebersihan Pekerja, Pakaian & Cuci Tangan",
+      "jp": "作業者の衛生管理",
+      "kana": "さぎょうしゃの えいせいかんり",
+      "romaji": "sagyōsha no eisei kanri",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Tahu cek kesehatan, cara memakai pakaian kerja, cara cuci tangan, kapan mengganti sarung tangan, dan larangan di area produksi.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 18,
+        "ex": 9
+      }
+    },
+    {
+      "id": "pm-bahan",
+      "title": "Pengolahan Makanan: Penerimaan, Penyimpanan & Masa Berlaku",
+      "jp": "原材料の衛生管理",
+      "kana": "げんざいりょうの えいせいかんり",
+      "romaji": "genzairyō no eisei kanri",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Menerima bahan dengan benar, menyimpan pada suhu yang tepat, membedakan jenis tanggal kedaluwarsa, dan menyiapkan bahan.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 18,
+        "ex": 9
+      }
+    },
+    {
+      "id": "pm-proses",
+      "title": "Pengolahan Makanan: Proses Produksi, Pengemasan & Pemeriksaan",
+      "jp": "製造工程の衛生管理",
+      "kana": "せいぞうこうていの えいせいかんり",
+      "romaji": "seizō kōtei no eisei kanri",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Memahami pemanasan, pendinginan, sterilisasi kimia, pembekuan cepat, pengemasan, detektor logam, dan sinar-X.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 18,
+        "ex": 9
+      }
+    },
+    {
+      "id": "pm-haccp",
+      "title": "Pengolahan Makanan: HACCP — 7 Prinsip & Pencatatan",
+      "jp": "ＨＡＣＣＰ",
+      "kana": "ハサップ",
+      "romaji": "hassappu",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Memahami HACCP, titik kendali kritis (CCP), batas kendali, penyimpangan, tindakan perbaikan, dan aturan mencatat.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 12,
+        "ex": 8
+      }
+    },
+    {
+      "id": "pm-k3",
+      "title": "Pengolahan Makanan: Keselamatan Kerja & Kecelakaan Kerja",
+      "jp": "労働安全",
+      "kana": "ろうどうあんぜん",
+      "romaji": "rōdō anzen",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Mengenal 8 jenis kecelakaan di pabrik makanan, APD, aturan kerja, mesin, bahan kimia, dan tindakan saat darurat.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 20,
+        "ex": 10
+      }
+    },
+    {
+      "id": "pm-simulasi",
+      "title": "Pengolahan Makanan: Rambu Keselamatan & Percakapan di Pabrik",
+      "jp": "安全標識と会話",
+      "kana": "あんぜんひょうしきと かいわ",
+      "romaji": "anzen hyōshiki to kaiwa",
+      "estimate": "1 minggu",
+      "kind": "vocab",
+      "goal": "Membaca rambu keselamatan dan berlatih percakapan nyata di pabrik makanan.",
+      "track": "makanan",
+      "level": "lv6",
+      "counts": {
+        "items": 12,
+        "ex": 7
+      }
     }
   ]
 }
