@@ -6,13 +6,13 @@ const { locked, $, esc, fmtDate, shuffle, furi, ic, D, S, TAG, STATUS, level, tr
 const NAV = [
   { h: 'home', t: 'Beranda', i: 'home' }, { h: 'roadmap', t: 'Roadmap 8 Level', i: 'map' }, { h: 'belajar', t: 'Bahasa Jepang', i: 'book' },
   { g: 'Jalur & bidang' }, { h: 'ikusei', t: 'Ikusei Shuro', i: 'leaf' }, { h: 'ssw', t: 'Tokutei Ginou', i: 'badge' }, { h: 'bidang', t: 'Bidang & Spesialisasi', i: 'helmet' }, { h: 'karier', t: 'Japan Career · Lowongan', i: 'brief' },
-  { g: 'Latihan' }, { h: 'ujian', t: 'Exam Center', i: 'pen' }, { h: 'simulasi', t: 'Simulasi Kerja', i: 'chat' }, { h: 'kesiapan', t: 'Career Readiness', i: 'gauge' },
+  { g: 'Latihan' }, { h: 'flashcard', t: 'Flashcard Kotoba', i: 'cards' }, { h: 'ujian', t: 'Exam Center', i: 'pen' }, { h: 'simulasi', t: 'Simulasi Kerja', i: 'chat' }, { h: 'kesiapan', t: 'Career Readiness', i: 'gauge' },
   { g: 'Milik saya' }, { h: 'akun', t: 'Akun & Premium', i: 'user' }, { h: 'catatan', t: 'Target & Catatan', i: 'note' }, { h: 'progres', t: 'Progres & Data', i: 'chart' },
   { g: 'Info' }, { h: 'sumber', t: 'Sumber Resmi', i: 'link' }, { h: 'donasi', t: 'Donasi Seikhlasnya', i: 'heart' }
 ];
 function drawNav(cur) {
   const top = cur.split('-')[0];
-  const map = { mod: 'belajar', level: 'roadmap', eval: 'roadmap', job: 'karier' };
+  const map = { mod: 'belajar', level: 'roadmap', eval: 'roadmap', job: 'karier', fc: 'flashcard' };
   let active = map[top] || cur;
   if (top === 'mod') { const lv = D.modLevel[cur.slice(4)]; active = ['lv2', 'lv3', 'lv4'].includes(lv) ? 'belajar' : lv === 'lv6' ? 'bidang' : 'roadmap'; }
   $('#nav').innerHTML = NAV.map(n => n.g ? `<div class="navgrp">${n.g}</div>` : `<a href="#${n.h}" class="${n.h === active ? 'on' : ''}">${ic(n.i)}<span>${n.t}</span></a>`).join('');
@@ -77,7 +77,7 @@ function bankPool() {
   const out = [];
   D.levels.levels.forEach(L => {
     const ids = [...L.modules, ...(L.tracks ? Object.values(L.tracks).flatMap(t => t.modules) : [])];
-    ids.forEach(id => { const m = D.mods[id]; if (m && !m.locked) [...(m.quiz || []).map(q => Object.assign({ t: 'mc' }, q)), ...(m.ex || [])].forEach(q => out.push(Object.assign({ lv: L.id, mod: id }, q))); });
+    ids.forEach(id => { const m = D.mods[id]; if (m && !m.locked) [...(m.quiz || []).map(q => Object.assign({ t: 'mc' }, q)), ...(m.ex || [])].forEach(q => out.push(Object.assign({ lv: L.id, mod: id, trk: m.track || '' }, q))); });
   });
   return out;
 }
@@ -149,8 +149,54 @@ function svCanvas() {
   cv.onpointerup = cv.onpointercancel = () => { down = false; };
 }
 
-/* ---------- halaman ---------- */
+
+/* ---------- daftar halaman ---------- */
 const V = {};
+
+/* ---------- flashcard ---------- */
+const FC = { id: '', order: [], i: 0, flip: false, rev: false, only: false };
+const fcKnown = (id, i) => Store.check('fc-' + id, i);
+function fcDecks() {
+  const out = [];
+  D.levels.levels.forEach(L => {
+    const groups = L.tracks ? Object.entries(L.tracks).map(([k, t]) => [`Level ${L.no} · ${t.title}`, t.modules]) : [[`Level ${L.no} · ${L.title}`, L.modules]];
+    groups.forEach(([name, ids]) => { const ms = ids.map(id => D.mods[id]).filter(m => m && (m.locked ? (m.counts && m.counts.items) : (m.items && m.items.length))); if (ms.length) out.push([name, ms]); });
+  });
+  return out;
+}
+V.flashcard = () => `${head({ jp: '単語カード', kana: 'たんごカード', romaji: 'tango kādo', title: 'Flashcard Kotoba', sub: 'Hafalkan kosakata setiap modul. Tandai "Sudah hafal" atau "Belum", lalu ulangi kartu yang belum hafal sampai semuanya hafal. Progres tersimpan di perangkat ini.' })}
+  ${fcDecks().map(([name, ms]) => `<section class="sec"><h2 class="h20">${esc(name)}</h2><div class="fcdecks">${ms.map(m => { const n = m.locked ? m.counts.items : m.items.length, k = m.locked ? 0 : m.items.filter((_, i) => fcKnown(m.id, i)).length;
+    return `<a class="card fcdeck ${m.locked ? 'lockd' : ''}" href="#fc-${m.id}"><b>${esc(m.title.split(': ')[1] || m.title)}</b><span class="jp tiny">${esc(m.jp)}</span><span class="row" style="gap:6px;margin-top:6px">${m.locked ? `<span class="chip prem">${ic('lock', 12)}Premium</span><span class="chip">${n} kartu</span>` : `<span class="chip ${k === n ? 'done' : k ? 'prog' : ''}">${k}/${n} hafal</span>`}</span>${m.locked ? '' : bar(Math.round(k / n * 100))}</a>`; }).join('')}</div></section>`).join('')}${foot()}`;
+function fcStart(id, only) {
+  const m = D.mods[id]; FC.id = id; FC.only = !!only; FC.flip = false; FC.i = 0;
+  const idx = m.items.map((_, i) => i).filter(i => !only || !fcKnown(id, i));
+  FC.order = shuffle(idx.length ? idx : m.items.map((_, i) => i));
+}
+function fcCard() {
+  const m = D.mods[FC.id], n = m.items.length, known = m.items.filter((_, i) => fcKnown(FC.id, i)).length;
+  if (FC.i >= FC.order.length) return `<div class="card fcdone"><div class="score">${known}/${n}</div><p>${known === n ? 'Semua kartu sudah hafal. お疲れ様でした！' : `Putaran selesai. Masih ${n - known} kartu belum hafal.`}</p><div class="row" style="justify-content:center">${known < n ? '<button class="btn pri" data-act="fcagain" data-v="1">Ulangi yang belum hafal</button>' : ''}<button class="btn" data-act="fcagain" data-v="0">Ulangi semua (acak)</button><a class="btn ghost" href="#mod-${FC.id}">Kembali ke modul</a></div></div>`;
+  const it = m.items[FC.order[FC.i]], k = fcKnown(FC.id, FC.order[FC.i]);
+  const jpFace = `<div class="fcjp jp">${esc(it.jp)}</div>`;
+  const idFace = `<div class="fcid">${esc(it.arti)}</div>`;
+  const back = `<div class="fcjp jp sm">${it.furi ? furi(it.furi) : esc(it.jp)}</div>${it.kana !== it.jp ? `<div class="jp mute">${esc(it.kana)}</div>` : ''}<div class="mute rmj">${esc(it.romaji)} · ${esc(it.baca)}</div><div class="fcid" style="margin-top:8px">${esc(it.arti)}</div>`;
+  return `<div class="fcmeta tiny"><span>Kartu ${FC.i + 1} dari ${FC.order.length}${FC.only ? ' (yang belum hafal)' : ''}</span><span>${known}/${n} hafal</span></div>${bar(Math.round(FC.i / FC.order.length * 100))}
+    <button type="button" class="fc ${FC.flip ? 'flipped' : ''}" data-act="fcflip" aria-label="Balik kartu">${FC.flip ? back : (FC.rev ? idFace : jpFace)}<span class="fchint tiny">${FC.flip ? (k ? 'Sudah ditandai hafal' : '') : 'Ketuk untuk melihat jawaban'}</span></button>
+    <div class="row fcbtns"><button class="btn" data-act="fcmark" data-v="0">✗ Belum hafal</button><button class="btn" data-act="say" data-t="${esc(String(it.kana).split(' / ')[0])}" aria-label="Dengarkan">${ic('sound', 16)}</button><button class="btn pri" data-act="fcmark" data-v="1">✓ Sudah hafal</button></div>`;
+}
+V.fc = id => {
+  const m = D.mods[id]; if (!m) return V.notfound();
+  if (m.locked) return paywall(m);
+  if (!m.items || !m.items.length) return V.notfound();
+  if (FC.id !== id) fcStart(id, false);
+  Store.markStudy();
+  return `${head({ crumb: `<a href="#flashcard">Flashcard</a> / <a href="#mod-${id}">${esc(m.title)}</a>`, jp: m.jp, kana: m.kana, romaji: m.romaji, title: 'Flashcard · ' + (m.title.split(': ')[1] || m.title) })}
+  <div class="row" style="margin:12px 0 4px"><button class="btn ghost sm" data-act="fcrev">${FC.rev ? 'Depan: Bahasa Jepang' : 'Depan: Bahasa Indonesia'}</button><button class="btn ghost sm" data-act="fcagain" data-v="0">Acak ulang</button><button class="btn ghost sm" data-act="fcreset">Reset hafalan</button></div>
+  <p class="tiny" style="margin-bottom:10px">Spasi = balik kartu · → sudah hafal · ← belum hafal</p>
+  <div id="fcbox">${fcCard()}</div>${foot()}`;
+};
+function fcRedraw() { const b = $('#fcbox'); if (b) { b.innerHTML = fcCard(); applySettings(); } }
+
+/* ---------- halaman ---------- */
 V.home = () => {
   const pct = overallPct(), nx = nextAction(), st = S();
   const learning = Object.entries(st.lessons).filter(([id, v]) => v.status === 'prog' && D.mods[id]).sort((a, b) => b[1].at - a[1].at).slice(0, 4).map(([id]) => id);
@@ -175,7 +221,7 @@ V.home = () => {
     ${Object.entries(lv5.branches).map(([k, b]) => { const on = S().path === k; const c = b.checklist.filter((_, i) => Store.check('b-' + k, i)).length; return `<a class="card pcard ${on ? 'on' : ''}" href="#${b.page}"><div class="row between"><span class="jp" style="font-size:26px">${esc(b.jp)}</span>${on ? '<span class="chip prog">Jalur pilihanmu</span>' : ''}</div><h3>${esc(b.title)}</h3><p class="small mute">${esc(b.topics.slice(0, 3).join(' · '))}</p>${bar(Math.round(c / b.checklist.length * 100))}<span class="tiny">Checklist jalur ${c}/${b.checklist.length}</span></a>`; }).join('')}
   </section>
   <section class="sec"><div class="row between"><h2>Spesialisasi pekerjaan</h2><a href="#bidang" class="small">Bidang resmi →</a></div><div class="grid g2">
-    ${Object.entries(lv6.tracks).map(([k, t]) => { const d = t.modules.filter(id => modState(id) === 'done').length; return `<a class="card pcard ${trackOf() === k ? 'on' : ''}" href="#level-lv6" data-act="track" data-v="${k}" data-nav="1"><div class="row between"><span class="jp" style="font-size:26px">${esc(t.jp)}</span>${ic(k === 'konstruksi' ? 'helmet' : 'gear', 26)}</div><h3>${esc(t.title)}</h3><p class="small mute">${t.modules.map(id => D.mods[id].title.split(': ')[1]).join(' · ')}</p>${bar(Math.round(d / t.modules.length * 100))}<span class="tiny">${d}/${t.modules.length} modul</span></a>`; }).join('')}
+    ${Object.entries(lv6.tracks).map(([k, t]) => { const d = t.modules.filter(id => modState(id) === 'done').length; return `<a class="card pcard ${trackOf() === k ? 'on' : ''}" href="#level-lv6" data-act="track" data-v="${k}" data-nav="1"><div class="row between"><span class="jp" style="font-size:26px">${esc(t.jp)}</span>${ic(k === 'konstruksi' ? 'helmet' : k === 'makanan' ? 'food' : 'gear', 26)}</div><h3>${esc(t.title)}</h3><p class="small mute">${t.modules.slice(0, 4).map(id => (D.mods[id].title.split(': ')[1] || D.mods[id].title).split(' & ')[0].split(' (')[0]).join(' · ')}${t.modules.length > 4 ? ' …' : ''}</p>${bar(Math.round(d / t.modules.length * 100))}<span class="tiny">${d}/${t.modules.length} modul</span></a>`; }).join('')}
   </div></section>
   <section class="sec grid g2" style="align-items:start">
     <div class="card"><h2 class="h20">Sedang dipelajari</h2>${learning.length ? modList(learning) : '<p class="mute small">Belum ada modul yang sedang dibuka. Mulai dari tombol Lanjutkan di atas.</p>'}</div>
@@ -242,7 +288,7 @@ V.mod = id => {
   ${m.kanaRows ? `<section class="sec"><h2>Tabel ${esc(m.script)}</h2><p class="tiny" style="margin-bottom:10px">Ketuk huruf untuk mendengarkan (suara sintetis perangkat, bukan rekaman resmi).</p>${kgrid(m.kanaRows.flat())}<h3 style="margin:22px 0 10px">Tenten ゛ & maru ゜</h3>${kgrid(m.kanaExtra.flat())}<h3 style="margin:22px 0 10px">Gabungan (yōon)</h3>${kgrid(m.kanaYoon, 'yo')}</section>` : ''}
   ${m.kanaRows && D.strokes ? strokeSection(m, id) : ''}
   ${m.writing ? `<section class="sec"><h2>Latihan menulis</h2><p class="tiny" style="margin-bottom:8px">Tulis setiap huruf di kertas minimal 5 kali sambil mengucapkannya. Centang baris yang sudah dilatih.</p><div class="card"><div class="tiny" id="wcount">${m.writing.filter((_, k) => Store.check('w-' + id, k)).length} dari ${m.writing.length} baris dilatih</div><ul class="check">${m.writing.map((w, k) => `<li><label><input type="checkbox" data-act="wcheck" data-k="w-${id}" data-i="${k}" data-len="${m.writing.length}" ${Store.check('w-' + id, k) ? 'checked' : ''}><span class="jp" style="font-size:20px;letter-spacing:.12em">${esc(w)}</span></label></li>`).join('')}</ul></div></section>` : ''}
-  ${m.items ? `<section class="sec"><div class="row between"><h2>${m.kind === 'kana' ? 'Contoh kata' : 'Kosakata & contoh kalimat'}</h2><span class="row small"><button class="btn ghost sm" data-act="togfuri">${S().settings.furi ? 'Sembunyikan' : 'Tampilkan'} furigana</button><button class="btn ghost sm" data-act="togromaji">${S().settings.romaji ? 'Sembunyikan' : 'Tampilkan'} romaji</button></span></div><div class="vocab">${m.items.map(it => `<div class="vc"><div><div class="w jp">${it.furi ? furi(it.furi) : esc(it.jp)}</div>${!it.furi && it.kana !== it.jp ? `<div class="jp mute small">${esc(it.kana)}</div>` : ''}</div><button type="button" class="say" data-act="say" data-t="${esc(String(it.kana).split(' / ')[0])}" aria-label="Dengarkan">${ic('sound', 18)}</button><div class="meta"><span class="rmj">Romaji: <b>${esc(it.romaji)}</b> · Cara baca: <b>${esc(it.baca)}</b><br></span>Arti: <b>${esc(it.arti)}</b></div></div>`).join('')}</div></section>` : ''}
+  ${m.items ? `<section class="sec"><div class="row between"><h2>${m.kind === 'kana' ? 'Contoh kata' : 'Kosakata & contoh kalimat'}</h2><span class="row small"><a class="btn sm" href="#fc-${id}">${ic('cards', 16)}Flashcard</a><button class="btn ghost sm" data-act="togfuri">${S().settings.furi ? 'Sembunyikan' : 'Tampilkan'} furigana</button><button class="btn ghost sm" data-act="togromaji">${S().settings.romaji ? 'Sembunyikan' : 'Tampilkan'} romaji</button></span></div><div class="vocab">${m.items.map(it => `<div class="vc"><div><div class="w jp">${it.furi ? furi(it.furi) : esc(it.jp)}</div>${!it.furi && it.kana !== it.jp ? `<div class="jp mute small">${esc(it.kana)}</div>` : ''}</div><button type="button" class="say" data-act="say" data-t="${esc(String(it.kana).split(' / ')[0])}" aria-label="Dengarkan">${ic('sound', 18)}</button><div class="meta"><span class="rmj">Romaji: <b>${esc(it.romaji)}</b> · Cara baca: <b>${esc(it.baca)}</b><br></span>Arti: <b>${esc(it.arti)}</b></div></div>`).join('')}</div></section>` : ''}
   <section class="sec"><h2>Latihan</h2><p class="tiny" style="margin-bottom:12px">Skor ≥70% menandai modul selesai. Soal orisinal NICHIYOUBI.</p><div id="quiz"></div></section>
   <section class="sec"><h2 class="h20">Catatan pribadi</h2><textarea class="inp note-in" data-note="${id}" placeholder="Tulis istilah dari tempat kerjamu, hal yang sulit, atau pertanyaan untuk senpai…">${esc(Store.note(id))}</textarea><p class="tiny">Tersimpan otomatis di perangkat ini.</p></section>
   <div class="row" style="margin-top:24px">${prev ? `<a class="btn" href="#mod-${prev}">← ${esc(D.mods[prev].title)}</a>` : ''}${next ? `<a class="btn" href="#mod-${next}">${esc(D.mods[next].title)} →</a>` : ''}
@@ -279,7 +325,7 @@ V.bidang = () => {
   const F = D.fields, cur = S().field, L = level('lv6');
   return `${head({ jp: '分野', kana: 'ぶんや', romaji: "bun'ya", title: 'Bidang & Spesialisasi', sub: esc(F.note) })}
   <section class="sec"><h2>Spesialisasi (Level 6)</h2>${trackPicker()}<div class="grid g2" style="margin-top:14px;align-items:start">${Object.entries(L.tracks).map(([k, t]) => `<div class="card"><h3 class="jp">${esc(t.jp)} · ${esc(t.title)}</h3>${modList(t.modules)}</div>`).join('')}</div></section>
-  <section class="sec grid g2" style="align-items:start">${['konstruksi', 'manufaktur'].map(k => { const x = F.priority[k]; return `<div class="card"><div class="row between"><h3 class="jp">${esc(x.title)}</h3><span class="chip ${x.status}">${D.regs.statusLabels[x.status]}</span></div><p class="small mute" style="margin-top:8px">${esc(x.summary)}</p>${srcLinks(x.sources)}</div>`; }).join('')}</section>
+  <section class="sec grid g2" style="align-items:start">${['konstruksi', 'manufaktur', 'makanan'].filter(k => F.priority[k]).map(k => { const x = F.priority[k]; return `<div class="card"><div class="row between"><h3 class="jp">${esc(x.title)}</h3><span class="chip ${x.status}">${D.regs.statusLabels[x.status]}</span></div><p class="small mute" style="margin-top:8px">${esc(x.summary)}</p>${srcLinks(x.sources)}</div>`; }).join('')}</section>
   <section class="sec"><h2>19 bidang resmi</h2><p class="tiny" style="margin-bottom:12px">Ketuk untuk memilih bidangmu. Diperiksa ${fmtDate(F.checked)}.</p>
   <div class="fields">${F.fields.map(f => `<button type="button" class="fld ${cur === f.id ? 'on' : ''}" data-act="field" data-v="${f.id}"><span class="jp">${esc(f.jp)}</span><span class="tiny rmj">${esc(f.romaji)}</span><b style="font-weight:500">${esc(f.id_name)}</b><span class="row" style="gap:6px;margin-top:6px">${f.ikusei ? '<span class="chip set">Ikusei + SSW</span>' : '<span class="chip pending">Hanya SSW</span>'}${f.isNew ? '<span class="chip impl">Bidang baru</span>' : ''}${f.priority ? '<span class="chip prog">Ada modul</span>' : ''}</span></button>`).join('')}</div>${srcLinks(F.source)}</section>${foot()}`;
 };
@@ -295,13 +341,14 @@ V.simulasi = () => {
   ${D.catalog.some(c => locked(c.id)) ? `<p class="note" style="margin-bottom:12px">Sebagian besar percakapan kerja ada di materi premium. <a href="#akun">Aktivasi</a> untuk membuka semuanya.</p>` : ''}<p class="tiny">Ketuk "Putar percakapan" untuk mendengar (suara sintetis). Coba jawab sebelum membuka teks.</p><div id="simq" class="sec"></div>${foot()}`;
 };
 
-let bankF = { lv: 'all', t: 'all' };
+let bankF = { lv: 'all', t: 'all', trk: 'all' };
 V.ujian = () => {
   const hist = S().exams, pool = bankPool();
-  const cnt = (f) => pool.filter(q => (bankF.lv === 'all' || q.lv === bankF.lv) && (f || bankF.t) && ((f || bankF.t) === 'all' || q.t === (f || bankF.t))).length;
+  const cnt = () => pool.filter(bankMatch).length;
   return `${head({ jp: '試験センター', kana: 'しけん センター', romaji: 'shiken sentā', title: 'Exam Center', sub: `Bank latihan berisi ${pool.length} soal orisinal NICHIYOUBI dalam 5 tipe. Bukan soal resmi JLPT/JFT-Basic/ujian keterampilan.` })}
   <section class="sec card"><h2 class="h20">Bank latihan</h2>
     <div class="grid g2" style="gap:10px"><label class="tiny">Level<select class="inp" data-act="bankf" data-k="lv"><option value="all">Semua level</option>${D.levels.levels.filter(L => !L.branches).map(L => `<option value="${L.id}" ${bankF.lv === L.id ? 'selected' : ''}>Level ${L.no} · ${esc(L.title)}</option>`).join('')}</select></label>
+    <label class="tiny">Bidang (Level 6)<select class="inp" data-act="bankf" data-k="trk"><option value="all">Semua</option>${Object.entries(level('lv6').tracks).map(([k, t]) => `<option value="${k}" ${bankF.trk === k ? 'selected' : ''}>${esc(t.title)}</option>`).join('')}</select></label>
     <label class="tiny">Tipe soal<select class="inp" data-act="bankf" data-k="t"><option value="all">Semua tipe</option>${Object.entries(Engine.TYPE).map(([k, v]) => `<option value="${k}" ${bankF.t === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div>
     ${D.catalog.some(c => locked(c.id)) ? `<p class="tiny" style="margin-top:8px">${ic('lock', 12)} Soal dari modul premium belum termasuk. <a href="#akun">Aktivasi</a> untuk menambah ${D.catalog.reduce((a, c) => a + ((c.counts && c.counts.ex) || 0), 0)} soal.</p>` : ''}
     <p class="small mute" style="margin:10px 0">${cnt()} soal cocok dengan filter. Latihan berisi maksimal 10 soal acak dengan pembahasan langsung.</p>
@@ -309,7 +356,8 @@ V.ujian = () => {
     <div id="timerBox"></div><div id="bankq" style="margin-top:16px"></div></section>
   <section class="sec"><h2 class="h20">Riwayat simulasi</h2>${hist.length ? `<table class="stack"><thead><tr><th>Tanggal</th><th>Tes</th><th>Skor</th><th>Durasi</th></tr></thead><tbody>${hist.map(h => `<tr><td>${fmtDate(h.at)}</td><td>${esc(h.name)}</td><td>${h.score}% (${h.total} soal)</td><td>${Math.floor(h.secs / 60)}m ${h.secs % 60}d</td></tr>`).join('')}</tbody></table>` : '<div class="empty">Belum ada riwayat. Mulai simulasi pertamamu.</div>'}</section>${foot()}`;
 };
-function bankSet(n) { return shuffle(bankPool().filter(q => (bankF.lv === 'all' || q.lv === bankF.lv) && (bankF.t === 'all' || q.t === bankF.t))).slice(0, n); }
+const bankMatch = q => (bankF.lv === 'all' || q.lv === bankF.lv) && (bankF.t === 'all' || q.t === bankF.t) && (bankF.trk === 'all' || q.trk === bankF.trk);
+function bankSet(n) { return shuffle(bankPool().filter(bankMatch)).slice(0, n); }
 
 V.kesiapan = () => {
   const R = D.readiness; let tot = 0, done = 0; const gaps = [];
@@ -342,7 +390,7 @@ V.catatan = () => {
 
 V.sumber = () => `${head({ jp: '公式情報源', kana: 'こうしき じょうほうげん', romaji: 'kōshiki jōhōgen', title: 'Sumber Resmi', sub: esc(D.sources.note) })}
   <div class="note" style="margin:18px 0">Label di NICHIYOUBI: <span class="chip set">Aturan resmi</span> ketentuan hukum/kebijakan · <span class="chip guide">Pedoman resmi</span> pedoman/penjelasan instansi · <span class="chip">Rekomendasi belajar</span> saran NICHIYOUBI · <span class="chip pending">BELUM TERVERIFIKASI</span> belum dikonfirmasi ke sumber resmi.</div>
-  <div class="grid g2">${D.sources.sources.map(s => `<div class="card"><div class="tiny">${esc(s.org)}</div><h3 style="margin:4px 0 6px">${esc(s.title)}</h3><p class="small mute">${esc(s.use)}</p><a href="${esc(s.url)}" target="_blank" rel="noopener" class="url">${esc(s.url)}</a><div class="tiny" style="margin-top:8px">${s.checked ? `Halaman diperiksa ${fmtDate(s.checked)}` : 'Beranda resmi — halaman spesifik belum diperiksa'}</div></div>`).join('')}</div>${foot()}`;
+  <div class="grid g2">${D.sources.sources.map(s => `<div class="card"><div class="tiny">${esc(s.org)}</div><h3 style="margin:4px 0 6px">${esc(s.title)}</h3><p class="small mute">${esc(s.use)}</p>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" class="url">${esc(s.url)}</a>` : '<span class="tiny">Buku resmi — unduh dari situs resmi penerbit.</span>'}<div class="tiny" style="margin-top:8px">${s.checked ? `Halaman diperiksa ${fmtDate(s.checked)}` : 'Beranda resmi — halaman spesifik belum diperiksa'}</div></div>`).join('')}</div>${foot()}`;
 
 V.progres = () => {
   const st = S(), Ld = Object.keys(st.lessons).filter(k => st.lessons[k].status === 'done' && D.mods[k]).length;
@@ -495,6 +543,7 @@ function render() {
   else if (h.startsWith('level-')) html = V.level(h.slice(6));
   else if (h.startsWith('eval-')) html = V.eval(h.slice(5));
   else if (h.startsWith('job-')) html = V.job(decodeURIComponent(h.slice(4)));
+  else if (h.startsWith('fc-')) html = V.fc(h.slice(3));
   else html = (V[h] || V.notfound)();
   $('#view').innerHTML = html;
   drawNav(h); applySettings(); installUI();
@@ -522,7 +571,7 @@ document.addEventListener('click', e => {
   else if (a === 'simf') { simFilter = b.dataset.v; rerender(); }
   else if (a === 'bank') { Engine.start($('#bankq'), bankSet(10), { regen: () => bankSet(10) }); $('#timerBox').innerHTML = ''; }
   else if (a === 'sim') {
-    const name = 'Simulasi ' + (bankF.lv === 'all' ? 'semua level' : 'Level ' + level(bankF.lv).no);
+    const name = 'Simulasi ' + (bankF.trk !== 'all' ? level('lv6').tracks[bankF.trk].title : bankF.lv === 'all' ? 'semua level' : 'Level ' + level(bankF.lv).no);
     $('#timerBox').innerHTML = `<div class="row between" style="margin-top:14px"><b>${esc(name)}</b><span class="timer" id="timer">10:00</span></div>`;
     Engine.start($('#bankq'), bankSet(15), { mode: 'exam', limit: 600, regen: () => bankSet(15), onDone: (sc, pass, secs) => { Store.addExam({ at: new Date().toISOString(), name, score: sc, total: 15, secs }); return 'Tersimpan di riwayat.'; } });
     $('#bankq').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -534,6 +583,11 @@ document.addEventListener('click', e => {
   else if (a === 'svch') { SV.i = (SV.i + +b.dataset.v + SV.list.length) % SV.list.length; svDraw(); svPlay(); }
   else if (a === 'svtrace') { SV.trace = !SV.trace; svDraw(); svShow(SV.trace ? 0 : D.strokes[SV.script][SV.list[SV.i][0]].p.length); }
   else if (a === 'svwipe') { const cv = $('#svcv'); if (cv) cv.getContext('2d').clearRect(0, 0, cv.width, cv.height); }
+  else if (a === 'fcflip') { FC.flip = !FC.flip; fcRedraw(); }
+  else if (a === 'fcmark') { Store.toggleCheck('fc-' + FC.id, FC.order[FC.i], b.dataset.v === '1'); FC.i++; FC.flip = false; fcRedraw(); }
+  else if (a === 'fcagain') { fcStart(FC.id, b.dataset.v === '1'); fcRedraw(); }
+  else if (a === 'fcrev') { FC.rev = !FC.rev; FC.flip = false; rerender(); }
+  else if (a === 'fcreset') { const m = D.mods[FC.id]; m.items.forEach((_, i) => Store.toggleCheck('fc-' + FC.id, i, false)); fcStart(FC.id, false); toast('Hafalan direset'); fcRedraw(); }
   else if (a === 'copyjob') { const u = location.href; try { navigator.clipboard.writeText(u).then(() => toast('Tautan disalin'), () => toast(u)); } catch (_) { toast(u); } }
   else if (a === 'authtab') { authTab = b.dataset.v; rerender(); }
   else if (a === 'logout') authDo(Auth.signOut());
@@ -576,7 +630,7 @@ document.addEventListener('submit', e => {
   if (id !== 'tform') return; e.preventDefault();
   Store.set('target', { label: String(f.get('label')).trim(), date: f.get('date'), minutes: +f.get('minutes') || 30 }); toast('Target disimpan'); rerender();
 });
-addEventListener('keydown', e => { if (e.key === 'Escape') { svClear(); $('#side').classList.remove('open'); document.querySelector('.overlay')?.remove(); } if ($('#sv') && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { const n = document.querySelectorAll('#sv .spaths path').length; svShow(Math.min(n, Math.max(0, SV.k + (e.key === 'ArrowRight' ? 1 : -1)))); } });
+addEventListener('keydown', e => { if ($('#fcbox') && !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) { if (e.key === ' ') { e.preventDefault(); FC.flip = !FC.flip; fcRedraw(); return; } if (FC.i < FC.order.length && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { Store.toggleCheck('fc-' + FC.id, FC.order[FC.i], e.key === 'ArrowRight'); FC.i++; FC.flip = false; fcRedraw(); return; } } if (e.key === 'Escape') { svClear(); $('#side').classList.remove('open'); document.querySelector('.overlay')?.remove(); } if ($('#sv') && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { const n = document.querySelectorAll('#sv .spaths path').length; svShow(Math.min(n, Math.max(0, SV.k + (e.key === 'ArrowRight' ? 1 : -1)))); } });
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; installUI(); });
 
 /* ---------- boot ---------- */
