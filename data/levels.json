@@ -327,12 +327,28 @@
             "m-qc",
             "m-komunikasi"
           ]
+        },
+        "makanan": {
+          "title": "Pengolahan Makanan",
+          "jp": "飲食料品製造業",
+          "modules": [
+            "pm-intro",
+            "pm-bahaya",
+            "pm-mikroba",
+            "pm-5s",
+            "pm-pekerja",
+            "pm-bahan",
+            "pm-proses",
+            "pm-haccp",
+            "pm-k3",
+            "pm-simulasi"
+          ]
         }
       },
       "checklist": [
         "Saya sudah mengecek kategori kerja (業務区分) dan nama ujian keterampilan bidang saya di sumber resmi"
       ],
-      "unlock": "Semua modul bidangmu selesai dan evaluasi ≥70%. Bidang lain di luar konstruksi/manufaktur belum tersedia.",
+      "unlock": "Semua modul bidangmu selesai dan evaluasi ≥70%. Tersedia: konstruksi, manufaktur produk industri, pengolahan makanan.",
       "premium": true
     },
     {
