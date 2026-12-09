@@ -234,6 +234,15 @@
       "use": "Informasi Ginou Jisshu & dukungan penerimaan",
       "checked": null,
       "kind": "home"
+    },
+    {
+      "id": "otaff-text",
+      "org": "OTAFF (外国人食品産業技能評価機構)",
+      "title": "Buku belajar resmi 飲食料品製造業 特定技能１号評価試験, versi 5.1 (April 2026)",
+      "url": "",
+      "use": "Materi inti trek Pengolahan Makanan: kebersihan pangan, HACCP, keselamatan kerja. Unduh dari situs resmi OTAFF.",
+      "checked": "2026-12-07",
+      "kind": "book"
     }
   ]
 }
