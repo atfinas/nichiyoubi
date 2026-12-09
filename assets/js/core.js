@@ -1,6 +1,8 @@
 /* NICHIYOUBI — inti: utilitas, ikon, data, dan perhitungan progres. */
 window.N = (function () {
   const $ = s => document.querySelector(s);
+  /* Keamanan: hanya tautan http(s), mailto, tel yang boleh jadi href (menolak javascript:, data:). */
+  const safeUrl = u => { const s = String(u ?? '').trim(); return /^(https?:\/\/|mailto:|tel:)/i.test(s) ? s : '#'; };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
   const fmtDate = d => { if (!d) return ''; const [y, m, dd] = String(d).slice(0, 10).split('-').map(Number); return `${dd} ${MONTHS[m - 1]} ${y}`; };
@@ -22,7 +24,7 @@ window.N = (function () {
   };
   const ic = (n, s = 20) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
 
-  const D = { mods: {}, modLevel: {} };
+  const D = { mods: Object.create(null), modLevel: Object.create(null) };
   const S = () => Store.get();
   const TAG = { rule: ['Aturan resmi', 'set'], guide: ['Pedoman resmi', 'guide'], tip: ['Rekomendasi belajar', ''], unverified: ['BELUM TERVERIFIKASI', 'pending'] };
   const STATUS = { done: 'Selesai', prog: 'Sedang dipelajari', open: 'Belum dimulai', lock: 'Terkunci' };
@@ -83,12 +85,13 @@ window.N = (function () {
   function srcLinks(ids, label = 'Sumber') {
     const m = srcMap(); const ls = (ids || []).filter(id => m[id]);
     if (!ls.length) return '';
-    return `<div class="src">${label}: ${ls.map(id => { const nm = esc(m[id].title.length > 48 ? m[id].org.split(' (')[0].split(' —')[0] : m[id].title); return m[id].url ? `<a href="${esc(m[id].url)}" target="_blank" rel="noopener">${nm}</a>` : `<span>${nm}${m[id].kind === 'book' ? ' (buku resmi)' : ''}</span>`; }).join(' · ')}${ls.some(id => m[id].checked) ? ` <span class="tiny">· diperiksa ${fmtDate(ls.map(id => m[id].checked).filter(Boolean).sort().pop())}</span>` : ''}</div>`;
+    return `<div class="src">${label}: ${ls.map(id => { const nm = esc(m[id].title.length > 48 ? m[id].org.split(' (')[0].split(' —')[0] : m[id].title); return m[id].url ? `<a href="${escUrl(m[id].url)}" target="_blank" rel="noopener">${nm}</a>` : `<span>${nm}${m[id].kind === 'book' ? ' (buku resmi)' : ''}</span>`; }).join(' · ')}${ls.some(id => m[id].checked) ? ` <span class="tiny">· diperiksa ${fmtDate(ls.map(id => m[id].checked).filter(Boolean).sort().pop())}</span>` : ''}</div>`;
   }
   function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2400); }
   function say(t) {
     if (!('speechSynthesis' in window)) { toast('Perangkat ini tidak mendukung suara'); return; }
     try { const parts = Array.isArray(t) ? t : [t]; speechSynthesis.cancel(); parts.forEach(x => { const u = new SpeechSynthesisUtterance(x); u.lang = 'ja-JP'; u.rate = .85; speechSynthesis.speak(u); }); } catch (e) { toast('Suara tidak tersedia'); }
   }
-  return { locked, $, esc, fmtDate, shuffle, furi, ic, D, S, TAG, STATUS, load, level, trackOf, levelMods, levelChecks, levelParts, levelPct, levelStatus, overallPct, nextAction, modState, srcMap, srcLinks, toast, say };
+  const escUrl = u => esc(safeUrl(u));
+  return { locked, $, esc, escUrl, safeUrl, fmtDate, shuffle, furi, ic, D, S, TAG, STATUS, load, level, trackOf, levelMods, levelChecks, levelParts, levelPct, levelStatus, overallPct, nextAction, modState, srcMap, srcLinks, toast, say };
 })();
