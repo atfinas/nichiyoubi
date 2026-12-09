@@ -317,3 +317,22 @@ ul.plain{margin:6px 0 0;padding-left:18px}ul.plain li{margin-bottom:6px}
 .jobmeta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mute);margin-top:4px}
 .jobmeta span{display:inline-flex;gap:5px;align-items:center}
 .card table.stack th{width:38%;white-space:nowrap}
+
+/* ---- v0.5: flashcard & trek ketiga ---- */
+.pathpick{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.fcdecks{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.fcdeck{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.fcdeck:hover{border-color:var(--blue)}.fcdeck.lockd{opacity:.75}
+.fcdeck .bar{margin-top:8px}
+.fcmeta{display:flex;justify-content:space-between;margin-bottom:6px}
+.fc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;min-height:clamp(240px,48vh,380px);margin:14px 0;padding:24px 18px;border-radius:18px;border:1px solid var(--line);background:radial-gradient(120% 100% at 50% 0%,rgba(61,139,253,.12),transparent 60%),var(--card);cursor:pointer;text-align:center;color:var(--ink);transition:transform .25s}
+.fc.flipped{background:radial-gradient(120% 100% at 50% 0%,rgba(229,57,79,.12),transparent 60%),var(--card)}
+.fc:active{transform:scale(.99)}
+.fcjp{font-size:clamp(34px,9vw,56px);font-weight:500;line-height:1.25}
+.fcjp.sm{font-size:clamp(26px,7vw,40px)}
+.fcjp ruby rt{font-size:.42em}
+.fcid{font-size:clamp(20px,5vw,26px);font-weight:500}
+.fchint{margin-top:10px}
+.fcbtns{justify-content:center}
+.fcbtns .btn{min-width:120px}
+.fcdone{text-align:center;padding:32px 18px}
