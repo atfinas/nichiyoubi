@@ -12,7 +12,8 @@ window.Auth = (function () {
     [/invalid login credentials/i, 'Email atau kata sandi salah.'],
     [/email not confirmed/i, 'Email belum dikonfirmasi. Buka tautan konfirmasi di kotak masuk emailmu.'],
     [/already registered|already been registered/i, 'Email ini sudah terdaftar. Silakan masuk.'],
-    [/password should be at least|at least 6/i, 'Kata sandi minimal 6 karakter.'],
+    [/password should be at least|at least \d+/i, 'Kata sandi terlalu pendek. Gunakan minimal 8 karakter.'],
+    [/weak|pwned|leaked|should contain/i, 'Kata sandi terlalu lemah. Gunakan minimal 8 karakter dengan huruf dan angka.'],
     [/rate limit|too many/i, 'Terlalu banyak percobaan. Tunggu beberapa menit lalu coba lagi.'],
     [/kode tidak ditemukan/i, 'Kode tidak ditemukan. Periksa penulisannya.'],
     [/kode sudah dipakai/i, 'Kode ini sudah dipakai akun lain.'],
@@ -92,7 +93,14 @@ window.Auth = (function () {
     signOut: () => run(async () => { await push(); must(await sb.auth.signOut()); return 'Kamu sudah keluar.'; }),
     resetPassword: email => run(async () => { must(await sb.auth.resetPasswordForEmail(email, { redirectTo: redirect() })); return 'Jika email terdaftar, tautan atur ulang kata sandi sudah dikirim.'; }),
     updatePassword: password => run(async () => { must(await sb.auth.updateUser({ password })); st.recovery = false; return 'Kata sandi baru tersimpan.'; }),
-    redeem: code => run(async () => { const r = must(await sb.rpc('redeem_code', { p_code: code })); const { data } = await sb.auth.getSession(); await refresh(data.session); return r === 'sudah_aktif' ? 'Akunmu sudah aktif sebelumnya.' : 'Aktivasi berhasil. Semua materi premium terbuka.'; }),
+    redeem: code => run(async () => {
+      const r = must(await sb.rpc('redeem_code', { p_code: String(code || '').slice(0, 40) }));
+      const fail = { tidak_ditemukan: 'Kode tidak ditemukan. Periksa penulisannya.', sudah_dipakai: 'Kode ini sudah dipakai akun lain.', terlalu_banyak: 'Terlalu banyak percobaan kode yang salah. Coba lagi dalam 1 jam.' };
+      if (fail[r]) throw new Error(fail[r]);
+      if (r !== 'aktif' && r !== 'sudah_aktif') throw new Error('Aktivasi gagal. Coba lagi.');
+      const { data } = await sb.auth.getSession(); await refresh(data.session);
+      return r === 'sudah_aktif' ? 'Akunmu sudah aktif sebelumnya.' : 'Aktivasi berhasil. Semua materi premium terbuka.';
+    }),
     syncNow: () => run(async () => { paused = false; await push(); return 'Progres tersinkron.'; }),
     resolve: useCloud => { if (!st.conflict) return; paused = true; if (useCloud) Store.replace(st.conflict.remote); st.conflict = null; paused = false; push(); emit(); },
     buyUrl: () => C.buyUrl || '', productName: () => C.productName || 'Premium', freeLevels: () => C.freeLevels || []
