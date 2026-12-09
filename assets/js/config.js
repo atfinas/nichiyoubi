@@ -10,6 +10,8 @@ window.NCY_CONFIG = {
   supabaseAnonKey: 'sb_publishable_nHiFTQlIP75ydc5pp8raSA_QL0i2wMv',
   buyUrl: 'https://lynk.id/atfinasandrian',
   productName: 'NICHIYOUBI Premium',
+  /* Nomor WhatsApp admin untuk pertanyaan/keluhan (format 62..., tanpa + dan spasi). Kosongkan untuk menyembunyikan. */
+  adminWa: '6281237574899',
   freeLevels: ['lv1', 'lv2', 'lv5'],
 
   /* Donasi seikhlasnya. Kosongkan links DAN qris untuk menyembunyikan semua tombol donasi.
