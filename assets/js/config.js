@@ -8,7 +8,7 @@
 window.NCY_CONFIG = {
   supabaseUrl: 'https://aavjhgouxzoggjprwfrl.supabase.co',
   supabaseAnonKey: 'sb_publishable_nHiFTQlIP75ydc5pp8raSA_QL0i2wMv',
-  buyUrl: 'https://lynk.id/atfinasandrian',
+  buyUrl: 'https://lynk.id/atfinasandrian/p9gzryq00p12',
   productName: 'NICHIYOUBI Premium',
   /* Nomor WhatsApp admin untuk pertanyaan/keluhan (format 62..., tanpa + dan spasi). Kosongkan untuk menyembunyikan. */
   adminWa: '6281237574899',
