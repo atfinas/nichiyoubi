@@ -21,7 +21,8 @@ nichiyoubi/
 │       ├── store.js         # progres, checklist, evaluasi, target, catatan (LocalStorage) + ekspor/impor
 │       ├── core.js          # utilitas, pemuatan data, perhitungan progres level
 │       ├── engine.js        # mesin latihan: pilihan ganda, kanji, melengkapi, susun kalimat, percakapan
-│       └── app.js           # halaman, router (#hash), aksi
+│       ├── app.js           # halaman, router (#hash), aksi
+│       └── imjapan.js       # Jalur IM Japan: panduan, roadmap 5 fase, latihan, FREE/PREMIUM, admin
 └── data/                    # SEMUA materi — edit di sini
     ├── levels.json          # 8 level: tujuan, modul, checklist, syarat lanjut, cabang jalur, trek spesialisasi
     ├── lessons/level0.json  # modul huruf & bahasa paling dasar (Level 2)
@@ -33,6 +34,7 @@ nichiyoubi/
     ├── jobs.json            # lowongan Japan Career (kamu isi sendiri)
     ├── jobs.example.json    # contoh format lowongan (TIDAK ditampilkan)
     ├── strokes.json         # urutan goresan 142 kana (KanjiVG, CC BY-SA 3.0)
+    ├── imjapan.json         # konten GRATIS IM Japan + daftar modul FREE/PREMIUM
     ├── fields.json · sources.json · news.json · config.json
 ```
 
@@ -88,7 +90,7 @@ Materi premium (Level 3, 4, 6, 7, 8) TIDAK ada di folder ini — isinya ada di d
 
 Di hosting HTTPS (GitHub/Cloudflare Pages), NICHIYOUBI bisa dipasang ke layar utama dan dibuka offline. Ini web app, bukan aplikasi Play Store/App Store. Saat merilis versi baru, ubah `CACHE` di `sw.js` agar pengguna mendapat file terbaru.
 
-## Status pengembangan (v0.3.0)
+## Status pengembangan (v0.6.0)
 
 - [x] Roadmap 8 level + cabang jalur + trek spesialisasi, progres per level & keseluruhan
 - [x] Target belajar, hari belajar, catatan pribadi, ekspor/impor
@@ -98,7 +100,8 @@ Di hosting HTTPS (GitHub/Cloudflare Pages), NICHIYOUBI bisa dipasang ke layar ut
 - [~] Spesialisasi: konstruksi & manufaktur (4 modul masing-masing); nama ujian keterampilan belum diverifikasi
 - [ ] Audio rekaman asli (sekarang suara sintetis perangkat)
 - [x] Akun Supabase, kode aktivasi, kunci materi premium di database, sinkron progres
-- [ ] Panel admin di website (sekarang lewat SQL Editor Supabase)
+- [~] Panel admin di website: tersedia untuk konten IM Japan (`#im-admin`); materi lain masih lewat SQL Editor
+- [x] Jalur IM Japan: panduan, roadmap, latihan seleksi, FREE/PREMIUM
 
 ## Menambah lowongan (Japan Career)
 
@@ -127,3 +130,15 @@ Atur di `assets/js/config.js` → `donate`: pesan, daftar tautan (`links`), dan 
 
 - `data/strokes.json` — data urutan goresan diadaptasi dari [KanjiVG](https://kanjivg.tagaini.net) © Ulrich Apel, lisensi [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Boleh dipakai komersial dengan mencantumkan sumber; file ini (dan turunannya) harus tetap berlisensi sama. Keterangan sumber sudah tampil di bawah tabel urutan menulis — jangan dihapus.
 - `assets/vendor/supabase-2.119.2.js` — supabase-js, lisensi MIT.
+
+## Jalur IM Japan (v0.6.0)
+
+Halaman `#im` (menu **IM Japan · Panduan**). Isi:
+
+- **Gratis (data/imjapan.json):** info program, syarat, dokumen, alur seleksi, biaya & fasilitas, FAQ, roadmap 5 fase / 34 langkah dengan checklist & status, info seleksi, cerita alumni, perubahan sistem 2027, contoh soal matematika, panduan & catatan latihan fisik, contoh pertanyaan wawancara, pengenalan bahasa Jepang.
+- **Premium (database Supabase, `premium_modules` level `im`):** kurikulum 12 minggu, bank soal + pembahasan, simulasi 50 soal/30 menit, simulasi gabungan, modul bahasa IM, wawancara lengkap, program fisik 8 minggu, evaluasi, materi lanjutan, tracker lanjutan.
+- **Label:** `INFORMASI RESMI` · `PENGALAMAN ALUMNI` · `TIPS NICHIYOUBI` · `BELUM TERKONFIRMASI`. Badge `FREE` (hijau) / `PREMIUM` (emas).
+- **Admin:** `#im-admin` (muncul di menu hanya untuk akun di tabel `site_admins`). Setup SQL & panduan ada di folder rahasia `nichiyoubi-admin/im-japan/`.
+- **Pembelian:** dimatikan (`config.js` → `imPremium.purchaseEnabled: false`), harga belum ditentukan.
+
+Tanpa SQL IM Japan dijalankan, semua halaman gratis tetap berjalan; modul Premium tampil sebagai preview terkunci.
