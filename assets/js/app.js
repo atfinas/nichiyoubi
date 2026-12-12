@@ -5,6 +5,7 @@ const { locked, $, esc, escUrl, fmtDate, shuffle, furi, ic, D, S, TAG, STATUS, l
 /* ---------- navigasi ---------- */
 const NAV = [
   { h: 'home', t: 'Beranda', i: 'home' }, { h: 'roadmap', t: 'Roadmap 8 Level', i: 'map' }, { h: 'belajar', t: 'Bahasa Jepang', i: 'book' },
+  { g: 'Jalur IM Japan' }, { h: 'im', t: 'IM Japan · Panduan', i: 'flag' }, { h: 'im-roadmap', t: 'Roadmap IM Japan', i: 'map' }, { h: 'im-latihan', t: 'Latihan Seleksi IM', i: 'pen' }, { h: 'im-seleksi', t: 'Info Seleksi IM', i: 'pin' },
   { g: 'Jalur & bidang' }, { h: 'ikusei', t: 'Ikusei Shuro', i: 'leaf' }, { h: 'ssw', t: 'Tokutei Ginou', i: 'badge' }, { h: 'bidang', t: 'Bidang & Spesialisasi', i: 'helmet' }, { h: 'karier', t: 'Japan Career · Lowongan', i: 'brief' },
   { g: 'Latihan' }, { h: 'flashcard', t: 'Flashcard Kotoba', i: 'cards' }, { h: 'ujian', t: 'Exam Center', i: 'pen' }, { h: 'simulasi', t: 'Simulasi Kerja', i: 'chat' }, { h: 'kesiapan', t: 'Career Readiness', i: 'gauge' },
   { g: 'Milik saya' }, { h: 'akun', t: 'Akun & Premium', i: 'user' }, { h: 'catatan', t: 'Target & Catatan', i: 'note' }, { h: 'progres', t: 'Progres & Data', i: 'chart' },
@@ -14,8 +15,11 @@ function drawNav(cur) {
   const top = cur.split('-')[0];
   const map = { mod: 'belajar', level: 'roadmap', eval: 'roadmap', job: 'karier', fc: 'flashcard' };
   let active = map[top] || cur;
+  if (top === 'im') { const im = { 'im-step': 'im-roadmap', 'im-tracker': 'im-roadmap', 'im-mod': 'im-latihan' }; const k = Object.keys(im).find(p => cur === p || cur.startsWith(p + '-')); active = k ? im[k] : (NAV.some(n => n.h === cur) ? cur : (/^im-(mtk|bank|sim|gabungan|jepang|fisik|wawancara|kurikulum|evaluasi)/.test(cur) ? 'im-latihan' : 'im')); }
+  if (top === 'mod' && /^mod-im-/.test(cur)) active = 'im-latihan';
   if (top === 'mod') { const lv = D.modLevel[cur.slice(4)]; active = ['lv2', 'lv3', 'lv4'].includes(lv) ? 'belajar' : lv === 'lv6' ? 'bidang' : 'roadmap'; }
-  $('#nav').innerHTML = NAV.map(n => n.g ? `<div class="navgrp">${n.g}</div>` : `<a href="#${n.h}" class="${n.h === active ? 'on' : ''}">${ic(n.i)}<span>${n.t}</span></a>`).join('');
+  const navList = window.IM && IM.isAdmin() ? NAV.concat([{ h: 'im-admin', t: 'Admin IM Japan', i: 'gear' }]) : NAV;
+  $('#nav').innerHTML = navList.map(n => n.g ? `<div class="navgrp">${n.g}</div>` : `<a href="#${n.h}" class="${n.h === active ? 'on' : ''}">${ic(n.i)}<span>${n.t}</span></a>`).join('');
   const tabs = [['home', 'Beranda', 'home'], ['roadmap', 'Roadmap', 'map'], ['belajar', 'Belajar', 'book'], ['kesiapan', 'Kesiapan', 'gauge']];
   $('#tabbar').innerHTML = tabs.map(([h, t, i]) => `<a href="#${h}" class="${h === active ? 'on' : ''}">${ic(i, 22)}${t}</a>`).join('') + `<button type="button" data-act="menu">${ic('menu', 22)}Menu</button>`;
 }
@@ -214,6 +218,7 @@ V.home = () => {
       ${st.target ? (() => { const left = Math.ceil((new Date(st.target.date + 'T00:00') - new Date(Store.today() + 'T00:00')) / 864e5); return `<a class="tcard" href="#catatan">${ic('target', 18)}<span><b>${esc(st.target.label)}</b><br><span class="tiny">${left >= 0 ? left + ' hari lagi' : 'Tanggal target lewat'} · ${fmtDate(st.target.date)}</span></span></a>`; })() : `<a class="tcard" href="#catatan">${ic('target', 18)}<span>Pasang target belajar<br><span class="tiny">mis. JLPT N4 Juli 2027</span></span></a>`}
     </div></div>
   </section>
+  <a class="card imbanner sec" href="#im"><span class="imbadge">${ic('flag', 22)}</span><span><b>Jalur IM Japan — Panduan dari Nol Sampai ke Jepang</b><br><span class="small mute">Info resmi program Kemnaker–IM Japan, roadmap seleksi interaktif, latihan matematika, fisik, bahasa, wawancara, dan cerita alumni.</span></span>${ic('arrow', 20)}</a>
   <section class="sec"><div class="row between"><h2>Roadmap utama</h2><a href="#roadmap" class="small">Lihat semua level →</a></div>
     <div class="strip">${D.levels.levels.map(L => { const s = levelStatus(L), p = levelPct(L); return `<a href="#level-${L.id}" class="${s}"><span class="st ${s} ${nx.level && nx.level.id === L.id ? 'next' : ''}" style="--p:${p}%">${s === 'done' ? ic('check', 18) : L.no}</span><span>${esc(L.title)}</span><span class="tiny">${p}%</span></a>`; }).join('')}</div>
   </section>
@@ -539,7 +544,8 @@ function render() {
   if (h === 'persiapan') { location.replace('#level-lv7'); return; }
   Engine.stop(); svClear(); $('#sv')?.remove();
   let html;
-  if (h.startsWith('mod-')) html = V.mod(h.slice(4));
+  if ((h === 'im' || h.startsWith('im-')) && window.IM) html = IM.route(h) || V.notfound();
+  else if (h.startsWith('mod-')) html = V.mod(h.slice(4));
   else if (h.startsWith('level-')) html = V.level(h.slice(6));
   else if (h.startsWith('eval-')) html = V.eval(h.slice(5));
   else if (h.startsWith('job-')) html = V.job(decodeURIComponent(h.slice(4)));
@@ -550,13 +556,16 @@ function render() {
   $('#side').classList.remove('open');
 }
 function rerender() { const y = scrollY; render(); scrollTo(0, y); }
+/* dipakai imjapan.js */
+window.UI = { head, foot, bar, chipSt, ring, rerender };
 addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
 
 /* ---------- aksi ---------- */
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-act]');
+  const b = e.target.closest('[data-act],[data-imact]');
   if (!b) { if ($('#side').classList.contains('open') && !e.target.closest('#side')) $('#side').classList.remove('open'); return; }
   if (Engine.handle(b)) return;
+  if (window.IM && b.dataset.imact) { IM.click(b); return; }
   const a = b.dataset.act;
   if (a === 'menu') { $('#side').classList.toggle('open'); }
   else if (a === 'path') { Store.set('path', b.dataset.v); toast(b.dataset.v === 'ssw' ? 'Jalur Tokutei Ginou dipilih' : 'Jalur Ikusei Shuro dipilih'); rerender(); }
@@ -604,6 +613,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => {
   const t = e.target, a = t.dataset.act;
+  if (window.IM && t.dataset.imact && IM.change(t)) return;
   if (a === 'check') { Store.toggleCheck(t.dataset.k, +t.dataset.i, t.checked); rerender(); }
   else if (a === 'wcheck') { Store.toggleCheck(t.dataset.k, +t.dataset.i, t.checked); const c = $('#wcount'), n = +t.dataset.len; if (c) { let k = 0; for (let i = 0; i < n; i++) if (Store.check(t.dataset.k, i)) k++; c.textContent = `${k} dari ${n} baris dilatih`; } }
   else if (a === 'fieldsel') { Store.set('field', t.value || null); toast(t.value ? 'Bidang disimpan' : 'Bidang dikosongkan'); }
@@ -613,9 +623,10 @@ document.addEventListener('change', e => {
   else if (t.id === 'impFile' && t.files[0]) { t.files[0].text().then(txt => { try { Store.importText(txt); toast('Progres berhasil diimpor'); rerender(); } catch (err) { toast('File tidak valid'); } }); }
 });
 let noteT;
-document.addEventListener('input', e => { const t = e.target; if (t.dataset.act === 'jobq') { jobF.q = t.value; clearTimeout(noteT); noteT = setTimeout(() => { rerender(); const i = document.querySelector('[data-act=jobq]'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 350); return; } if (t.dataset.note != null) { clearTimeout(noteT); noteT = setTimeout(() => { Store.setNote(t.dataset.note, t.value); toast('Catatan tersimpan'); }, 700); } });
+document.addEventListener('input', e => { const t = e.target; if (window.IM && IM.input(t)) return; if (t.dataset.act === 'jobq') { jobF.q = t.value; clearTimeout(noteT); noteT = setTimeout(() => { rerender(); const i = document.querySelector('[data-act=jobq]'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 350); return; } if (t.dataset.note != null) { clearTimeout(noteT); noteT = setTimeout(() => { Store.setNote(t.dataset.note, t.value); toast('Catatan tersimpan'); }, 700); } });
 async function authDo(p) { const r = await p; const el = $('#authMsg'); const t = r.error || r.data || ''; if (el) { el.textContent = t; el.className = 'authmsg ' + (r.error ? 'err' : 'ok'); } toast(t); return r; }
 document.addEventListener('submit', e => {
+  if (window.IM && IM.submit(e)) return;
   const id = e.target.id; const f = new FormData(e.target);
   if (['fLogin', 'fSignup', 'fReset', 'fNewpw', 'fRedeem'].includes(id)) {
     e.preventDefault();
@@ -644,6 +655,7 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPromp
       if (k !== sig) { sig = k; const typing = document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName) && !document.activeElement.closest('.auth'); if (!typing) rerender(); }
       else { const el = $('#syncStatus'); if (el && !A.conflict) el.textContent = A.syncErr ? 'Gagal sinkron: ' + A.syncErr : 'Progres tersinkron: ' + fmtTime(A.syncAt); }
     });
+    if (window.IM) IM.init();
     Auth.init();
     render();
   } catch (err) {

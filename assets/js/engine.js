@@ -41,8 +41,9 @@ window.Engine = (function () {
     if (Q.mode === 'exam') Q.qs.forEach((_, i) => { if (!Q.done[i]) showWhy(i); });
     const score = Math.round(Q.qs.filter((q, i) => ok(q, Q.ans[i])).length / Q.qs.length * 100);
     const pass = score >= (Q.pass ?? 70);
-    const msg = Q.onDone ? Q.onDone(score, pass, Math.round((Date.now() - Q.t0) / 1000)) : '';
-    Q.box.querySelector('.qzend').innerHTML = `<div class="card result"><div class="score">${score}%</div><p>${pass ? 'Lulus ambang 70%.' : 'Belum mencapai 70%. Ulangi materi lalu coba lagi.'} ${msg || ''}</p><div class="row"><button class="btn" data-act="retry">${ic('play', 16)}Ulangi dengan soal diacak</button>${Q.next ? `<a class="btn pri" href="${Q.next}">Lanjut ${ic('arrow', 16)}</a>` : ''}</div></div>`;
+    const passTxt = Q.pass != null && Q.pass !== 70 ? Q.pass : 70;
+    const msg = Q.onDone ? Q.onDone(score, pass, Math.round((Date.now() - Q.t0) / 1000), Q.qs.map((q, i) => ({ topic: q.topic, ok: ok(q, Q.ans[i]) }))) : '';
+    Q.box.querySelector('.qzend').innerHTML = `<div class="card result"><div class="score">${score}%</div><p>${pass ? `Lulus ambang ${passTxt}%.` : `Belum mencapai ${passTxt}%. Ulangi materi lalu coba lagi.`} ${msg || ''}</p><div class="row"><button class="btn" data-act="retry">${ic('play', 16)}Ulangi dengan soal diacak</button>${Q.next ? `<a class="btn pri" href="${Q.next}">Lanjut ${ic('arrow', 16)}</a>` : ''}</div></div>`;
   }
   function start(box, raw, opts = {}) {
     stop();

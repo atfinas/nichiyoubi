@@ -31,7 +31,7 @@ window.N = (function () {
 
   async function load() {
     const get = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!r.ok) throw new Error(f + ' (' + r.status + ')'); return r.json(); };
-    const names = ['config', 'levels', 'sources', 'regulations', 'fields', 'news', 'readiness', 'catalog', 'strokes', 'jobs'];
+    const names = ['config', 'levels', 'sources', 'regulations', 'fields', 'news', 'readiness', 'catalog', 'strokes', 'jobs', 'imjapan'];
     const res = await Promise.all(names.map(n => get(`data/${n}.json`)));
     names.forEach((n, i) => D[n === 'regulations' ? 'regs' : n] = res[i]);
     D.catalog = D.catalog.modules;

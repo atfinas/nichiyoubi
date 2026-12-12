@@ -14,6 +14,12 @@ window.NCY_CONFIG = {
   adminWa: '6281237574899',
   freeLevels: ['lv1', 'lv2', 'lv5'],
 
+  /* Premium IM Japan. Harga BELUM ditentukan dan pembelian BELUM dibuka.
+     purchaseEnabled: ubah ke true HANYA setelah alur pembayaran + aktivasi diuji end-to-end.
+     buyUrl         : tautan produk (mis. Lynk.id). priceLabel: teks harga, mis. 'Rp49.000 sekali bayar'.
+     Akses tetap diverifikasi di database (entitlements + RLS), bukan oleh tombol ini. */
+  imPremium: { purchaseEnabled: false, buyUrl: '', priceLabel: '' },
+
   /* Donasi seikhlasnya. Kosongkan links DAN qris untuk menyembunyikan semua tombol donasi.
      links: tombol ke halaman donasi (mis. Saweria, Trakteer, produk "donasi" di Lynk.id).
      qris : path gambar QRIS milikmu, mis. 'assets/img/qris.png' (unggah gambarnya ke folder itu). */

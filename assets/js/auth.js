@@ -103,6 +103,7 @@ window.Auth = (function () {
     }),
     syncNow: () => run(async () => { paused = false; await push(); return 'Progres tersinkron.'; }),
     resolve: useCloud => { if (!st.conflict) return; paused = true; if (useCloud) Store.replace(st.conflict.remote); st.conflict = null; paused = false; push(); emit(); },
+    client: () => sb,
     buyUrl: () => C.buyUrl || '', productName: () => C.productName || 'Premium', freeLevels: () => C.freeLevels || []
   };
 })();
