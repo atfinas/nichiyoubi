@@ -336,3 +336,40 @@ ul.plain{margin:6px 0 0;padding-left:18px}ul.plain li{margin-bottom:6px}
 .fcbtns{justify-content:center}
 .fcbtns .btn{min-width:120px}
 .fcdone{text-align:center;padding:32px 18px}
+
+/* ---------- Jalur IM Japan (v0.6.0) ---------- */
+.badge{display:inline-flex;align-items:center;font-size:11.5px;font-weight:600;letter-spacing:.06em;padding:3px 9px;border-radius:6px;white-space:nowrap}
+.badge.free{color:#0b2a1c;background:var(--green)}
+.badge.prem{color:#2a1d02;background:linear-gradient(135deg,#f6cf6a,#e2a93b)}
+.imbanner{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);border-color:rgba(229,57,79,.45);background:linear-gradient(90deg,rgba(229,57,79,.10),transparent 70%),var(--card)}
+.imbanner:hover{border-color:var(--red)}.imbanner>span:nth-child(2){flex:1}
+.imbadge{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--red);color:#fff;flex:none}
+.imhero .score{font-size:40px}
+.imtile{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px}.imtile:hover{border-color:var(--blue)}.imtile svg{color:var(--blue2)}.imtile h3{margin:4px 0 0}
+.imtbl{width:100%;border-collapse:collapse;margin-top:8px;font-size:14.5px}
+.imtbl th,.imtbl td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+.imtbl th{color:var(--mute);font-weight:500;width:42%}
+.imroad{display:grid;gap:16px}
+.imphase{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 6px;position:relative}
+.imphase.done{border-color:rgba(60,207,142,.45)}.imphase.prog{border-color:rgba(61,139,253,.45)}
+.imph{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.imno{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--card2);border:2px solid var(--blue);font-family:Lexend,system-ui,sans-serif;flex:none}
+.imphase.done .imno{border-color:var(--green);background:rgba(60,207,142,.15)}
+.imsteps{list-style:none;margin:10px 0 0;padding:0}
+.imsteps li{position:relative;padding-left:22px}
+.imsteps li::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--line)}
+.imsteps li:first-child::before{top:22px}.imsteps li:last-child::before{bottom:calc(100% - 22px)}
+.imsteps a{display:flex;align-items:center;gap:10px;padding:10px 8px;margin-left:-22px;border-radius:10px;color:var(--ink);text-decoration:none;min-height:44px}
+.imsteps a:hover{background:var(--card2)}
+.imdot{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--dim);color:var(--dim);flex:none;position:relative;z-index:1}
+.imsteps li.prog .imdot{border-color:var(--blue);color:var(--blue2)}
+.imsteps li.done .imdot{border-color:var(--green);background:var(--green);color:#0b2a1c}
+.imst{flex:1;min-width:0}.imst small{display:block;color:var(--dim);font-size:12px}
+.imfilter{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0}
+.immod h3{font-size:17px}
+.imphotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.imphotos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
+.imspark{width:100%;height:60px;color:var(--blue2)}
+.jsonarea{font-family:ui-monospace,Consolas,monospace;font-size:13px;min-height:320px}
+details.card>summary{cursor:pointer;list-style:none}details.card>summary::-webkit-details-marker{display:none}
+@media (max-width:640px){.imhero .row.between{flex-direction:column;align-items:stretch}.imhero .btn.big{align-self:stretch}.imtbl th{width:48%}.imbanner{align-items:flex-start}}
