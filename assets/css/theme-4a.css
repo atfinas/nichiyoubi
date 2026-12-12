@@ -1,0 +1,448 @@
+/* NICHIYOUBI — TEMA 4A "Hybrid Dark Navy × Japan Digital Map"
+   Lapisan visual saja: dimuat SETELAH style.css dan hanya mengganti token warna + tampilan.
+   Tidak ada logika, data, login, atau navigasi yang diubah.
+
+   DESIGN TOKENS
+   Dark Navy #101E32 · Navy #14263F · Secondary Navy #203B5B · Cyan #19A9D6 · Bright Cyan #55D5F4
+   Ivory #F5EFE3 · Soft Cream #EAE1D2 · White #FFFFFF · Sakura #E9B9B4
+   Turunan untuk aksesibilitas (teks di atas latar terang): cyan-teks #0B6F90, abu-teks #55657A.
+
+   PEMBAGIAN ZONA
+   - Identitas (sidebar, top bar, tab bar, header halaman): Dark Navy.
+   - Beranda: Dark Navy + peta digital; kartu belajar tetap terang.
+   - Area membaca & kartu materi: Ivory / putih.
+   - Cyan: aksen teknologi (progres, fokus, ikon). Sakura: ornamen kecil saja. */
+
+:root{
+  --nv0:#101E32;--nv1:#14263F;--nv2:#203B5B;--cy:#19A9D6;--cy2:#55D5F4;--iv:#F5EFE3;--cr:#EAE1D2;--wh:#FFFFFF;--sk:#E9B9B4;
+  --cyt:#0B6F90;--tx:#17283E;--tx2:#55657A;
+  /* token lama → zona gelap (sidebar, top bar, overlay) */
+  --bg:var(--nv0);--bg2:var(--nv0);--card:var(--nv1);--card2:var(--nv2);--line:#26405F;--ink:#F3F6FA;--mute:#A9B8CB;--dim:#7F90A6;
+  --blue:var(--cy);--blue2:var(--cy2);--red:var(--cy2);--green:#3CCF8E;--amber:#F2B54A;--r:16px
+}
+/* teks dasar body = terang, karena semua elemen di luar .main (sidebar, tab bar, notifikasi, pop-up) berlatar gelap; .main mengatur warnanya sendiri */
+body{background:var(--iv);color:var(--ink)}
+
+/* ---------- zona terang: area membaca ---------- */
+.main{color-scheme:light;accent-color:#14263F;
+  --bg:var(--iv);--bg2:var(--cr);--card:var(--wh);--card2:#FBF8F2;--line:#E2D7C5;--ink:var(--tx);--mute:var(--tx2);--dim:#6E7B8C;
+  --blue:var(--nv1);--blue2:var(--cyt);--red:var(--cy);--green:#1E8456;--amber:#9A6412;
+  color:var(--ink)
+}
+.main .card,.main .ringbox{box-shadow:0 1px 0 rgba(20,38,63,.04),0 10px 24px -20px rgba(20,38,63,.35)}
+.main .card:is(a):hover{border-color:rgba(25,169,214,.6);transform:translateY(-2px);box-shadow:0 16px 28px -20px rgba(20,38,63,.45)}
+.main a.card{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.main .bar{background:var(--cr)}
+.main .bar i{background:linear-gradient(90deg,var(--cy),var(--cy2))}
+.main .btn.pri{background:var(--nv1);border-color:var(--nv1);color:#fff}
+.main .btn.pri:hover{background:var(--nv2);border-color:var(--nv2)}
+.main .btn.pri:active{transform:scale(.985)}
+.main .btn.pri svg{color:var(--cy2)}
+.main .btn:not(.pri):hover{border-color:var(--cy)}
+.main :focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.main .chip{background:var(--wh)}
+.main .chip.done,.main .chip.set{color:#1E8456;border-color:rgba(30,132,86,.35);background:#EEF8F2}
+.main .chip.prog,.main .chip.guide{color:var(--cyt);border-color:rgba(25,169,214,.45);background:#EAF6FB}
+.main .chip.impl{color:#8A5A10;border-color:rgba(154,100,18,.35);background:#FBF3E4}
+.main .chip.pending{color:#A33A4A;border-color:rgba(163,58,74,.35);background:#FBEEEE}
+.main .chip.prem{color:#7A3E48;border-color:var(--sk);background:#FBF0EE}
+.main .note{background:#FBF3E4;border-left-color:#C98A22}
+.main .note.red{background:#FBEEEE;border-left-color:#C9566B}
+.main .st.done{background:var(--nv1);border-color:var(--nv1);color:var(--cy2)}
+.main .st.prog{border-color:var(--cy)}
+.main .st.next{box-shadow:0 0 0 5px rgba(25,169,214,.22);border-color:var(--cy)}
+.main .strip a.done::before,.main .strip a.prog::before{background:var(--cy)}
+.main .days span.on{background:var(--nv1);border-color:var(--nv1);color:var(--cy2)}
+.main .ring circle:first-child{stroke:var(--cr)}
+.main .ring circle:last-child{stroke:var(--cy)}
+.main .pathpick button.on{border-color:var(--cy);background:linear-gradient(180deg,rgba(25,169,214,.08),transparent),var(--wh)}
+.main .tile.on,.main .opts button.sel{background:#EAF6FB;border-color:var(--cy)}
+.main .opts button.ok{background:#EEF8F2}.main .opts button.no{background:#FBEEEE}
+.main input[type=date].inp{color-scheme:light}
+.main .premcard{border-color:var(--sk);background:linear-gradient(180deg,rgba(233,185,180,.18),transparent 60%),var(--wh)}
+.main .donstrip{border-color:var(--sk);background:linear-gradient(90deg,rgba(233,185,180,.25),transparent 70%),var(--wh)}
+.main .doncard{border-color:var(--sk)}
+.main .imbanner{border-color:rgba(25,169,214,.4);background:linear-gradient(90deg,rgba(25,169,214,.10),transparent 70%),var(--wh)}
+.main .imbadge{background:var(--nv1);color:var(--cy2)}
+.main .fc{background:var(--wh)}
+.main .fc.flipped{background:radial-gradient(120% 100% at 50% 0%,rgba(25,169,214,.10),transparent 60%),var(--wh)}
+.main .ssvg .spaths path{stroke:var(--nv2)}
+.main .svstage .spaths path{stroke:var(--nv1)}.main .svstage .spaths path.todo{stroke:var(--cr)}
+.main .ssvg .snum{fill:#C9566B}
+.main .authmsg.err{color:#A33A4A}
+.main .badge.free{color:#fff;background:#1E8456}
+.main .imphase.done .imno{background:#EEF8F2}
+.main .foot{color:var(--tx2)}
+.main .foot a{color:var(--cyt)}
+.main a{color:var(--cyt)}
+.main .crumb a{color:inherit}
+.main th{color:var(--tx2)}
+
+/* ---------- header halaman: banner identitas navy ---------- */
+.phead{
+  --ink:#F3F6FA;--mute:#B6C3D4;--dim:#93A3B8;
+  position:relative;overflow:hidden;color:var(--ink);margin:0 0 18px;padding:clamp(18px,3vw,28px) clamp(18px,3vw,30px);border-radius:18px;
+  background:radial-gradient(60% 120% at 100% 0%,rgba(85,213,244,.18),transparent 60%),radial-gradient(circle,rgba(85,213,244,.08) 1px,transparent 1.2px) 0 0/14px 14px,linear-gradient(160deg,var(--nv1),var(--nv0));
+  border:1px solid rgba(85,213,244,.18)
+}
+.phead::after{content:"";position:absolute;right:-10px;bottom:-14px;width:150px;height:84px;opacity:.22;pointer-events:none;
+  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 84'%3E%3Cpath d='M0 84 58 26c7-7 12-10 17-10s10 3 17 10l58 58Z' fill='%2355D5F4'/%3E%3Cpath d='M62 22c4-4 8-6 13-6s9 2 13 6l-6 5-4-3-3 4-3-4-4 3Z' fill='%23F5EFE3'/%3E%3C/svg%3E")}
+.phead .crumb,.phead .crumb a{color:var(--mute)}
+.phead .crumb a:hover{color:var(--cy2)}
+.phead .term .k{color:var(--cy2)}
+.phead h1{color:#fff}
+.phead .lead2{color:var(--mute);margin-bottom:0}
+.phead > *{position:relative;z-index:1}
+
+/* ---------- identitas: sidebar, top bar, tab bar ---------- */
+.side{background:var(--nv0);border-right-color:#1d3250}
+.nav a{color:#A9B8CB}
+.nav a:hover{background:rgba(85,213,244,.07);color:#fff}
+.nav a.on{background:rgba(85,213,244,.10);color:#fff;box-shadow:inset 3px 0 0 var(--cy2)}
+.nav a.on svg{color:var(--cy2)}
+.navgrp{color:#6F83A0;letter-spacing:.04em}
+.nlogo{display:grid;place-items:center;width:36px;height:36px;flex:none;border:2px solid var(--cy2);border-radius:10px;color:var(--cy2);font-size:19px;font-weight:500;line-height:1;box-shadow:0 0 12px rgba(85,213,244,.35),inset 0 0 8px rgba(85,213,244,.2)}
+.nlogo.sm{width:30px;height:30px;font-size:16px;border-radius:8px}
+.logo b{letter-spacing:.1em}
+@media(max-width:860px){
+  .top{background:rgba(16,30,50,.96);border-bottom-color:#1d3250}
+  .top .btn.ghost{color:#fff;border-color:#26405F}
+  .tabbar{background:var(--nv0);border-top-color:#1d3250}
+  .tabbar .on{color:#fff}.tabbar .on svg{color:var(--cy2)}
+}
+
+/* ---------- beranda: Dark Navy + Japan Digital Map ---------- */
+body[data-page=home]{background:var(--nv0)}
+body[data-page=home] .main{color-scheme:dark;
+  --bg:var(--nv0);--ink:#F3F6FA;--mute:#A9B8CB;--dim:#7F90A6;--line:#26405F;--blue2:var(--cy2);--card2:#1A3150;
+  background:radial-gradient(80% 40% at 80% 0%,rgba(25,169,214,.10),transparent 60%)
+}
+body[data-page=home] .main a{color:var(--cy2)}
+/* kartu pembelajaran di beranda tetap terang */
+body[data-page=home] .main :is(.card,.ringbox){
+  --bg:var(--iv);--card:var(--wh);--card2:#FBF8F2;--line:#E2D7C5;--ink:var(--tx);--mute:var(--tx2);--dim:#6E7B8C;--blue:var(--nv1);--blue2:var(--cyt);
+  color:var(--ink);border-color:var(--line)
+}
+body[data-page=home] .main :is(.card,.ringbox) a{color:var(--cyt)}
+body[data-page=home] .main .card.imbanner{color:var(--ink)}
+body[data-page=home] .main .strip .st{background:var(--nv1)}
+body[data-page=home] .main .strip a{color:#E4EBF3}
+body[data-page=home] .main .st.done{background:var(--cy);border-color:var(--cy);color:var(--nv0)}
+body[data-page=home] .main .foot{color:#93A3B8;border-top-color:#26405F}
+body[data-page=home] .main .foot a{color:var(--cy2)}
+body[data-page=home] .main .donstrip{--ink:var(--tx);--mute:var(--tx2);color:var(--tx)}
+
+/* hero 4A */
+.h4{position:relative;overflow:hidden;color:#F3F6FA;border-radius:22px;padding:clamp(22px,4vw,44px);
+  border:1px solid rgba(85,213,244,.22);
+  background:radial-gradient(60% 70% at 85% 15%,rgba(25,169,214,.20),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(32,59,91,.7),transparent 60%),
+    radial-gradient(circle,rgba(85,213,244,.06) 1px,transparent 1.3px) 0 0/16px 16px,linear-gradient(180deg,var(--nv1),var(--nv0));
+  box-shadow:0 30px 70px -40px rgba(25,169,214,.45);animation:h4In .5s ease both}
+.h4-grid{position:relative}
+.h4-copy{display:flex;flex-direction:column;gap:18px;align-items:flex-start;position:relative;z-index:1;max-width:640px}
+.h4-brand{display:flex;align-items:center;gap:16px}
+.h4-logo{display:grid;place-items:center;width:62px;height:62px;flex:none;border:2px solid var(--cy2);border-radius:14px;color:var(--cy2);font-size:32px;font-weight:500;line-height:1;
+  box-shadow:0 0 22px rgba(85,213,244,.45),inset 0 0 14px rgba(85,213,244,.22);text-shadow:0 0 12px rgba(85,213,244,.7)}
+.h4-brand b{display:block;font-family:Lexend,sans-serif;font-weight:500;font-size:clamp(22px,3vw,32px);letter-spacing:.14em;line-height:1.05;color:#fff}
+.h4-brand small{display:block;margin-top:6px;font-size:12.5px;font-weight:500;letter-spacing:.14em;color:var(--cy2)}
+.h4-h{font-size:clamp(34px,5.4vw,58px);font-weight:600;letter-spacing:-.015em;line-height:1.06;color:#fff;margin-top:4px}
+.h4-h span{color:var(--cy2);text-shadow:0 0 24px rgba(85,213,244,.35)}
+.h4-p{margin:0;max-width:56ch;font-size:clamp(15.5px,1.55vw,17px);line-height:1.65;color:#D3DCE8}
+.h4-cta{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;max-width:520px;padding:15px 22px;border-radius:14px;text-decoration:none;text-align:center;
+  background:linear-gradient(180deg,#8FE3F8,var(--cy2) 45%,#3EC3E8);color:var(--nv0)!important;
+  box-shadow:0 0 28px rgba(85,213,244,.42),inset 0 1px 0 rgba(255,255,255,.6);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.h4-cta b{display:flex;align-items:center;gap:10px;font-family:Lexend,sans-serif;font-size:20px;font-weight:600;color:var(--nv0)}
+.h4-cta b svg{fill:currentColor}
+.h4-cta small{font-size:13.5px;color:#123552}
+.h4-cta:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(85,213,244,.6),inset 0 1px 0 rgba(255,255,255,.6)}
+.h4-cta:active{transform:translateY(0) scale(.985);filter:brightness(.96)}
+.h4-cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.h4-visual{position:absolute;z-index:0;top:calc(-1 * clamp(22px,4vw,44px) - 6px);right:calc(-1 * clamp(22px,4vw,44px) - 18px);width:min(66%,720px);pointer-events:none}
+.h4-map{width:100%;height:auto;display:block}
+.h4-spark{animation:h4Spark 3.4s cubic-bezier(.5,0,.3,1) infinite}
+.h4-plane{animation:h4Float 4s ease-in-out infinite}
+.h4-city .g{fill-opacity:.2;transform-box:fill-box;transform-origin:center;animation:h4Glow 2.8s ease-in-out infinite}
+.h4-city:nth-child(2) .g{animation-delay:.7s}.h4-city:nth-child(3) .g{animation-delay:1.4s}.h4-city:nth-child(4) .g{animation-delay:2.1s}
+.h4-cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(22px,3vw,34px);padding-top:6px}
+.h4-cat{display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px 8px;text-align:center;text-decoration:none;color:#E9EFF6!important;font-size:14px;line-height:1.4;border-radius:14px;transition:background-color .2s ease,transform .2s ease}
+.h4-cat+.h4-cat{border-left:1px solid rgba(85,213,244,.16)}
+.h4-cat svg{color:var(--cy2);filter:drop-shadow(0 0 7px rgba(85,213,244,.55));transition:transform .2s ease}
+.h4-cat:hover{background:rgba(85,213,244,.08);transform:translateY(-3px)}
+.h4-cat:hover svg{transform:scale(1.08)}
+.h4-cat:focus-visible{outline:2px solid var(--cy2);outline-offset:2px}
+.h4-tag{margin:clamp(14px,2vw,22px) 0 0;display:flex;align-items:center;gap:16px;color:var(--cy2);font-size:15px;letter-spacing:.03em;text-align:center}
+.h4-tag::before,.h4-tag::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(85,213,244,.55))}
+.h4-tag::after{transform:scaleX(-1)}
+@keyframes h4Spark{from{stroke-dashoffset:546}to{stroke-dashoffset:0}}
+@keyframes h4Float{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+@keyframes h4Glow{0%,100%{transform:scale(.7);fill-opacity:.08}50%{transform:scale(1.3);fill-opacity:.3}}
+@keyframes h4In{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+@media(max-width:760px){
+  .h4-grid{display:flex;flex-direction:column;gap:16px}
+  .h4-copy{display:contents}
+  .h4-brand{order:0}
+  /* peta di tengah: Jepang (x 42–100% dari SVG) digeser agar pusatnya di tengah layar */
+  .h4-visual{order:1;position:relative;top:auto;right:auto;width:auto;margin:-6px calc(-1 * clamp(22px,4vw,44px)) -4px;aspect-ratio:640/472;overflow:hidden;opacity:1}
+  .h4-visual .h4-map{position:absolute;top:0;left:-28%;width:110%;max-width:none}
+  .h4-h,.h4-p,.h4-cta{order:2}
+  .h4-h{margin-top:0}
+  .h4-cta{max-width:none}
+  .h4-cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+  .h4-cat{padding:14px 6px}
+  .h4-cat:nth-child(3){border-left:0}
+  .h4-cat:nth-child(n+3){border-top:1px solid rgba(85,213,244,.16)}
+  .h4-tag{font-size:13px;gap:10px}
+}
+@media(max-width:420px){.h4-logo{width:52px;height:52px;font-size:27px}.h4-brand small{font-size:11px;letter-spacing:.1em}.h4-cta b{font-size:18px}}
+
+/* kartu-tautan: judul tetap navy, ikon cyan */
+.main a.card{color:var(--ink)}
+.main a.card :is(h3,b){color:var(--ink)}
+.main a.card > svg:first-child,.main a.card .ic svg{color:#1590BA}
+@media(max-width:600px){
+  .phead{padding:16px 18px;margin-bottom:14px;border-radius:16px}
+  .phead .term .k{font-size:22px}
+  .phead .term .jp.mute,.phead .term .rmj{font-size:13px}
+  .phead h1{font-size:25px}
+  .phead .lead2{font-size:14.5px;line-height:1.55}
+  .phead::after{width:96px;height:54px}
+}
+body[data-page=home] .main :is(.card,.ringbox){color-scheme:light}
+
+@media(min-width:761px) and (max-width:1100px){.h4-visual{width:72%;right:-14%}}
+@media(max-width:360px){.h4-h{font-size:29px}.h4-brand{gap:12px}.h4-brand b{font-size:20px;letter-spacing:.1em}.h4-brand small{font-size:10px;letter-spacing:.06em}.h4-logo{width:46px;height:46px;font-size:24px}}
+
+/* ---------- Roadmap 8 Level (revisi R1) ---------- */
+.main .node{color:var(--ink)}
+.main .node .nt{color:var(--nv1)}
+.main .node .nb .tiny{color:var(--tx2)}
+.main .node:hover .nb{border-color:var(--cy);box-shadow:0 12px 24px -18px rgba(20,38,63,.45)}
+.main .node .nb{transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.main .node:hover .nb{transform:translateX(2px)}
+/* terkunci: tetap terbaca (tanpa transparansi), ditandai latar krem + garis putus */
+.main .node.locked .nb{opacity:1;background:#FAF6EE;border-style:dashed;border-color:#D8CAB2}
+.main .node.locked .nt{color:var(--nv2)}
+.main .st.lock{background:#FAF6EE;border-color:#C9B99E;color:#7C6E58}
+.main .lvlist::before{background:#DCCFB9}
+.main .legend{color:var(--tx2)}
+.main .legend i:not([style]){border:2.5px dashed #B9AC97;background:#FAF6EE}
+.main .fk{color:var(--tx2);border-color:#D8CAB2;background:var(--wh)}
+.main .fk.on{border-color:var(--cy);color:var(--ink);background:#EAF6FB}
+
+/* ---------- notifikasi & pop-up (di luar .main, zona gelap) ---------- */
+.toast{background:var(--nv1);color:#F3F6FA;border-color:rgba(85,213,244,.4);box-shadow:0 12px 28px -12px rgba(0,0,0,.55),0 0 0 1px rgba(85,213,244,.08);font-weight:500}
+.overlay{color:#F3F6FA}
+.overlay .card{background:var(--nv1);border-color:#26405F;color:#F3F6FA}
+.main .pathpick button:hover{border-color:var(--cy)}
+
+/* ---------- Bahasa Jepang & daftar modul (revisi B1, prioritas HP) ---------- */
+.main .lessons a{color:var(--ink)}
+.main .lessons .lt b{color:var(--nv1)}
+.main .lessons a:hover .lt b{color:var(--cyt)}
+.main .lessons .lt .tiny{color:var(--tx2)}
+.main .lessons a:active{background:rgba(25,169,214,.06)}
+@media(max-width:600px){
+  /* tabel bertumpuk: kolom pertama jadi judul baris, kolom lain berlabel */
+  .main .stack tr{padding-block:14px;border-bottom:1px solid var(--line)}
+  .main .stack tbody tr:last-child{border-bottom:0}
+  .main .stack td{padding-inline-start:7.6em;font-size:14.5px;line-height:1.5}
+  .main .stack td::before{width:7.1em;margin-inline-start:-7.6em;color:var(--tx2);font-size:12.5px;font-weight:500;padding-top:1px}
+  .main .stack td:first-child{padding-inline-start:0;margin-bottom:6px}
+  .main .stack td:first-child::before{display:none}
+  .main .stack td:first-child b{font-size:16px;color:var(--nv1)}
+  .main .stack td+td{padding-block:4px}
+  /* daftar modul lebih lega dibaca */
+  .main .lessons a{gap:12px;padding:14px 2px;align-items:center}
+  .main .lessons .lt b{font-size:15.5px;line-height:1.35}
+  .main .lessons .lt .tiny{display:block;margin-top:3px;line-height:1.45}
+  .main .lessons .chip{flex:none}
+}
+
+/* ---------- Detail halaman belajar (revisi D1, prioritas HP) ---------- */
+.jump{display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;margin:4px 0 16px;padding:8px 2px}
+.jump::-webkit-scrollbar{display:none}
+.jump-l{flex:none;font-size:12.5px;color:var(--tx2);margin-right:2px}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border-radius:99px;border:1px solid #E2D7C5;background:var(--wh);color:var(--nv1)!important;text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;transition:border-color .15s,background-color .15s}
+.jump a:hover,.jump a:focus-visible{border-color:var(--cy);background:#EAF6FB}
+.jump a:active{background:#DDF1F9}
+.main textarea.note-in{font-family:"Noto Sans JP",Lexend,system-ui,sans-serif;font-size:16px;line-height:1.55;background:var(--wh)}
+@media(max-width:860px){
+  html{scroll-padding-top:128px}
+  .jump{position:sticky;top:calc(57px + env(safe-area-inset-top));z-index:15;margin-inline:-16px;padding:8px 16px;background:rgba(245,239,227,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #E2D7C5}
+}
+@media(max-width:600px){
+  /* tombol sebelumnya / berikutnya berdampingan, tombol selesai selebar layar */
+  .main .row:has(> [data-act=lessondone]),.main .row:has(> [data-act=lessonreset]){display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+  .main .row:has(> [data-act=lessondone]) > *,.main .row:has(> [data-act=lessonreset]) > *{width:100%;justify-content:center;text-align:center;min-height:48px}
+  .main .row:has(> [data-act=lessondone]) > [data-act],.main .row:has(> [data-act=lessonreset]) > [data-act]{grid-column:1/-1}
+  /* kartu tips lebih ringkas */
+  .main .card{padding:16px}
+  .main .card .row.between h3{font-size:16px}
+}
+
+/* ---------- IM Japan · Panduan (revisi I1, prioritas HP) ---------- */
+.main .imtile svg{color:#1590BA}
+.main .imtile:hover{border-color:var(--cy)}
+.main .imtile:active{transform:scale(.985)}
+@media(max-width:600px){
+  .main .grid.g3:has(> .imtile){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .main .imtile{padding:14px;gap:6px;border-radius:14px}
+  .main .imtile svg{width:38px;height:38px;padding:8px;border-radius:10px;background:#EAF6FB;box-sizing:border-box}
+  .main .imtile h3{font-size:15px;line-height:1.3;margin:6px 0 0}
+  .main .imtile p{font-size:13px;line-height:1.45;margin:0}
+  .main .imtile:last-child:nth-child(odd){grid-column:1/-1}
+  .main .imhero{padding:16px}
+  .main .imhero .score{font-size:34px;line-height:1.1;margin:2px 0 6px}
+  .main .imhero .btn.big{width:100%;margin-top:12px}
+}
+
+/* ---------- Roadmap & Latihan Seleksi IM Japan (revisi I2, prioritas HP) ---------- */
+.main .imsteps a{color:var(--ink)}
+.main .imsteps .imst{color:var(--nv1);font-weight:500}
+.main .imsteps .imst small{display:block;color:var(--tx2);font-weight:400}
+.main .imsteps a:hover{background:#F6F1E7}
+.main .imsteps a:active{background:#EAF6FB}
+.main .imsteps li.prog .imdot{border-color:var(--cy);color:var(--cyt)}
+.main .imphase.prog{border-color:rgba(25,169,214,.5)}
+@media(max-width:600px){
+  .main .imphase{padding:14px 14px 4px}
+  /* status pindah ke bawah judul: judul langkah memakai lebar penuh */
+  .main .imsteps a{display:grid;grid-template-columns:20px minmax(0,1fr);column-gap:12px;row-gap:4px;align-items:start;padding:10px 6px}
+  .main .imsteps .imdot{grid-row:1/span 2;margin-top:2px}
+  .main .imsteps .imst{font-size:15.5px;line-height:1.35}
+  .main .imsteps a > .chip{grid-column:2;justify-self:start;font-size:12px;padding:1px 9px}
+  /* kartu modul latihan lebih ringkas */
+  .main .immod{padding:14px 16px}
+  .main .immod h3{font-size:16px;line-height:1.3}
+  .main .immod p{margin:2px 0 8px}
+  .main .immod .btn{min-height:40px;padding:8px 16px}
+}
+@media(max-width:600px){
+  /* "Belum dimulai" sudah terwakili titik kosong + keterangan di atas: disembunyikan visual saja (tetap dibaca pembaca layar) */
+  .main .imsteps a > .chip.open{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;padding:0;border:0}
+  .main .imsteps .imdot{grid-row:auto}
+}
+
+/* ---------- Ikusei Shuro & Tokutei Ginou (revisi J1, prioritas HP) ---------- */
+.main .acc summary::after{color:var(--nv1)}
+@media(max-width:600px){
+  /* item lipat: judul kiri, tombol +/− bulat kanan atas, label status di bawah judul */
+  .main .acc summary{display:grid;grid-template-columns:minmax(0,1fr) 32px;column-gap:12px;row-gap:8px;align-items:start}
+  .main .acc summary > span:first-child{grid-column:1;font-size:16px;line-height:1.35;color:var(--nv1)}
+  .main .acc summary > .chip{grid-column:1;grid-row:2;justify-self:start}
+  .main .acc summary::after{grid-column:2;grid-row:1;display:grid;place-items:center;width:32px;height:32px;margin:0;border-radius:50%;border:1px solid #E2D7C5;background:#FBF8F2;font-size:18px;line-height:1}
+  .main .acc[open] summary::after{background:var(--nv1);border-color:var(--nv1);color:#fff}
+  .main .acc[open] summary{margin-bottom:6px}
+  /* deretan tombol tautan: selebar layar, seragam */
+  .main .row:has(> a.btn:not(.sm) + a.btn:not(.sm)){display:grid;grid-template-columns:1fr;gap:10px}
+  .main .row:has(> a.btn:not(.sm) + a.btn:not(.sm)) > a.btn{width:100%;justify-content:center;min-height:48px}
+}
+
+/* ---------- Bidang & Spesialisasi + daftar modul (revisi K1, prioritas HP) ---------- */
+.main .fld{color:var(--ink)}
+.main .fld:hover{border-color:var(--cy)}
+.main .fld.on{border-color:var(--cy);background:#F2FAFD;box-shadow:0 0 0 3px rgba(25,169,214,.12)}
+.main .fld b{color:var(--nv1)}
+@media(max-width:600px){
+  /* 19 bidang: grid 2 kolom ringkas */
+  .main .fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .main .fld{padding:11px 12px;border-radius:12px}
+  .main .fld .jp{font-size:16px;line-height:1.3}
+  .main .fld .rmj{font-size:11.5px;line-height:1.35}
+  .main .fld b{font-size:14px;line-height:1.35;margin-top:2px}
+  .main .fld .row{margin-top:4px!important;gap:4px!important}
+  .main .fld .chip{font-size:11px;padding:1px 8px}
+  /* daftar modul: label status/Premium pindah ke bawah judul, judul selebar penuh */
+  .main .lessons a{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:12px;row-gap:6px;align-items:start}
+  .main .lessons .st{grid-row:1/span 2;margin-top:2px}
+  .main .lessons .lt{grid-column:2}
+  .main .lessons a > .chip{grid-column:2;justify-self:start;font-size:12px;padding:1px 9px}
+}
+@media(max-width:600px){
+  /* "Belum" = status belum dimulai, sudah terwakili ikon lingkaran: disembunyikan visual saja (tetap dibaca pembaca layar) */
+  .main .lessons a > .chip.open{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;padding:0;border:0}
+}
+
+/* ---------- Japan Career · Lowongan (revisi L1, prioritas HP) ---------- */
+.main .empty{background:rgba(255,255,255,.55);border-color:#D8CAB2;color:var(--tx2)}
+.main .empty h2,.main .empty h3,.main .empty b{color:var(--nv1)}
+.main .empty svg{color:#1590BA}
+.main .jobcard{color:var(--ink)}
+.main .jobcard:hover{border-color:var(--cy)}
+.main .jobcard :is(h3,b){color:var(--nv1)}
+@media(max-width:600px){
+  /* tabel label–nilai (tanpa judul kolom, mis. Ringkasan lowongan): label kecil di atas, nilai selebar penuh */
+  .main .stack:not(:has(thead)) tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+  .main .stack:not(:has(thead)) tr:last-child{border-bottom:0}
+  .main .stack:not(:has(thead)) th{display:block;width:auto!important;border:0;padding:0 0 2px;font-size:12.5px;font-weight:500;color:var(--tx2);white-space:normal}
+  .main .stack:not(:has(thead)) td{padding:0;border:0;font-size:15px;color:var(--ink)}
+  .main .stack:not(:has(thead)) td::before{display:none}
+}
+
+/* ---------- Exam Center & Simulasi (revisi E1, prioritas HP) ---------- */
+/* makna "salah/bahaya" tetap merah — bukan cyan aksen */
+.main .opts button.no{border-color:#C9566B;background:#FBEEEE}
+.main .ordans.no{border-color:#C9566B}
+.main .btn.red{background:#B8475A;border-color:#B8475A;color:#fff}
+.main .opts button.ok{border-color:#1E8456}
+/* timer simulasi menempel di atas saat soal digulir */
+.main :is(#timerBox,#imtimer):has(.timer){position:sticky;top:0;z-index:14;margin-inline:-6px;padding:0 6px;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #E2D7C5;border-radius:10px}
+.main :is(#timerBox,#imtimer) .row:has(> .timer){margin-top:0!important;padding:10px 0}
+.main .timer{font-family:Lexend,sans-serif;font-variant-numeric:tabular-nums;font-weight:600;color:var(--nv1);background:#EAF6FB;border:1px solid rgba(25,169,214,.45);border-radius:99px;padding:3px 12px}
+@media(max-width:860px){.main :is(#timerBox,#imtimer):has(.timer){top:calc(57px + env(safe-area-inset-top))}}
+@media(max-width:600px){
+  /* tombol tindakan (button) berderet: selebar layar, seragam */
+  .main .row:not(.fcbtns):has(> button.btn:not(.sm) + button.btn:not(.sm)){display:grid;grid-template-columns:1fr;gap:10px}
+  .main .row:not(.fcbtns):has(> button.btn:not(.sm) + button.btn:not(.sm)) > button.btn{width:100%;justify-content:center;min-height:48px}
+  .main .opts button{min-height:52px}
+}
+
+/* ---------- Flashcard Kotoba (revisi F1, prioritas HP) ---------- */
+.main .fcdeck{color:var(--ink)}
+.main .fcdeck b{color:var(--nv1)}
+.main .fcdeck:hover{border-color:var(--cy)}
+.main .fc{box-shadow:0 14px 30px -22px rgba(20,38,63,.5)}
+@media(max-width:600px){
+  /* daftar dek: grid 2 kolom ringkas */
+  .main .fcdecks{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .main .fcdeck{padding:12px 13px}
+  .main .fcdeck b{font-size:14px;line-height:1.35}
+  .main .fcdeck .jp{font-size:12.5px}
+  .main .fcdeck .row{margin-top:6px!important}
+  .main .fcdeck .chip{font-size:11.5px;padding:1px 8px}
+  .main .fcdeck .bar{margin-top:8px;height:6px}
+  /* layar hafalan: kartu + tombol hafal muat satu layar */
+  .main .row:has(> [data-act=fcrev]){display:grid!important;grid-template-columns:1.35fr 1fr 1fr;gap:6px;margin:10px 0 2px!important}
+  .main .row:has(> [data-act=fcrev]) > .btn{min-height:40px;padding:6px 8px;font-size:12.5px;line-height:1.2;text-align:center;white-space:normal}
+  .main p.tiny:has(+ #fcbox){display:none}
+  .main #fcbox .fc{min-height:208px;margin:10px 0;padding:18px 14px}
+  .main .row.fcbtns{display:grid!important;grid-template-columns:1fr 56px 1fr;gap:8px}
+  .main .row.fcbtns > .btn{width:auto;min-width:0;min-height:52px;padding:8px 6px}
+}
+
+/* ---------- Career Readiness (revisi C1, prioritas HP) ---------- */
+.main .gaps a{color:var(--nv1);text-decoration:none;font-weight:500}
+.main .gaps a::after{content:" →";color:#1590BA}
+.main .gaps a:hover{color:var(--cyt)}
+@media(max-width:600px){
+  /* kartu status: cincin di atas, teks di bawah — tidak sempit */
+  .main .hero .ringbox{flex-direction:column;align-items:flex-start;gap:14px;padding:18px}
+  .main .hero .ringbox .ring{width:112px!important;height:112px!important}
+  .main .hero .ringbox .ring b{font-size:26px}
+  .main .hero .ringbox h2{font-size:22px}
+  .main .gaps li{padding-block:10px}
+  .main .gaps a{display:block;font-size:15px;line-height:1.4}
+  .main .gaps + .tiny + .btn{width:100%;justify-content:center}
+}
+
+/* ---------- Akun, Target, Progres, Sumber, Donasi (revisi S1, prioritas HP) ---------- */
+.main .lvrow{color:var(--ink)}
+.main .lvrow span{color:var(--nv1);font-weight:500}
+.main .lvrow b{color:var(--cyt)}
+@media(max-width:600px){
+  /* Sumber Resmi: alamat web satu baris (terpotong "…", tautan tetap lengkap) */
+  .main a.url{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px}
+  .main .card:has(> a.url) h3{font-size:16px;line-height:1.3}
+  .main .card:has(> a.url) .small{margin:0 0 6px;font-size:13.5px;line-height:1.45}
+}
