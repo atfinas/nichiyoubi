@@ -1,7 +1,7 @@
 {
   "app": "NICHIYOUBI",
   "tagline": "Persiapkan Dirimu. Bangun Karier di Jepang.",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "lastChecked": "2026-12-06",
   "phases": [
     {
@@ -28,6 +28,11 @@
       "id": 5,
       "title": "Akun Supabase, kode aktivasi, materi premium, sinkron progres",
       "status": "ready"
+    },
+    {
+      "id": 6,
+      "title": "Jalur IM Japan: panduan, roadmap 5 fase, latihan seleksi, FREE/PREMIUM, admin",
+      "status": "partial"
     }
   ],
   "disclaimer": "NICHIYOUBI adalah platform belajar, bukan agen penyalur tenaga kerja. Kami tidak menjanjikan kelulusan, pekerjaan, visa, atau keberangkatan. Selalu cek ketentuan terbaru di sumber resmi."

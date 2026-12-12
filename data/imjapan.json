@@ -1,0 +1,1745 @@
+{
+ "checked": "2026-12-12",
+ "disclaimer": "NICHIYOUBI adalah platform edukasi dan persiapan mandiri. NICHIYOUBI bukan bagian dari IM Japan atau Kemnaker RI, bukan lembaga penyalur tenaga kerja, bukan penyelenggara seleksi, dan tidak menjamin kelulusan atau keberangkatan. Pendaftaran resmi hanya melalui portal dan instansi resmi.",
+ "labels": {
+  "resmi": [
+   "INFORMASI RESMI",
+   "set"
+  ],
+  "alumni": [
+   "PENGALAMAN ALUMNI",
+   "impl"
+  ],
+  "tips": [
+   "TIPS NICHIYOUBI",
+   "guide"
+  ],
+  "unverified": [
+   "BELUM TERKONFIRMASI",
+   "pending"
+  ]
+ },
+ "info": [
+  {
+   "id": "apa",
+   "h": "Apa itu program IM Japan?",
+   "label": "resmi",
+   "src": [
+    "imj-home",
+    "imj-program"
+   ],
+   "p": "Program pemagangan ke Jepang hasil kerja sama Kementerian Ketenagakerjaan RI (Kemnaker) dengan International Manpower Development Organization, Japan (IM Japan). Program ini berjalan sejak 1993. Peserta belajar keterampilan kerja langsung di perusahaan Jepang, mendapat pelatihan bahasa Jepang, uang saku bulanan, dan dana usaha setelah program selesai."
+  },
+  {
+   "id": "magang",
+   "h": "Ini program PEMAGANGAN, bukan lowongan kerja biasa",
+   "label": "resmi",
+   "src": [
+    "imj-alur"
+   ],
+   "p": "Peserta berangkat sebagai peserta magang teknis di bawah skema pemagangan luar negeri Kemnaker, bukan sebagai pekerja migran yang melamar lowongan. Artinya: ada seleksi bertahap yang menggugurkan, pelatihan pra-pemberangkatan berbulan-bulan, penempatan perusahaan ditentukan penyelenggara, dan masa magang 3 tahun (dapat diperpanjang sampai 5 tahun bagi yang berprestasi)."
+  },
+  {
+   "id": "kemnaker",
+   "h": "Peran Kemnaker RI dan IM Japan",
+   "label": "resmi",
+   "src": [
+    "imj-home",
+    "imj-alur",
+    "kemnaker"
+   ],
+   "p": "Kemnaker bersama Disnaker daerah menyelenggarakan rekrutmen, seleksi daerah, dan pelatihan pra-pemberangkatan (pelatihan daerah di BLK dan pelatihan pusat di CEVEST Bekasi). IM Japan berperan sebagai organisasi di Jepang yang mewawancarai calon peserta, menyiapkan penempatan di perusahaan Jepang, dan mendampingi peserta selama magang."
+  },
+  {
+   "id": "manfaat",
+   "h": "Tujuan dan manfaat",
+   "label": "resmi",
+   "src": [
+    "imj-home",
+    "imj-tunjangan",
+    "imj-alur"
+   ],
+   "p": "Tujuan program adalah meningkatkan keterampilan tenaga kerja Indonesia melalui praktik kerja di Jepang. Manfaat yang disebut portal resmi: pengalaman kerja di industri Jepang, pelatihan bahasa Jepang, sertifikat dari JITCO/OTIT dan IM Japan, uang saku bulanan, asuransi, tiket pesawat pulang-pergi, pengembalian iuran pensiun (nenkin) sesuai ketentuan, dan Dana Usaha Mandiri (DUM)."
+  },
+  {
+   "id": "siapa",
+   "h": "Siapa yang bisa ikut?",
+   "label": "resmi",
+   "src": [
+    "imj-khusus",
+    "imj-teknis",
+    "imj-alur"
+   ],
+   "list": [
+    "Pria (menurut halaman Syarat Khusus).",
+    "Lulusan SMK teknik: usia 18–26 tahun saat tes seleksi.",
+    "Lulusan SMA: usia 18 tahun 6 bulan – 26 tahun saat tes seleksi.",
+    "Pendidikan minimal SLTA/sederajat.",
+    "Tinggi badan minimal 158 cm, berat badan minimal 50 kg (pria).",
+    "Tidak buta warna (total maupun parsial).",
+    "Tidak bertato/bekas tato, tidak bertindik/bekas tindik, tidak pernah patah tulang.",
+    "Belum pernah ikut magang di Jepang (ada surat pernyataan bermaterai)."
+   ],
+   "p": "Ringkasan dari halaman resmi. Persyaratan bisa berubah setiap angkatan — selalu cocokkan dengan pengumuman pembukaan yang berlaku di daerahmu."
+  },
+  {
+   "id": "perempuan",
+   "h": "Apakah ada jalur untuk perempuan?",
+   "label": "unverified",
+   "src": [
+    "imj-alur",
+    "imj-khusus"
+   ],
+   "p": "Halaman Alur Pemagangan mencantumkan standar fisik untuk perempuan dan menyebut bidang caregiver, sementara halaman Syarat Khusus menulis peserta pria. Belum jelas apakah jalur perempuan dibuka pada setiap angkatan. Tanyakan langsung ke Disnaker daerah atau kontak resmi IM Japan sebelum mempersiapkan diri."
+  },
+  {
+   "id": "hidup",
+   "h": "Gambaran kehidupan selama program",
+   "label": "resmi",
+   "src": [
+    "imj-alur",
+    "imj-tunjangan"
+   ],
+   "p": "Bulan pertama di Jepang diisi pelatihan di IM Japan Training Center. Bulan ke-2 sampai ke-36 (atau 60) adalah praktik kerja teknis di bidang produksi/manufaktur, konstruksi, atau perawatan lansia. Peserta tinggal di asrama yang disediakan, mendapat transportasi asrama–perusahaan, asuransi, dan pendampingan IM Japan Tokyo."
+  },
+  {
+   "id": "hak",
+   "h": "Hak dan kewajiban peserta",
+   "label": "resmi",
+   "src": [
+    "imj-tunjangan",
+    "imj-alur",
+    "imj-administrasi"
+   ],
+   "list": [
+    "HAK: uang saku bulanan minimal sesuai tabel resmi, asuransi kesehatan & kecelakaan kerja, tunjangan pensiun, tiket pesawat PP, transportasi asrama–perusahaan, sertifikat, DUM bila memenuhi ketentuan.",
+    "HAK: pendampingan IM Japan selama magang.",
+    "KEWAJIBAN: lulus setiap tahap seleksi dan evaluasi pelatihan (tahap gugur).",
+    "KEWAJIBAN: mengikuti pelatihan daerah (±2 bulan 10 hari) dan pelatihan pusat (±2 bulan) dengan disiplin.",
+    "KEWAJIBAN: menaati aturan perusahaan, asrama, dan hukum Jepang selama magang.",
+    "KEWAJIBAN: menyerahkan dokumen asli dan surat izin orang tua/wali/istri."
+   ],
+   "p": "Detail hak dan kewajiban mengikat ada di kontrak/perjanjian yang diberikan resmi saat pelatihan pusat — baca dengan teliti sebelum tanda tangan."
+  },
+  {
+   "id": "biaya",
+   "h": "Biaya yang perlu disiapkan sendiri",
+   "label": "unverified",
+   "src": [
+    "imj-alur"
+   ],
+   "p": "Portal resmi menyebut pelatihan pusat di CEVEST Bekasi dibiayai pemerintah pusat (asrama, makan, pelatihan) dan tiket pesawat ditanggung penyelenggara. Biaya pribadi seperti pembuatan dokumen (SKCK, paspor 48 halaman, surat keterangan bebas narkoba, MCU, perjalanan ke lokasi tes) belum dirinci di portal — tanyakan ke Disnaker daerahmu. Waspadai pihak yang meminta uang dengan janji 'pasti lulus'."
+  },
+  {
+   "id": "risiko",
+   "h": "Risiko, tantangan, dan yang perlu dipersiapkan",
+   "label": "tips",
+   "src": [],
+   "list": [
+    "Setiap tahap seleksi menggugurkan — persiapan matematika, fisik, dan bahasa harus dimulai jauh sebelum pendaftaran dibuka.",
+    "Jadwal pembukaan tidak tetap dan berbeda tiap daerah; kamu harus rajin memantau pengumuman resmi.",
+    "Pelatihan pra-pemberangkatan berasrama dan ketat; siapkan mental berpisah dari keluarga.",
+    "Bidang dan perusahaan penempatan ditentukan penyelenggara, belum tentu sesuai keinginan.",
+    "Musim dingin, bahasa, dan budaya kerja Jepang butuh adaptasi.",
+    "Penipuan: tidak ada pihak luar yang bisa 'meloloskan' seleksi. Laporkan pungutan liar ke Kemnaker."
+   ]
+  }
+ ],
+ "allowances": {
+  "src": [
+   "imj-tunjangan"
+  ],
+  "rows": [
+   [
+    "Subsidi pelatihan di Indonesia",
+    "¥100.000"
+   ],
+   [
+    "Tunjangan 1 bulan pelatihan di Training Center Jepang",
+    "¥80.000"
+   ],
+   [
+    "Uang saku minimal/bulan — tahun 1",
+    "Konstruksi & Caregiver ¥105.000 · Manufaktur & lainnya ¥100.000"
+   ],
+   [
+    "Uang saku minimal/bulan — tahun 2",
+    "Konstruksi & Caregiver ¥110.000 · Manufaktur & lainnya ¥105.000"
+   ],
+   [
+    "Uang saku minimal/bulan — tahun 3",
+    "Konstruksi & Caregiver ¥120.000 · Manufaktur & lainnya ¥110.000"
+   ],
+   [
+    "Dana Usaha Mandiri (DUM)",
+    "¥500.000 – ¥900.000"
+   ],
+   [
+    "Fasilitas lain",
+    "Transportasi asrama–perusahaan, sertifikat IM Japan, tiket pesawat PP, asuransi kesehatan & kecelakaan kerja, tunjangan pensiun"
+   ]
+  ],
+  "note": "Angka adalah yang tercantum di portal resmi saat diperiksa. Besaran dapat berubah; potongan (pajak, asrama, dll.) tidak dirinci di portal."
+ },
+ "faq": [
+  {
+   "q": "Apakah ikut seleksi IM Japan dipungut biaya?",
+   "label": "unverified",
+   "src": [
+    "imj-alur"
+   ],
+   "a": "Portal resmi menyebut pelatihan pusat dibiayai pemerintah dan tiket ditanggung penyelenggara, tetapi tidak merinci biaya dokumen pribadi. Tanyakan Disnaker daerahmu. Jangan membayar pihak yang menjanjikan kelulusan."
+  },
+  {
+   "q": "Di mana mendaftar?",
+   "label": "resmi",
+   "src": [
+    "imj-home",
+    "imj-daftar"
+   ],
+   "a": "Buat akun di portal resmi imjapan.id, lengkapi biodata (NIK diverifikasi ke Dukcapil), lalu pilih jadwal yang dibuka sesuai domisili dan unggah dokumen."
+  },
+  {
+   "q": "Kapan pendaftaran dibuka?",
+   "label": "resmi",
+   "src": [
+    "imj-home"
+   ],
+   "a": "Tidak ada jadwal tetap. Saat diperiksa, portal menampilkan 'Belum Ada Jadwal Rekrutmen Aktif'. Pantau portal dan Disnaker kabupaten/kota secara berkala. Lihat halaman Info Seleksi di NICHIYOUBI."
+  },
+  {
+   "q": "Tes matematikanya seperti apa?",
+   "label": "resmi",
+   "src": [
+    "imj-alur"
+   ],
+   "a": "Tes tertulis luring: 50 soal dalam 30 menit, lulus jika minimal 35 jawaban benar. Materinya matematika dasar."
+  },
+  {
+   "q": "Berapa standar tes fisik?",
+   "label": "resmi",
+   "src": [
+    "imj-alur"
+   ],
+   "a": "Pria: lari 2,4 km maksimal 12 menit, push-up 35 kali, sit-up 25 kali. (Portal juga mencantumkan standar perempuan: lari 1,5 km maks. 11 menit, push-up 20, sit-up 15.)"
+  },
+  {
+   "q": "Apakah harus sudah bisa bahasa Jepang sebelum daftar?",
+   "label": "resmi",
+   "src": [
+    "imj-alur"
+   ],
+   "a": "Tes bahasa Jepang dilakukan setelah MCU dan mencakup hiragana, katakana, kosakata, dan tata bahasa dari Bab 1–12 buku resmi IM Japan, dengan kesempatan remedial sampai 2 kali. Pemegang JLPT N5/N4/N3 bisa dites lebih awal. Mulai belajar sejak sekarang sangat membantu."
+  },
+  {
+   "q": "Saya berkacamata, boleh ikut?",
+   "label": "unverified",
+   "src": [
+    "imj-khusus"
+   ],
+   "a": "Halaman Syarat Khusus menyebut kacamata/lensa kontak tanpa penjelasan rinci. Pastikan ke penyelenggara saat sosialisasi atau pemeriksaan kesehatan."
+  },
+  {
+   "q": "Berapa lama programnya?",
+   "label": "resmi",
+   "src": [
+    "imj-alur"
+   ],
+   "a": "Magang 3 tahun; peserta berprestasi dapat diperpanjang sampai 5 tahun. Sebelumnya ada pelatihan di Indonesia sekitar 4–5 bulan (pendalaman materi 9 hari, pelatihan daerah ±2 bulan 10 hari, pelatihan pusat ±2 bulan)."
+  },
+  {
+   "q": "Apa itu nenkin dan bagaimana mengambilnya?",
+   "label": "resmi",
+   "src": [
+    "nenkin-dattai"
+   ],
+   "a": "Nenkin adalah iuran pensiun Jepang. Warga asing yang sudah membayar minimal 6 bulan dan meninggalkan Jepang dapat mengajukan 脱退一時金 (dattai ichijikin, pengembalian sekaligus) ke Japan Pension Service dalam 2 tahun sejak tidak lagi beralamat di Jepang. Perhitungan maksimal 60 bulan."
+  },
+  {
+   "q": "Apakah NICHIYOUBI bisa membantu saya lolos?",
+   "label": "tips",
+   "src": [],
+   "a": "NICHIYOUBI hanya membantu kamu belajar dan berlatih secara mandiri. Kami bukan penyelenggara, tidak menerima pendaftaran, dan tidak bisa memengaruhi hasil seleksi."
+  }
+ ],
+ "phases": [
+  {
+   "id": "f1",
+   "no": 1,
+   "title": "Persiapan Awal",
+   "jp": "準備",
+   "steps": [
+    {
+     "id": "im-paham",
+     "title": "Memahami program IM Japan",
+     "label": "resmi",
+     "desc": "Pahami bahwa ini program pemagangan resmi Kemnaker–IM Japan dengan seleksi bertahap, pelatihan berasrama, dan masa magang 3 tahun.",
+     "req": [
+      "Tidak ada — ini langkah pertama."
+     ],
+     "prep": [
+      "Baca halaman Info Program dan FAQ.",
+      "Bicarakan rencana dengan orang tua/istri sejak awal (surat izin wajib)."
+     ],
+     "learn": [
+      {
+       "t": "Info Program IM Japan",
+       "href": "#im-info"
+      },
+      {
+       "t": "Mengenal Jepang (Level 1)",
+       "href": "#level-lv1"
+      }
+     ],
+     "checklist": [
+      "Saya paham ini program pemagangan, bukan lowongan kerja biasa",
+      "Saya sudah membaca hak & kewajiban peserta",
+      "Keluarga sudah saya ajak berdiskusi"
+     ],
+     "src": [
+      "imj-home",
+      "imj-program"
+     ]
+    },
+    {
+     "id": "im-usia",
+     "title": "Cek persyaratan usia dan pendidikan",
+     "label": "resmi",
+     "desc": "Hitung usiamu pada perkiraan tanggal tes. SMK teknik 18–26 tahun; SMA 18 tahun 6 bulan – 26 tahun. Pendidikan minimal SLTA/sederajat.",
+     "req": [
+      "Usia sesuai batas saat tes seleksi",
+      "Ijazah SLTA/sederajat"
+     ],
+     "prep": [
+      "Siapkan ijazah asli dan fotokopi.",
+      "Lulusan non-teknik: siapkan sertifikat pelatihan kerja teknik min. 160 jam ATAU bukti pengalaman kerja teknik min. 6 bulan."
+     ],
+     "learn": [],
+     "checklist": [
+      "Usia saya masuk batas saat tes",
+      "Ijazah saya memenuhi syarat",
+      "Sertifikat 160 jam / pengalaman 6 bulan (jika non-teknik)"
+     ],
+     "src": [
+      "imj-khusus",
+      "imj-administrasi"
+     ]
+    },
+    {
+     "id": "im-fisik-cek",
+     "title": "Cek persyaratan fisik",
+     "label": "resmi",
+     "desc": "Pastikan memenuhi syarat fisik dasar sebelum berlatih keras.",
+     "req": [
+      "Tinggi min. 158 cm, berat min. 50 kg (pria)",
+      "Tidak buta warna",
+      "Tanpa tato/bekas tato, tindik/bekas tindik, riwayat patah tulang"
+     ],
+     "prep": [
+      "Ukur tinggi & berat badan.",
+      "Lakukan tes buta warna di klinik.",
+      "Jika ragu soal kondisi kesehatan, konsultasi ke dokter."
+     ],
+     "learn": [],
+     "checklist": [
+      "Tinggi & berat badan memenuhi",
+      "Sudah tes buta warna",
+      "Tidak ada tato/tindik/bekas"
+     ],
+     "src": [
+      "imj-khusus",
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-dokumen",
+     "title": "Menyiapkan dokumen administrasi",
+     "label": "resmi",
+     "desc": "Dokumen yang tercantum di portal resmi. Siapkan sejak awal karena beberapa butuh waktu (AK1, SKCK, surat pengantar Disnaker).",
+     "req": [
+      "KTP",
+      "Kartu Keluarga",
+      "Kartu Kuning (AK1)",
+      "Akta Kelahiran",
+      "Sertifikat pelatihan teknik min. 160 JP (atau pengalaman kerja teknik 6 bulan untuk non-teknik)",
+      "Ijazah",
+      "Surat izin orang tua/wali/istri",
+      "Surat pernyataan belum pernah magang di Jepang (bermaterai)",
+      "Pas foto resolusi tinggi",
+      "Surat rekomendasi Kepala Desa/Lurah",
+      "Foto keluarga berlatar rumah",
+      "Surat pengantar Disnaker kab/kota",
+      "SKCK dan surat bebas narkoba (disebut di tahap seleksi berkas)"
+     ],
+     "prep": [
+      "Pindai semua dokumen dalam resolusi jelas.",
+      "Simpan salinan digital di tempat aman — jangan mengirim ke pihak tidak resmi."
+     ],
+     "learn": [
+      {
+       "t": "Checklist dokumen (Level 7)",
+       "href": "#level-lv7"
+      }
+     ],
+     "checklist": [
+      "KTP & KK",
+      "AK1",
+      "Akta kelahiran",
+      "Ijazah",
+      "Sertifikat 160 JP / pengalaman",
+      "Surat izin keluarga",
+      "Surat pernyataan bermaterai",
+      "Pas foto & foto keluarga",
+      "Rekomendasi desa/lurah",
+      "Pengantar Disnaker",
+      "SKCK & bebas narkoba"
+     ],
+     "src": [
+      "imj-administrasi",
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-mtk-awal",
+     "title": "Belajar matematika dasar",
+     "label": "resmi",
+     "desc": "Tes matematika: 50 soal dalam 30 menit, lulus minimal 35 benar. Artinya rata-rata 36 detik per soal — kecepatan berhitung tanpa kalkulator sangat penting.",
+     "req": [
+      "Lulus tes matematika (tahap gugur)"
+     ],
+     "prep": [
+      "Latih operasi dasar, pecahan, persen, dan soal cerita setiap hari 20–30 menit.",
+      "Kerjakan contoh soal gratis, lalu ukur waktumu."
+     ],
+     "learn": [
+      {
+       "t": "Contoh soal matematika (gratis)",
+       "href": "#im-mtk"
+      },
+      {
+       "t": "Bank soal & simulasi 50 soal (Premium)",
+       "href": "#im-latihan"
+      }
+     ],
+     "checklist": [
+      "Hafal perkalian 1–10 di luar kepala",
+      "Bisa pecahan & persen",
+      "Bisa soal cerita",
+      "Skor contoh soal ≥ 7/10"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-jp-awal",
+     "title": "Mulai belajar bahasa Jepang",
+     "label": "resmi",
+     "desc": "Tes bahasa mencakup hiragana, katakana, kosakata, dan tata bahasa tingkat dasar. Kuasai huruf dulu.",
+     "req": [
+      "Lulus tes bahasa Jepang setelah MCU"
+     ],
+     "prep": [
+      "Hafalkan hiragana lalu katakana.",
+      "Lanjut salam, angka, waktu, dan perkenalan diri."
+     ],
+     "learn": [
+      {
+       "t": "Hiragana (Level 2)",
+       "href": "#mod-l0-hiragana"
+      },
+      {
+       "t": "Katakana (Level 2)",
+       "href": "#mod-l0-katakana"
+      },
+      {
+       "t": "Salam & ungkapan dasar",
+       "href": "#mod-l0-salam"
+      },
+      {
+       "t": "Angka",
+       "href": "#mod-l0-angka"
+      },
+      {
+       "t": "Pengenalan bahasa untuk seleksi IM",
+       "href": "#im-jepang"
+      }
+     ],
+     "checklist": [
+      "Hiragana hafal",
+      "Katakana hafal",
+      "Bisa memperkenalkan diri"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-fisik-latih",
+     "title": "Mulai latihan fisik",
+     "label": "resmi",
+     "desc": "Standar pria: lari 2,4 km ≤ 12 menit, push-up 35, sit-up 25. Mulai bertahap minimal 8 minggu sebelum tes.",
+     "req": [
+      "Lulus kesamaptaan & ketahanan fisik"
+     ],
+     "prep": [
+      "Latihan 3–4 kali seminggu, catat hasilnya.",
+      "Pemanasan & pendinginan setiap sesi."
+     ],
+     "learn": [
+      {
+       "t": "Panduan latihan fisik (gratis)",
+       "href": "#im-fisik"
+      }
+     ],
+     "checklist": [
+      "Sudah tes awal (catat lari, push-up, sit-up)",
+      "Latihan rutin 3x seminggu selama 4 minggu",
+      "Lari 2,4 km di bawah 12 menit"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "no": 2,
+   "title": "Pendaftaran dan Seleksi",
+   "jp": "選考",
+   "steps": [
+    {
+     "id": "im-akun",
+     "title": "Registrasi akun",
+     "label": "resmi",
+     "desc": "Buat akun di portal resmi dan lengkapi biodata. Wajib e-KTP; NIK diverifikasi ke database Dukcapil.",
+     "req": [
+      "e-KTP",
+      "Email & nomor HP aktif milik sendiri"
+     ],
+     "prep": [
+      "Gunakan email pribadi, catat kata sandi dengan aman.",
+      "Pastikan data sama persis dengan KTP."
+     ],
+     "learn": [
+      {
+       "t": "Portal resmi IM Japan",
+       "href": "https://imjapan.id/"
+      }
+     ],
+     "checklist": [
+      "Akun portal resmi sudah dibuat",
+      "Biodata lengkap"
+     ],
+     "src": [
+      "imj-alur",
+      "imj-daftar"
+     ]
+    },
+    {
+     "id": "im-pantau",
+     "title": "Memantau pembukaan pendaftaran di daerah",
+     "label": "resmi",
+     "desc": "Jadwal dibuka per daerah domisili dan tidak tetap. Pantau portal resmi, Disnaker kab/kota, dan Kemnaker.",
+     "req": [],
+     "prep": [
+      "Simpan kontak resmi Disnaker daerahmu.",
+      "Cek halaman Info Seleksi NICHIYOUBI (setiap info mencantumkan sumber & tanggal diperiksa)."
+     ],
+     "learn": [
+      {
+       "t": "Info Seleksi IM Japan Terbaru",
+       "href": "#im-seleksi"
+      }
+     ],
+     "checklist": [
+      "Kontak Disnaker daerah sudah saya simpan",
+      "Saya cek portal resmi setiap minggu"
+     ],
+     "src": [
+      "imj-home",
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-unggah",
+     "title": "Mengunggah dokumen",
+     "label": "resmi",
+     "desc": "Saat jadwal dibuka, pilih jadwal sesuai domisili dan unggah dokumen yang diminta.",
+     "req": [
+      "Dokumen lengkap sesuai syarat administrasi"
+     ],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Semua dokumen terunggah",
+      "Bukti pendaftaran tersimpan"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-adm",
+     "title": "Seleksi administrasi",
+     "label": "resmi",
+     "desc": "Dokumen diperiksa secara digital lalu fisik. Tahap gugur.",
+     "req": [
+      "Ijazah, KTP, KK, SKCK, surat izin orang tua, surat bebas narkoba, sertifikat pelatihan (jika ada)"
+     ],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Dokumen asli siap dibawa saat verifikasi fisik"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-tes-mtk",
+     "title": "Tes matematika",
+     "label": "resmi",
+     "desc": "Tes luring 50 soal / 30 menit, lulus minimal 35 benar. Tahap gugur.",
+     "req": [
+      "≥ 35 jawaban benar dari 50"
+     ],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Contoh soal (gratis)",
+       "href": "#im-mtk"
+      },
+      {
+       "t": "Simulasi 50 soal 30 menit (Premium)",
+       "href": "#im-sim"
+      }
+     ],
+     "checklist": [
+      "Skor simulasi ≥ 35/50 minimal 3 kali berturut-turut"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-samapta",
+     "title": "Pemeriksaan kesamaptaan tubuh",
+     "label": "resmi",
+     "desc": "Pemeriksaan postur: tinggi, berat, tato, tindik, riwayat patah tulang, buta warna. Tahap gugur.",
+     "req": [
+      "Pria: TB ≥ 158 cm, BB ≥ 50 kg",
+      "Tanpa tato/tindik/bekas, tidak buta warna, tidak pernah patah tulang"
+     ],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Memenuhi semua syarat postur"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-ketahanan",
+     "title": "Tes ketahanan fisik",
+     "label": "resmi",
+     "desc": "Pria: lari 2,4 km maks. 12 menit, push-up 35, sit-up 25. Tahap gugur.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Panduan & catatan latihan (gratis)",
+       "href": "#im-fisik"
+      },
+      {
+       "t": "Program 8 minggu (Premium)",
+       "href": "#im-fisik-program"
+      }
+     ],
+     "checklist": [
+      "Lari 2,4 km < 12 menit",
+      "Push-up 35",
+      "Sit-up 25"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-wawancara",
+     "title": "Wawancara",
+     "label": "resmi",
+     "desc": "Wawancara kompetensi dan kepribadian: penampilan, sikap, komunikasi, motivasi kerja, dan rencana usaha setelah magang. Bawa dokumen asli.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Contoh pertanyaan (gratis)",
+       "href": "#im-wawancara"
+      },
+      {
+       "t": "Latihan wawancara lengkap (Premium)",
+       "href": "#im-wawancara-pro"
+      },
+      {
+       "t": "Wawancara (Level 7)",
+       "href": "#mod-s-wawancara"
+      }
+     ],
+     "checklist": [
+      "Bisa menjelaskan motivasi dengan jelas",
+      "Punya rencana usaha/karier setelah pulang",
+      "Pakaian & kerapian siap"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-mcu",
+     "title": "Medical Check Up",
+     "label": "resmi",
+     "desc": "Pemeriksaan darah, urine, rontgen dada (TBC), narkoba, asam urat, fungsi ginjal/hati, hepatitis, HIV/AIDS, dan EKG. Harus 'Fit to Work'.",
+     "req": [],
+     "prep": [
+      "Jaga pola tidur, makan, dan hindari rokok/alkohol menjelang MCU.",
+      "Jika punya riwayat penyakit, konsultasi ke dokter jauh hari."
+     ],
+     "learn": [],
+     "checklist": [
+      "Hasil MCU Fit to Work"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-tes-jp",
+     "title": "Tes bahasa Jepang",
+     "label": "resmi",
+     "desc": "Hiragana, katakana, kosakata, dan tata bahasa dari Bab 1–12 buku resmi IM Japan. Remedial sampai 2 kali.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Hiragana (Level 2)",
+       "href": "#mod-l0-hiragana"
+      },
+      {
+       "t": "Katakana (Level 2)",
+       "href": "#mod-l0-katakana"
+      },
+      {
+       "t": "Bahasa Jepang Dasar (Level 2)",
+       "href": "#level-lv2"
+      },
+      {
+       "t": "JLPT N5 (Level 3)",
+       "href": "#level-lv3"
+      },
+      {
+       "t": "Modul Jepang persiapan IM (Premium)",
+       "href": "#im-jepang"
+      }
+     ],
+     "checklist": [
+      "Huruf lancar",
+      "Kosakata & pola dasar setara N5 awal"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "no": 3,
+   "title": "Pelatihan Pra-Pemberangkatan",
+   "jp": "研修",
+   "steps": [
+    {
+     "id": "im-pelatda",
+     "title": "Pelatihan daerah",
+     "label": "resmi",
+     "desc": "Setelah paspor terbit (48 halaman, berlaku 10 tahun, dengan rekomendasi Kemnaker): pendalaman materi 9 hari, lalu Pelatihan Tahap I di BLK daerah sekitar 2 bulan 10 hari. Evaluasi mingguan ketat dan menggugurkan.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Tata bahasa N5",
+       "href": "#level-lv3"
+      },
+      {
+       "t": "Materi lanjutan (Premium)",
+       "href": "#im-lanjutan"
+      }
+     ],
+     "checklist": [
+      "Paspor terbit",
+      "Lulus pendalaman materi",
+      "Lulus evaluasi mingguan pelatihan daerah"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-pelatnas",
+     "title": "Pelatihan pusat",
+     "label": "resmi",
+     "desc": "Pelatihan Tahap II berasrama sekitar 2 bulan di CEVEST Bekasi, dibiayai pemerintah pusat. Diakhiri penerbitan CoE (Certificate of Eligibility) visa magang dan pengenalan kontrak perusahaan Jepang.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Lulus pelatihan pusat",
+      "CoE terbit",
+      "Kontrak sudah saya baca dan pahami"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-latih-jp",
+     "title": "Pembelajaran bahasa Jepang",
+     "label": "resmi",
+     "desc": "Selama pelatihan: tata bahasa lanjutan dan percakapan sehari-hari.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Percakapan sehari-hari",
+       "href": "#mod-lv2-sehari"
+      },
+      {
+       "t": "JLPT N4 (Level 4)",
+       "href": "#level-lv4"
+      }
+     ],
+     "checklist": [
+      "Bisa percakapan sehari-hari sederhana"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-disiplin",
+     "title": "Pendidikan kedisiplinan dan budaya kerja",
+     "label": "resmi",
+     "desc": "Latihan baris-berbaris dan budaya kerja Jepang: tepat waktu, laporan–konsultasi, kebersihan, keselamatan kerja.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Budaya kerja Jepang (Level 1)",
+       "href": "#mod-lv1-budaya"
+      },
+      {
+       "t": "Siap kerja di Jepang (Level 8)",
+       "href": "#level-lv8"
+      }
+     ],
+     "checklist": [
+      "Paham 報連相 (lapor–hubungi–konsultasi)",
+      "Terbiasa datang 10 menit lebih awal"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-evaluasi-akhir",
+     "title": "Evaluasi dan persiapan keberangkatan",
+     "label": "resmi",
+     "desc": "Evaluasi akhir pelatihan, kelengkapan dokumen, dan barang bawaan.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Dokumen perjalanan lengkap",
+      "Barang bawaan sesuai aturan maskapai & musim"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "no": 4,
+   "title": "Di Jepang",
+   "jp": "日本",
+   "steps": [
+    {
+     "id": "im-berangkat",
+     "title": "Keberangkatan",
+     "label": "resmi",
+     "desc": "Pelepasan di Bandara Soekarno-Hatta dan penerbangan berkelompok ke Jepang. Tiket ditanggung penyelenggara.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Paspor, CoE, dan dokumen di tas kabin"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-orientasi",
+     "title": "Orientasi",
+     "label": "resmi",
+     "desc": "Bulan pertama di IM Japan Training Center: pelatihan lanjutan sebelum masuk perusahaan (tunjangan pelatihan ¥80.000).",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Tiba di Jepang (Level 8)",
+       "href": "#mod-j-tiba"
+      }
+     ],
+     "checklist": [
+      "Lulus pelatihan bulan pertama"
+     ],
+     "src": [
+      "imj-alur",
+      "imj-tunjangan"
+     ]
+    },
+    {
+     "id": "im-penempatan",
+     "title": "Penempatan perusahaan",
+     "label": "resmi",
+     "desc": "Bulan ke-2 dan seterusnya bekerja di perusahaan penerima: manufaktur, konstruksi, atau perawatan lansia.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Bidang & Spesialisasi",
+       "href": "#bidang"
+      }
+     ],
+     "checklist": [
+      "Tahu nama atasan & kontak pendamping IM Japan"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-adaptasi",
+     "title": "Adaptasi kehidupan dan budaya",
+     "label": "tips",
+     "desc": "Asrama, sampah, transportasi, musim, belanja, dan hubungan dengan rekan kerja.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Adaptasi hidup (Level 8)",
+       "href": "#mod-j-adaptasi"
+      }
+     ],
+     "checklist": [
+      "Paham aturan pilah sampah setempat",
+      "Punya kontak darurat"
+     ],
+     "src": []
+    },
+    {
+     "id": "im-magang",
+     "title": "Pelaksanaan program pemagangan",
+     "label": "resmi",
+     "desc": "Masa magang 3 tahun dengan uang saku bulanan, asuransi, dan pendampingan IM Japan Tokyo. Peserta berprestasi dapat diperpanjang sampai 5 tahun.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Saya tahu hak uang saku minimal sesuai tabel resmi"
+     ],
+     "src": [
+      "imj-alur",
+      "imj-tunjangan"
+     ]
+    },
+    {
+     "id": "im-skill",
+     "title": "Pengembangan keterampilan kerja",
+     "label": "tips",
+     "desc": "Pelajari istilah kerja, baca instruksi, dan catat keterampilan yang dikuasai — berguna untuk ujian keterampilan dan karier setelah pulang.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Bidang & Spesialisasi",
+       "href": "#bidang"
+      },
+      {
+       "t": "Instruksi kerja N4",
+       "href": "#mod-n4-instruksi"
+      }
+     ],
+     "checklist": [
+      "Saya punya catatan keterampilan & istilah kerja"
+     ],
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "no": 5,
+   "title": "Selesai Program",
+   "jp": "修了",
+   "steps": [
+    {
+     "id": "im-selesai",
+     "title": "Penyelesaian masa pemagangan",
+     "label": "resmi",
+     "desc": "Selesai magang mendapat sertifikat kompetensi dari JITCO/OTIT dan IM Japan.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Sertifikat diterima"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-pulang",
+     "title": "Kepulangan ke Indonesia",
+     "label": "tips",
+     "desc": "Urus pindah alamat (転出届) dan dokumen sebelum pulang; simpan kartu nenkin & slip gaji.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Kartu nenkin & dokumen penting disimpan",
+      "Pindah alamat diurus"
+     ],
+     "src": [
+      "nenkin-proc"
+     ]
+    },
+    {
+     "id": "im-sertifikat",
+     "title": "Informasi sertifikat dan hak peserta",
+     "label": "resmi",
+     "desc": "Sertifikat kompetensi JITCO/OTIT & IM Japan, serta survei alumni dari penyelenggara.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Mengisi survei alumni"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-nenkin",
+     "title": "Informasi nenkin",
+     "label": "resmi",
+     "desc": "Warga asing yang membayar iuran pensiun min. 6 bulan dapat mengajukan 脱退一時金 dalam 2 tahun sejak tidak beralamat di Jepang. Perhitungan maksimal 60 bulan. Ketentuan detail di Japan Pension Service.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Formulir & dokumen dattai ichijikin disiapkan",
+      "Diajukan sebelum 2 tahun"
+     ],
+     "src": [
+      "nenkin-dattai",
+      "nenkin-proc"
+     ]
+    },
+    {
+     "id": "im-dum",
+     "title": "Informasi Dana Usaha Mandiri",
+     "label": "resmi",
+     "desc": "DUM ¥500.000–¥900.000 bagi peserta yang menyelesaikan program sesuai ketentuan. Syarat rinci ditentukan penyelenggara.",
+     "req": [],
+     "prep": [],
+     "learn": [],
+     "checklist": [
+      "Saya tahu syarat DUM dari penyelenggara"
+     ],
+     "src": [
+      "imj-tunjangan",
+      "imj-alur"
+     ]
+    },
+    {
+     "id": "im-karier",
+     "title": "Peluang kerja dan wirausaha setelah kembali",
+     "label": "resmi",
+     "desc": "Penyelenggara menyebut job matching dengan perusahaan PMA Jepang di Indonesia atau inkubasi wirausaha melalui IKAPEKSI. Pilihan lain: kembali ke Jepang lewat Tokutei Ginou.",
+     "req": [],
+     "prep": [],
+     "learn": [
+      {
+       "t": "Tokutei Ginou",
+       "href": "#ssw"
+      },
+      {
+       "t": "Japan Career · Lowongan",
+       "href": "#karier"
+      },
+      {
+       "t": "Rencana karier (Level 8)",
+       "href": "#mod-j-karier"
+      }
+     ],
+     "checklist": [
+      "Saya punya rencana kerja/usaha tertulis"
+     ],
+     "src": [
+      "imj-alur"
+     ]
+    }
+   ]
+  }
+ ],
+ "esdp": {
+  "intro": "Jepang akan mengganti Technical Intern Training Program (技能実習, ginou jisshu) dengan Employment for Skill Development (育成就労, ikusei shūrō / ESD) mulai 1 April 2027. Halaman ini menjelaskan perubahannya bagi calon peserta — tanpa menyimpulkan bahwa ketentuan IM Japan otomatis ikut berubah.",
+  "sections": [
+   {
+    "h": "Apa itu ESD (育成就労)?",
+    "label": "resmi",
+    "src": [
+     "isa-ikusei"
+    ],
+    "p": "Sistem penerimaan tenaga kerja asing baru yang bertujuan mengembangkan sekaligus mengamankan SDM di bidang kekurangan tenaga kerja. Peserta bekerja sekitar 3 tahun dengan target mencapai level keterampilan Tokutei Ginou 1. Undang-undangnya disahkan Juni 2024 dan berlaku 1 April 2027."
+   },
+   {
+    "h": "Mengapa Jepang mengubah sistem?",
+    "label": "resmi",
+    "src": [
+     "isa-ikusei"
+    ],
+    "p": "Tujuan sistem lama adalah transfer keterampilan ke negara berkembang (kontribusi internasional), tetapi dalam praktik dikritik karena pindah kerja tidak diizinkan dan muncul pelanggaran hak. Sistem baru secara resmi menjadikan 'pengembangan dan pengamanan SDM' sebagai tujuannya."
+   },
+   {
+    "h": "Perbedaan konsep lama dan baru",
+    "label": "resmi",
+    "src": [
+     "isa-ikusei"
+    ],
+    "list": [
+     "Tujuan: kontribusi internasional → pengembangan & pengamanan SDM.",
+     "Pindah kerja atas kemauan sendiri: praktis tidak bisa → dimungkinkan dengan syarat tertentu.",
+     "Bahasa: sistem baru menetapkan target bahasa (A1 sebelum mulai kerja, kesempatan kursus menuju A2).",
+     "Kelanjutan: diarahkan ke Tokutei Ginou 1 setelah sekitar 3 tahun.",
+     "Lembaga: 監理団体 diganti 監理支援機関 yang wajib izin baru.",
+     "Bidang: pada prinsipnya mengikuti bidang Tokutei Ginou."
+    ]
+   },
+   {
+    "h": "Masa transisi",
+    "label": "resmi",
+    "src": [
+     "isa-ikusei",
+     "isa-transition"
+    ],
+    "p": "Peralihan tidak terjadi serentak. Peserta yang sedang menjalani ginou jisshu pada tanggal berlaku mendapat ketentuan peralihan, sehingga dua sistem akan berjalan berdampingan selama beberapa waktu."
+   },
+   {
+    "h": "Dampak bagi calon peserta Indonesia",
+    "label": "tips",
+    "src": [],
+    "list": [
+     "Kemampuan bahasa Jepang menjadi lebih menentukan sejak awal — mulai belajar sekarang.",
+     "Jalur menuju Tokutei Ginou lebih jelas: catat keterampilan dan ikuti ujian.",
+     "Tetap waspada calo: aturan baru justru memperketat lembaga pengirim dan biaya."
+    ]
+   },
+   {
+    "h": "Bagaimana hubungannya dengan jalur IM Japan?",
+    "label": "unverified",
+    "src": [],
+    "p": "BELUM TERKONFIRMASI. Saat diperiksa, portal resmi IM Japan dan Kemnaker belum mengumumkan bagaimana program Kemnaker–IM Japan menyesuaikan diri dengan ESD (misalnya nama program, persyaratan bahasa, atau masa magang). Bedakan tiga hal: (1) peraturan Jepang (ESD), (2) kebijakan pemerintah Indonesia (Kemnaker), (3) ketentuan penyelenggara IM Japan. Ikuti pengumuman resmi masing-masing."
+   },
+   {
+    "h": "Apa yang perlu dipersiapkan?",
+    "label": "tips",
+    "src": [],
+    "list": [
+     "Target bahasa minimal setara A1/JLPT N5, lalu lanjut A2/N4.",
+     "Kebugaran dan matematika dasar tetap penting selama seleksi IM Japan masih memakai tes tersebut.",
+     "Pantau pengumuman resmi Kemnaker dan IM Japan menjelang April 2027."
+    ]
+   }
+  ]
+ },
+ "seleksi": {
+  "empty": "Belum ada informasi pembukaan seleksi yang terverifikasi. Pantau pengumuman resmi secara berkala.",
+  "watch": [
+   {
+    "t": "Portal resmi IM Japan",
+    "url": "https://imjapan.id/",
+    "note": "Saat diperiksa 12 Des 2026: 'Belum Ada Jadwal Rekrutmen Aktif'."
+   },
+   {
+    "t": "Kemnaker RI",
+    "url": "https://kemnaker.go.id/",
+    "note": "Pengumuman nasional & call center 1500630."
+   },
+   {
+    "t": "Disnaker provinsi / kabupaten / kota",
+    "url": "",
+    "note": "Pembukaan per daerah domisili — cek situs & media sosial resmi Disnaker daerahmu."
+   },
+   {
+    "t": "BBPVP / BPVP / BLK pemerintah",
+    "url": "",
+    "note": "Lokasi pelatihan daerah."
+   }
+  ],
+  "entries": []
+ },
+ "alumni": {
+  "intro": "Cerita nyata dari alumni program IM Japan yang membangun NICHIYOUBI. Bagian ini adalah PENGALAMAN PRIBADI, bukan informasi resmi IM Japan.",
+  "facts": [
+   "Mengikuti jalur IM Japan.",
+   "Bekerja di Jepang periode 2023 – Januari 2026.",
+   "Pengalaman membaca gambar/sketsa pekerjaan, memperkirakan kebutuhan material, dan memahami proses pekerjaan.",
+   "Pengalaman langsung tentang kehidupan dan budaya kerja di Jepang."
+  ],
+  "stories": [
+   {
+    "slot": 1,
+    "title": "Perjalanan mengikuti program IM Japan"
+   },
+   {
+    "slot": 2,
+    "title": "Persiapan sebelum mengikuti seleksi"
+   },
+   {
+    "slot": 3,
+    "title": "Pengalaman menjalani pelatihan"
+   },
+   {
+    "slot": 4,
+    "title": "Pengalaman pertama tiba di Jepang"
+   },
+   {
+    "slot": 5,
+    "title": "Realita bekerja di bidang konstruksi"
+   },
+   {
+    "slot": 6,
+    "title": "Kehidupan sehari-hari sebagai peserta magang"
+   },
+   {
+    "slot": 7,
+    "title": "Tantangan bahasa Jepang"
+   },
+   {
+    "slot": 8,
+    "title": "Disiplin dan budaya kerja Jepang"
+   },
+   {
+    "slot": 9,
+    "title": "Yang sebaiknya diketahui calon peserta sebelum berangkat"
+   },
+   {
+    "slot": 10,
+    "title": "Pelajaran setelah kembali ke Indonesia"
+   }
+  ]
+ },
+ "modules": [
+  {
+   "id": "im-info-mod",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Info",
+   "title": "Info program, syarat, dokumen & alur seleksi",
+   "href": "#im-info",
+   "desc": "Semua informasi resmi yang dirangkum dari portal pemerintah — selalu gratis."
+  },
+  {
+   "id": "im-roadmap-mod",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Roadmap",
+   "title": "Roadmap persiapan dasar 5 fase",
+   "href": "#im-roadmap",
+   "desc": "Peta perjalanan dari persiapan sampai pulang, dengan checklist dan progres."
+  },
+  {
+   "id": "im-seleksi-mod",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Info",
+   "title": "Info seleksi terbaru",
+   "href": "#im-seleksi",
+   "desc": "Jadwal & pengumuman resmi beserta sumber dan tanggal diperiksa."
+  },
+  {
+   "id": "im-alumni-mod",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Alumni",
+   "title": "Cerita alumni",
+   "href": "#im-alumni",
+   "desc": "Pengalaman nyata alumni IM Japan."
+  },
+  {
+   "id": "im-2027-mod",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Info",
+   "title": "Perubahan sistem Jepang 2027 (ESD)",
+   "href": "#im-2027",
+   "desc": "Dari ginou jisshu ke ikusei shūrō."
+  },
+  {
+   "id": "im-jp-intro",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Bahasa",
+   "title": "Pengenalan bahasa Jepang untuk seleksi",
+   "href": "#im-jepang",
+   "desc": "Cakupan tes bahasa + modul huruf gratis."
+  },
+  {
+   "id": "im-mtk-contoh",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Matematika",
+   "title": "Contoh soal matematika",
+   "href": "#im-mtk",
+   "desc": "10 soal contoh dengan kunci jawaban."
+  },
+  {
+   "id": "im-fisik-panduan",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Fisik",
+   "title": "Panduan & catatan latihan fisik",
+   "href": "#im-fisik",
+   "desc": "Standar resmi, teknik dasar, kalender mingguan, dan catatan progres."
+  },
+  {
+   "id": "im-wawancara-contoh",
+   "tier": "free",
+   "fixed": true,
+   "cat": "Wawancara",
+   "title": "Contoh pertanyaan wawancara",
+   "href": "#im-wawancara",
+   "desc": "8 pertanyaan umum dan cara menyiapkan jawaban."
+  },
+  {
+   "id": "im-kurikulum",
+   "tier": "premium",
+   "cat": "Kurikulum",
+   "title": "Kurikulum persiapan seleksi 12 minggu",
+   "href": "#im-kurikulum",
+   "desc": "Rencana mingguan terstruktur: matematika, fisik, bahasa, wawancara, dan dokumen — terhubung ke latihan.",
+   "includes": [
+    "12 minggu target & tugas",
+    "Tautan langsung ke latihan setiap minggu",
+    "Centang tugas mingguan"
+   ],
+   "preview": "Minggu 1 — Fondasi: tes awal fisik, hafal perkalian, hiragana baris あ–さ, cek dokumen."
+  },
+  {
+   "id": "im-mtk-bank",
+   "tier": "premium",
+   "cat": "Matematika",
+   "title": "Bank soal matematika + pembahasan",
+   "href": "#im-bank",
+   "desc": "Ratusan soal orisinal per topik dengan pembahasan langkah demi langkah.",
+   "includes": [
+    "7 topik: penjumlahan, pengurangan, perkalian, pembagian, pecahan, persentase, soal cerita",
+    "Pembahasan setiap soal",
+    "Latihan per topik"
+   ],
+   "preview": "Contoh: 3/4 dari 48 adalah … → 48 ÷ 4 = 12, lalu 12 × 3 = 36."
+  },
+  {
+   "id": "im-mtk-sim",
+   "tier": "premium",
+   "cat": "Matematika",
+   "title": "Simulasi tes matematika berbatas waktu",
+   "href": "#im-sim",
+   "desc": "Format meniru tes resmi: 50 soal, 30 menit, ambang 35 benar.",
+   "includes": [
+    "Timer 30 menit",
+    "Skor & status lulus ambang",
+    "Riwayat tersimpan"
+   ],
+   "preview": "50 soal acak dari bank simulasi, dinilai saat dikumpulkan."
+  },
+  {
+   "id": "im-gabungan",
+   "tier": "premium",
+   "cat": "Simulasi",
+   "title": "Simulasi seleksi gabungan",
+   "href": "#im-gabungan",
+   "desc": "Satu sesi: matematika berwaktu + bahasa Jepang + cek fisik + kesiapan wawancara → skor kesiapan.",
+   "includes": [
+    "4 bagian seleksi",
+    "Skor kesiapan per bagian",
+    "Saran prioritas belajar"
+   ],
+   "preview": "Bagian 1: 20 soal matematika dalam 12 menit."
+  },
+  {
+   "id": "im-jepang",
+   "tier": "premium",
+   "cat": "Bahasa",
+   "title": "Modul bahasa Jepang persiapan IM Japan",
+   "href": "#im-mod-im-jepang",
+   "desc": "Kosakata pelatihan, aba-aba, perkenalan diri, dan pola dasar — materi orisinal, bukan salinan buku resmi.",
+   "includes": [
+    "Kosakata & ungkapan pelatihan",
+    "Aba-aba & instruksi",
+    "Latihan 5 tipe soal"
+   ],
+   "preview": "起立（きりつ）— berdiri · 礼（れい）— beri hormat · 着席（ちゃくせき）— duduk"
+  },
+  {
+   "id": "im-wawancara-pro",
+   "tier": "premium",
+   "cat": "Wawancara",
+   "title": "Latihan wawancara lengkap",
+   "href": "#im-wawancara-pro",
+   "desc": "Pertanyaan lengkap per kategori, kerangka jawaban, contoh jawaban, mode wawancara berwaktu, dan penyusun perkenalan diri.",
+   "includes": [
+    "Pertanyaan per kategori",
+    "Kerangka & contoh jawaban",
+    "Mode latihan acak berwaktu",
+    "Penyusun perkenalan diri (Indonesia & Jepang)"
+   ],
+   "preview": "Kategori: motivasi, pemahaman program, kesiapan fisik & mental, rencana setelah pulang."
+  },
+  {
+   "id": "im-fisik-program",
+   "tier": "premium",
+   "cat": "Fisik",
+   "title": "Program latihan fisik terstruktur 8 minggu",
+   "href": "#im-fisik-program",
+   "desc": "Rencana harian bertahap menuju lari 2,4 km ≤ 12 menit, 35 push-up, 25 sit-up.",
+   "includes": [
+    "Jadwal 8 minggu",
+    "Target per minggu",
+    "Centang sesi"
+   ],
+   "preview": "Minggu 1: lari-jalan 20 menit ×3, push-up 4×(50% maks), sit-up 4×(50% maks)."
+  },
+  {
+   "id": "im-evaluasi",
+   "tier": "premium",
+   "cat": "Evaluasi",
+   "title": "Evaluasi & analisis hasil latihan",
+   "href": "#im-evaluasi",
+   "desc": "Analisis akurasi per topik matematika, tren fisik, dan kesiapan per tahap.",
+   "includes": [
+    "Akurasi per topik",
+    "Tren skor simulasi",
+    "Tren lari/push-up/sit-up",
+    "Rekomendasi otomatis"
+   ],
+   "preview": "Contoh: Pecahan 58% → prioritas minggu ini."
+  },
+  {
+   "id": "im-lanjutan",
+   "tier": "premium",
+   "cat": "Lanjutan",
+   "title": "Materi persiapan lanjutan",
+   "href": "#im-mod-im-lanjutan",
+   "desc": "Persiapan pelatihan berasrama, disiplin, budaya kerja, dan hidup di asrama.",
+   "includes": [
+    "Kesiapan pelatihan daerah & pusat",
+    "Ungkapan disiplin",
+    "Latihan soal"
+   ],
+   "preview": "Kenapa 5 menit sebelum waktu = sudah terlambat di pelatihan."
+  },
+  {
+   "id": "im-tracker",
+   "tier": "premium",
+   "cat": "Progres",
+   "title": "Progress tracker lanjutan",
+   "href": "#im-tracker",
+   "desc": "Target tanggal per tahap, catatan per langkah, dan ringkasan mingguan.",
+   "includes": [
+    "Target tanggal per tahap",
+    "Catatan per langkah",
+    "Ringkasan mingguan"
+   ],
+   "preview": "Fase 1 · target 31 Jan · 5/7 langkah selesai."
+  }
+ ],
+ "mathSamples": [
+  {
+   "topic": "Penjumlahan",
+   "q": "487 + 356 = …",
+   "opts": [
+    "833",
+    "843",
+    "743",
+    "853"
+   ],
+   "a": 1,
+   "why": "487 + 356: 400+300=700, 87+56=143, total 843."
+  },
+  {
+   "topic": "Pengurangan",
+   "q": "1.000 − 372 = …",
+   "opts": [
+    "628",
+    "638",
+    "728",
+    "672"
+   ],
+   "a": 0,
+   "why": "1.000 − 372 = 628 (cek: 628 + 372 = 1.000)."
+  },
+  {
+   "topic": "Perkalian",
+   "q": "36 × 7 = …",
+   "opts": [
+    "242",
+    "252",
+    "262",
+    "212"
+   ],
+   "a": 1,
+   "why": "30×7=210, 6×7=42, total 252."
+  },
+  {
+   "topic": "Pembagian",
+   "q": "432 ÷ 8 = …",
+   "opts": [
+    "54",
+    "52",
+    "56",
+    "64"
+   ],
+   "a": 0,
+   "why": "8 × 54 = 432."
+  },
+  {
+   "topic": "Pecahan",
+   "q": "1/2 + 1/3 = …",
+   "opts": [
+    "2/5",
+    "5/6",
+    "1/6",
+    "2/3"
+   ],
+   "a": 1,
+   "why": "Samakan penyebut 6: 3/6 + 2/6 = 5/6."
+  },
+  {
+   "topic": "Pecahan",
+   "q": "3/4 dari 60 = …",
+   "opts": [
+    "40",
+    "45",
+    "15",
+    "48"
+   ],
+   "a": 1,
+   "why": "60 ÷ 4 = 15, lalu 15 × 3 = 45."
+  },
+  {
+   "topic": "Persentase",
+   "q": "25% dari 320 = …",
+   "opts": [
+    "64",
+    "80",
+    "75",
+    "90"
+   ],
+   "a": 1,
+   "why": "25% = 1/4. 320 ÷ 4 = 80."
+  },
+  {
+   "topic": "Persentase",
+   "q": "Harga Rp80.000 didiskon 15%. Harga setelah diskon?",
+   "opts": [
+    "Rp68.000",
+    "Rp65.000",
+    "Rp72.000",
+    "Rp12.000"
+   ],
+   "a": 0,
+   "why": "15% × 80.000 = 12.000. 80.000 − 12.000 = 68.000."
+  },
+  {
+   "topic": "Soal cerita",
+   "q": "Sebuah mesin membuat 45 baut per menit. Berapa baut dalam 12 menit?",
+   "opts": [
+    "540",
+    "450",
+    "560",
+    "504"
+   ],
+   "a": 0,
+   "why": "45 × 12 = 540."
+  },
+  {
+   "topic": "Soal cerita",
+   "q": "Andi berangkat 06.45 dan tiba 08.10. Berapa lama perjalanannya?",
+   "opts": [
+    "1 jam 15 menit",
+    "1 jam 25 menit",
+    "1 jam 35 menit",
+    "2 jam 5 menit"
+   ],
+   "a": 1,
+   "why": "06.45 → 07.45 = 1 jam, 07.45 → 08.10 = 25 menit. Total 1 jam 25 menit."
+  }
+ ],
+ "fisik": {
+  "std": [
+   [
+    "Lari 2,4 km",
+    "≤ 12 menit"
+   ],
+   [
+    "Push-up",
+    "35 kali"
+   ],
+   [
+    "Sit-up",
+    "25 kali"
+   ]
+  ],
+  "stdF": "Standar perempuan di portal: lari 1,5 km ≤ 11 menit, push-up 20, sit-up 15.",
+  "guide": [
+   {
+    "h": "Lari",
+    "p": "Mulai dengan lari-jalan (misalnya 2 menit lari, 1 menit jalan). Tambah durasi lari sedikit demi sedikit setiap minggu. Seminggu sekali uji waktu 2,4 km di lintasan yang jaraknya pasti (lapangan 400 m = 6 putaran)."
+   },
+   {
+    "h": "Push-up",
+    "p": "Badan lurus dari kepala ke tumit, tangan selebar bahu, dada turun hampir menyentuh lantai, lalu dorong penuh. Jika belum kuat, latih dari lutut atau tangan di bangku, lalu kembali ke posisi penuh."
+   },
+   {
+    "h": "Sit-up",
+    "p": "Lutut ditekuk, kaki menapak. Naik dengan otot perut, bukan menarik leher. Tanyakan teknik yang dipakai panitia saat sosialisasi karena cara hitung bisa berbeda."
+   },
+   {
+    "h": "Daya tahan & pemulihan",
+    "p": "Latih 3–4 kali seminggu dengan hari istirahat di antaranya. Pemanasan 5–10 menit, pendinginan dan peregangan setelahnya. Tidur cukup dan minum air. Hentikan latihan dan periksa ke tenaga kesehatan jika muncul nyeri dada, pusing berat, atau cedera."
+   }
+  ],
+  "week": [
+   [
+    "Sen",
+    "Lari-jalan + push-up"
+   ],
+   [
+    "Sel",
+    "Istirahat aktif (jalan 20 menit)"
+   ],
+   [
+    "Rab",
+    "Lari + sit-up"
+   ],
+   [
+    "Kam",
+    "Istirahat"
+   ],
+   [
+    "Jum",
+    "Interval lari + push-up & sit-up"
+   ],
+   [
+    "Sab",
+    "Uji waktu 2,4 km (tiap 1–2 minggu)"
+   ],
+   [
+    "Min",
+    "Istirahat"
+   ]
+  ]
+ },
+ "interview": [
+  {
+   "q": "Perkenalkan diri Anda.",
+   "tip": "Nama, asal, pendidikan, pengalaman singkat, satu kalimat motivasi. Maksimal 1 menit, tatap pewawancara."
+  },
+  {
+   "q": "Mengapa Anda ingin mengikuti program IM Japan?",
+   "tip": "Hubungkan dengan belajar keterampilan dan disiplin kerja, bukan hanya uang."
+  },
+  {
+   "q": "Apa yang Anda ketahui tentang program ini?",
+   "tip": "Sebut: pemagangan Kemnaker–IM Japan, magang 3 tahun, pelatihan pra-pemberangkatan."
+  },
+  {
+   "q": "Apakah keluarga mendukung?",
+   "tip": "Jawab jujur dan tunjukkan sudah berdiskusi; surat izin keluarga adalah syarat."
+  },
+  {
+   "q": "Bagaimana Anda menjaga kondisi fisik?",
+   "tip": "Ceritakan rutinitas latihan nyata beserta angkanya."
+  },
+  {
+   "q": "Apa kelebihan dan kekurangan Anda?",
+   "tip": "Kekurangan yang jujur + langkah yang sedang Anda lakukan untuk memperbaikinya."
+  },
+  {
+   "q": "Bagaimana jika ditempatkan di bidang yang tidak sesuai keinginan?",
+   "tip": "Tunjukkan kesiapan belajar dan menaati penempatan."
+  },
+  {
+   "q": "Apa rencana Anda setelah kembali ke Indonesia?",
+   "tip": "Wawancara resmi menilai rencana usaha setelah magang — siapkan rencana yang konkret."
+  }
+ ],
+ "jpIntro": {
+  "scope": "Menurut portal resmi, tes bahasa Jepang seleksi mencakup hiragana, katakana, kosakata, dan tata bahasa dari Bab 1–12 buku resmi IM Japan, dengan remedial sampai 2 kali. NICHIYOUBI tidak menyalin buku resmi tersebut; modul di bawah adalah materi orisinal untuk membangun fondasi yang sama.",
+  "free": [
+   [
+    "Pengenalan bahasa Jepang",
+    "#mod-l0-pengenalan"
+   ],
+   [
+    "Hiragana",
+    "#mod-l0-hiragana"
+   ],
+   [
+    "Katakana",
+    "#mod-l0-katakana"
+   ],
+   [
+    "Angka",
+    "#mod-l0-angka"
+   ],
+   [
+    "Waktu",
+    "#mod-l0-waktu"
+   ],
+   [
+    "Salam",
+    "#mod-l0-salam"
+   ],
+   [
+    "Percakapan sehari-hari",
+    "#mod-lv2-sehari"
+   ],
+   [
+    "Tata bahasa dasar",
+    "#mod-lv2-tata"
+   ],
+   [
+    "Flashcard kotoba",
+    "#flashcard"
+   ]
+  ]
+ }
+}

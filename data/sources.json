@@ -243,6 +243,105 @@
       "use": "Materi inti trek Pengolahan Makanan: kebersihan pangan, HACCP, keselamatan kerja. Unduh dari situs resmi OTAFF.",
       "checked": "2026-12-07",
       "kind": "book"
+    },
+    {
+      "id": "imj-home",
+      "org": "IM Japan Indonesia (portal resmi Kemnaker–IM Japan)",
+      "title": "Beranda portal IM Japan Indonesia",
+      "url": "https://imjapan.id/",
+      "use": "Program, jadwal rekrutmen, pendaftaran",
+      "checked": "2026-12-12",
+      "kind": "home"
+    },
+    {
+      "id": "imj-program",
+      "org": "IM Japan Indonesia",
+      "title": "Tentang Program Magang",
+      "url": "https://imjapan.id/index.php/home/program_magang",
+      "use": "Gambaran program pemagangan",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "imj-alur",
+      "org": "IM Japan Indonesia",
+      "title": "Alur Pemagangan (17 tahap)",
+      "url": "https://imjapan.id/index.php/home/alur_pemagangan",
+      "use": "Tahap seleksi, standar tes, pelatihan, magang, kepulangan",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "imj-khusus",
+      "org": "IM Japan Indonesia",
+      "title": "Syarat Khusus",
+      "url": "https://imjapan.id/index.php/home/syarat_khusus",
+      "use": "Jenis kelamin, usia, mata, tato, tindik",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "imj-administrasi",
+      "org": "IM Japan Indonesia",
+      "title": "Syarat Administrasi",
+      "url": "https://imjapan.id/index.php/home/syarat_administrasi",
+      "use": "Daftar dokumen",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "imj-teknis",
+      "org": "IM Japan Indonesia",
+      "title": "Syarat Teknis",
+      "url": "https://imjapan.id/index.php/home/syarat_teknis",
+      "use": "Daftar tes seleksi",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "imj-tunjangan",
+      "org": "IM Japan Indonesia",
+      "title": "Tunjangan & Fasilitas",
+      "url": "https://imjapan.id/index.php/home/tunjangan",
+      "use": "Uang saku, DUM, fasilitas",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "imj-daftar",
+      "org": "IM Japan Indonesia",
+      "title": "Daftar / Masuk",
+      "url": "https://imjapan.id/index.php/daftar",
+      "use": "Registrasi akun calon peserta",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "kemnaker",
+      "org": "Kementerian Ketenagakerjaan RI",
+      "title": "Beranda Kemnaker",
+      "url": "https://kemnaker.go.id/",
+      "use": "Pengumuman resmi pemerintah Indonesia",
+      "checked": "2026-12-12",
+      "kind": "home"
+    },
+    {
+      "id": "nenkin-dattai",
+      "org": "Japan Pension Service (日本年金機構)",
+      "title": "脱退一時金の制度",
+      "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html",
+      "use": "Syarat pengembalian iuran pensiun bagi warga asing",
+      "checked": "2026-12-12",
+      "kind": "page"
+    },
+    {
+      "id": "nenkin-proc",
+      "org": "Japan Pension Service (日本年金機構)",
+      "title": "脱退一時金を請求する方の手続き",
+      "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/sonota-kyufu/20140710.html",
+      "use": "Prosedur & dokumen pengajuan dattai ichijikin",
+      "checked": "2026-12-12",
+      "kind": "page"
     }
   ]
 }
